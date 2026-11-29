@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A2097">
   <head>
     <unicode>ᠠᠳᠢᠰᠲᠢᠳᠯᠠᠬᠣ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>adisdidlago</transcript2>
     <cyrillic>адистидлах</cyrillic>
   </head>
+  <related_to>
+    <ref>A2095</ref>
+  </related_to>
   <derivatives>
     <ref>A2098</ref>
     <ref>A2099</ref>
@@ -48,7 +51,4 @@
       <page>23</page>
     </entry_item>
   </entries>
-  <related_to>
-    <ref>A2095</ref>
-  </related_to>
 </entry>

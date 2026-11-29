@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A2237">
   <head>
     <unicode>ᠠᠲᠮᠢᠷᠠᠯ</unicode>
@@ -6,14 +6,10 @@
     <transcript2>admiral</transcript2>
     <cyrillic>адмирал</cyrillic>
   </head>
+  <see_also>
+    <ref>A9085</ref>
+  </see_also>
   <entries>
-    <entry_item>
-      <dico>Chinese</dico>
-      <unicode>ᠠᠳᠠᠮᠢᠷᠠᠯ</unicode>
-      <cyrillic>адмирал</cyrillic>
-      <definition>〔名〕〈军〉海军上将；海军将官，舰队司令：~ онгоц 旗舰.</definition>
-      <page>24</page>
-    </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠠᠲᠮᠢᠷᠠᠯ</unicode>
