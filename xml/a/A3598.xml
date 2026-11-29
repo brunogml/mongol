@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A3598">
   <head>
     <unicode>ᠠᠶᠢᠪᠣᠷᠴᠢ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>ayiborci</transcript2>
     <cyrillic>айварч</cyrillic>
   </head>
+  <see_also>
+    <ref>A9086</ref>
+  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -22,13 +25,6 @@
       <uighur>ayiburči</uighur>
       <definition>babillard, nableur, radoteur</definition>
       <page>2</page>
-    </entry_item>
-    <entry_item>
-      <dico>Chinese</dico>
-      <unicode>ᠠᠢᠪᠤᠷᠢᠴᠢ</unicode>
-      <cyrillic>айварч</cyrillic>
-      <definition>〔名〕①空谈者，乱谈一气者；饶舌者；②强词夺理的人.</definition>
-      <page>31</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
