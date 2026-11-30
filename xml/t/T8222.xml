@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T8222">
   <head>
     <unicode>ᠳᠥᠨᠵᠠ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>dönce</transcript2>
     <cyrillic>дүнз</cyrillic>
   </head>
+  <derivatives>
+    <ref>T8223</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>lamrd</dico>

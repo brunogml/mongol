@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T8894">
   <head>
     <unicode>ᠲᠥᠮᠪᠥᠯᠵᠠᠺᠥ</unicode>
@@ -6,12 +6,13 @@
     <transcript2>dömbölcegö</transcript2>
     <cyrillic>түмбэлзэх</cyrillic>
   </head>
-  <derivatives>
-    <ref>T8896</ref>
-  </derivatives>
   <see_also>
     <ref>T8895</ref>
   </see_also>
+  <derivatives>
+    <ref>T8896</ref>
+    <ref>T8893</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Chinese</dico>

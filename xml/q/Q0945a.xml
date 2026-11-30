@@ -1,17 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0945a">
   <head>
-    <unicode>ᠺᠠᠪᠠᠯᠢᠺ</unicode>
-    <transcript>kabalig</transcript>
-    <transcript2>gabalig</transcript2>
+    <unicode>ᠺᠠᠪᠧᠯᠢ</unicode>
+    <transcript>kabeli</transcript>
+    <exact_transcript>kabêli</exact_transcript>
+    <transcript2>gabeli</transcript2>
+    <cyrillic>кабель</cyrillic>
   </head>
   <entries>
-    <entry_item>
-      <dico>Kowalewski</dico>
-      <unicode>ᠺᠠᠪᠠᠯᠢᠺ ~ ᠰᠢᠷᠠ ᠬᠠᠷᠠ</unicode>
-      <definition>ville capitale, où était la résidence de Çuddhôdana (ch. Tsing-fan-wang, le roi qui se nourrit de riz pur}, roi des Çàkyas ; c&apos;est dans un jardin de plaisance qui en dépendait que Siddhârtha , depuis Çâkyamuni, vint au monde. Cette ville élait située dans le pays de Koçala, dans lequel on reconnatt l&apos;Aoude de nos jours, ou aussi dans le Rohilcant moderne.</definition>
-      <page>2430</page>
-    </entry_item>
     <entry_item>
       <dico>Chinese</dico>
       <unicode>ᠺᠠᠪᠧᠯᠢ</unicode>
@@ -23,7 +19,7 @@
       <dico>lamrd</dico>
       <unicode>ᠺᠠᠪᠧᠯᠢ</unicode>
       <cyrillic>КАБЕЛЬ</cyrillic>
-      <definition>1. кабель; харилцах утасны кабель телефонный кабель; 2. кабельный; кабель шугам кабельная линия. </definition>
+      <definition>1. кабель; харилцах утасны кабель телефонный кабель; 2. кабельный; кабель шугам кабельная линия.</definition>
       <page>0</page>
     </entry_item>
   </entries>

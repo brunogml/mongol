@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T8305">
   <head>
     <unicode>ᠳᠥᠩᠺᠠᠯᠠᠺᠥ</unicode>
@@ -10,7 +10,7 @@
     <ref>T8306</ref>
     <ref>T8307</ref>
     <ref>T8304</ref>
-  </derivatives>
+  <ref>T8303</ref></derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -62,4 +62,4 @@
       <page>205</page>
     </entry_item>
   </entries>
-</entry>
+<related_to><ref>T8299</ref></related_to></entry>

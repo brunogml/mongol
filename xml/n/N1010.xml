@@ -1,10 +1,10 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="N1010">
   <head>
-    <unicode>ᠨᠠᠯᠺᠠᠺᠠᠷᠳᠠᠺᠥ</unicode>
-    <transcript>nelkegerdekü</transcript>
-    <transcript2>nelgegerdegö</transcript2>
-    <cyrillic>нэлхгэрдэх</cyrillic>
+    <unicode>ᠨᠠᠯᠺᠠᠺᠠᠷ</unicode>
+    <transcript>nelkeger</transcript>
+    <transcript2>nelgeger</transcript2>
+    <cyrillic>нэлхгэр</cyrillic>
   </head>
   <entries>
     <entry_item>
@@ -18,14 +18,14 @@
       <dico>lamrd</dico>
       <unicode>ᠨᠠᠯᠺᠠᠺᠠᠷ</unicode>
       <cyrillic>НЭЛХГЭР</cyrillic>
-      <definition>I мешковатый (об одежде). </definition>
+      <definition>I мешковатый (об одежде).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠠᠯᠺᠠᠺᠠᠷ</unicode>
       <cyrillic>НЭЛХГЭР</cyrillic>
-      <definition>II нилхгэр-ийг үз. </definition>
+      <definition>II нилхгэр-ийг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -38,7 +38,8 @@
       <dico>cevel</dico>
       <unicode>ᠨᠡᠯᠬᠡᠭᠡᠷ</unicode>
       <cyrillic>нэлхгэр</cyrillic>
-      <definition>1. нэлэмгэр элбэг том; нэлхгэр дээл;2. нялцгар, нялхайсан юм.</definition>
+      <definition>1. нэлэмгэр элбэг том; нэлхгэр дээл;&#13;
+2. нялцгар, нялхайсан юм.</definition>
       <page>397</page>
     </entry_item>
   </entries>

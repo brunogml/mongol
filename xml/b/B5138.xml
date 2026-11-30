@@ -1,15 +1,16 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B5138">
   <head>
-    <unicode> ᠫᠷᠣᠫᠧᠯᠯᠧᠷ</unicode>
-    <transcript>propeller</transcript>
-    <transcript2>propeller</transcript2>
-    <cyrillic>пропеллер</cyrillic>
+    <unicode>ᠫᠷᠣᠹᠧᠰᠰᠣᠷ</unicode>
+    <transcript>professor</transcript>
+    <exact_transcript>profêssor</exact_transcript>
+    <transcript2>professor</transcript2>
+    <cyrillic>проФессор</cyrillic>
   </head>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
-      <unicode> ᠫᠷᠣᠹᠧᠰᠰᠣᠷ</unicode>
+      <unicode>ᠫᠷᠣᠹᠧᠰᠰᠣᠷ</unicode>
       <uighur>profEssor</uighur>
       <cyrillic>профессор</cyrillic>
       <transcript>PROFESSOR</transcript>
@@ -17,26 +18,10 @@
       <page>649</page>
     </entry_item>
     <entry_item>
-      <dico>Lessing</dico>
-      <unicode> ᠫᠷᠣᠹᠧᠰᠰᠣᠷ</unicode>
-      <uighur>propEllEr</uighur>
-      <cyrillic>пропеллер</cyrillic>
-      <transcript>PROPELLER</transcript>
-      <definition>[R. пропеллер] n. Propeller.</definition>
-      <page>649</page>
-    </entry_item>
-    <entry_item>
-      <dico>Chinese</dico>
-      <unicode>ᠫᠷᠣᠫᠧᠯᠯᠧᠷ</unicode>
-      <cyrillic>пропеллер</cyrillic>
-      <definition>〔名〕〈空〉螺旋桨，（飞机的）推进器.</definition>
-      <page>878</page>
-    </entry_item>
-    <entry_item>
       <dico>lamrd</dico>
-      <unicode> ᠫᠷᠣᠹᠧᠰᠰᠣᠷ</unicode>
+      <unicode>ᠫᠷᠣᠹᠧᠰᠰᠣᠷ</unicode>
       <cyrillic>ПРОФЕССОР</cyrillic>
-      <definition>профессор. </definition>
+      <definition>профессор.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
