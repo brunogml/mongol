@@ -1,10 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="ZK0062">
   <head>
-    <cyrillic>гэрчин</cyrillic>
-  </head><see_also>
+    <cyrillic>гэрч</cyrillic>
+  </head>
+  <see_also>
     <ref>ZK0061</ref>
-  
     <ref>ZK0063</ref>
   </see_also>
+  <entries>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гэрч</cyrillic>
+      <definition>Jur Zeuge m; ~ баримт Jur Indizien Pl, Beweissstück n; ~ мэдүүлэг Jur Aussage f</definition>
+      <page>85</page>
+    </entry_item>
+  </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1566">
   <head>
     <unicode>ᠺᠠᠷᠢᠶᠠᠰᠥᠯᠠᠺᠥᠯᠺᠥ</unicode>
@@ -21,7 +21,7 @@
       <dico>lamrd</dico>
       <unicode>ᠺᠠᠷᠢᠶᠠᠰᠥᠯᠠᠺᠥᠯᠺᠥ</unicode>
       <cyrillic>ГЭРЭЭСЛҮҮЛЭХ</cyrillic>
-      <definition>гэрээслэх-ийн үйлдүүл. </definition>
+      <definition>гэрээслэх-ийн үйлдүүл.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -30,6 +30,12 @@
       <cyrillic>гэрээслүүлэх</cyrillic>
       <definition>гэрээслэхийн үйлдүүлэх хэв.</definition>
       <page>171</page>
+    </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гэрээслүүлэх</cyrillic>
+      <definition>Kaus von гэрээслэх</definition>
+      <page>85</page>
     </entry_item>
   </entries>
 </entry>

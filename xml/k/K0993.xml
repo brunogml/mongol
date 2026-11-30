@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K0993">
   <head>
     <unicode>ᠺᠠᠮᠲᠥᠺᠠᠺᠥ</unicode>
@@ -19,7 +19,7 @@
         <example>
           <unicode>ᠭᠡᠮᠲᠥᠺᠠᠭᠰᠡᠨ</unicode>
           <transcript>--gsen</transcript>
-          <definition> Damaged, injured.</definition>
+          <definition>Damaged, injured.</definition>
         </example>
       </examples>
     </entry_item>
@@ -34,7 +34,7 @@
       <dico>lamrd</dico>
       <unicode>ᠺᠠᠮᠲᠥᠺᠠᠺᠥ</unicode>
       <cyrillic>ГЭМТЭЭХ</cyrillic>
-      <definition>гэмтэх-ийн үйлдүүл., повреждать, повредить, наносить повреждение, причинять ущерб; портить; делать злоупотребления; наносить обиду, обижать; бие махбодоо гэмтээх наносить ущерб здоровью; хөнгөн гэмтээх наносить лёгкое повреждение. </definition>
+      <definition>гэмтэх-ийн үйлдүүл., повреждать, повредить, наносить повреждение, причинять ущерб; портить; делать злоупотребления; наносить обиду, обижать; бие махбодоо гэмтээх наносить ущерб здоровью; хөнгөн гэмтээх наносить лёгкое повреждение.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -43,6 +43,13 @@
       <cyrillic>гэмтээх</cyrillic>
       <definition>гэмтэхийн үйлдүүлэх хэв.</definition>
       <page>169</page>
+    </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гэмтээх</cyrillic>
+      <definition>1. Kaus von гэмтэх &#13;
+2. beschädigen, ramponieren, verletzen</definition>
+      <page>84</page>
     </entry_item>
   </entries>
 </entry>

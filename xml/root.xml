@@ -59533,9 +59533,9 @@
 <item><ref>K0196</ref><unicode>ᠺᠠᠨᠠᠳᠠᠯᠲᠠᠢ</unicode><transcript>genedeltei</transcript><transcript2>genedeldei</transcript2><cyrillic>гэндэлтэй</cyrillic></item>
 <item><ref>K0197</ref><unicode>ᠺᠠᠨᠠᠳᠠᠯᠺᠠ</unicode><transcript>genedelge</transcript><transcript2>genedelge</transcript2><cyrillic>гэндлэг</cyrillic></item>
 <item><ref>K0198</ref><unicode>ᠺᠠᠨᠠᠳᠠᠴᠢᠺᠥ</unicode><transcript>genedečikü</transcript><transcript2>genedecigö</transcript2><cyrillic>гэнэдчихэх</cyrillic></item>
-<item><ref>K0199</ref><unicode>ᠺᠠᠨᠠᠳᠠᠺᠥ</unicode><transcript>genedekü</transcript><transcript2>genedegö</transcript2><cyrillic>гэндэх</cyrillic></item>
+<item><ref>K0199</ref><unicode>ᠺᠠᠨᠠᠳᠠᠺᠥ</unicode><transcript>genedekü</transcript><transcript2>genedegö</transcript2><cyrillic>гэндэх</cyrillic><variants><v t="cyrillic">гэнэдэх</v></variants></item>
 <item><ref>K0200</ref><unicode>ᠺᠠᠨᠠᠳᠠᠺᠥᠯᠺᠥ</unicode><transcript>genedegülkü</transcript><transcript2>genedegölgö</transcript2><cyrillic>гэндүүлэх</cyrillic></item>
-<item><ref>K0201</ref><unicode>ᠭᠡᠨᠡᠳᠳᠡ</unicode><transcript>genetde</transcript><transcript2>genedde</transcript2><cyrillic>гэнт</cyrillic></item>
+<item><ref>K0201</ref><unicode>ᠭᠡᠨᠡᠳᠳᠡ</unicode><transcript>genetde</transcript><transcript2>genedde</transcript2><cyrillic>гэнт</cyrillic><variants><v t="cyrillic">гэнэт</v></variants></item>
 <item><ref>K0202</ref><unicode>ᠭᠡᠨᠡᠳᠳᠡᠯ</unicode><transcript>genetdel</transcript><transcript2>geneddel</transcript2><cyrillic>гэнтэл</cyrillic></item>
 <item><ref>K0203</ref><unicode>ᠭᠡᠨᠡᠳᠳᠡᠺᠡᠨ</unicode><transcript>genetdeken</transcript><transcript2>geneddegen</transcript2><cyrillic>гэнтхэн</cyrillic></item>
 <item><ref>K0204</ref><unicode>ᠺᠠᠨᠠᠳᠲᠠᠺᠠᠺᠥ</unicode><transcript>genedtegekü</transcript><transcript2>geneddegegö</transcript2><cyrillic>гэнэтгэх</cyrillic></item>
@@ -60849,7 +60849,7 @@
 <item><ref>K1444</ref><unicode>ᠺᠠᠶᠣᠣ</unicode><transcript>keyou</transcript><transcript2>geyoo</transcript2><cyrillic>хэюү</cyrillic></item>
 <item><ref>K1445</ref><unicode>ᠺᠠᠷ</unicode><transcript>ker</transcript><transcript2>ger</transcript2><cyrillic>хэр</cyrillic></item>
 <item><ref>K1446</ref><unicode>ᠭᠡᠷ</unicode><transcript>ger</transcript><transcript2>ger</transcript2><cyrillic>гэр</cyrillic></item>
-<item><ref>K1447</ref><unicode>ᠭᠡᠷ᠎ᠡ</unicode><transcript>ger-e</transcript><transcript2>gere</transcript2><cyrillic>гэрээ</cyrillic></item>
+<item><ref>K1447</ref><unicode>ᠭᠡᠷ᠎ᠡ</unicode><transcript>ger-e</transcript><transcript2>gere</transcript2><cyrillic>гэрээ</cyrillic><variants><v t="unicode">ᠭᠡᠷᠡᠨ</v><v t="cyrillic">гэрээн</v></variants></item>
 <item><ref>K1448</ref><unicode>ᠺᠠᠷᠠᠪᠰᠢᠮᠠᠲᠠᠺᠠᠢ</unicode><transcript>gerebsimetegei</transcript><transcript2>gerebsimedegei</transcript2><cyrillic>гэрэвшимтгий</cyrillic></item>
 <item><ref>K1449</ref><unicode>ᠺᠠᠷᠠᠪᠰᠢᠮᠠᠺᠠᠢ</unicode><transcript>gerebsimekei</transcript><transcript2>gerebsimegei</transcript2><cyrillic>гэрэвшимхий</cyrillic></item>
 <item><ref>K1450</ref><unicode>ᠺᠠᠷᠠᠪᠰᠢᠺᠥ</unicode><transcript>gerebsikü</transcript><transcript2>gerebsigö</transcript2><cyrillic></cyrillic></item>
@@ -60910,7 +60910,7 @@
 <item><ref>K1500</ref><unicode>ᠺᠠᠷᠠᠴᠢᠯᠠᠯ</unicode><transcript>gerečilel</transcript><transcript2>gerecilel</transcript2><cyrillic>гэрчлэл</cyrillic></item>
 <item><ref>K1501</ref><unicode>ᠺᠠᠷᠠᠴᠢᠯᠠᠯᠲᠠ</unicode><transcript>gerečilelte</transcript><transcript2>gerecilelde</transcript2><cyrillic>гэрчлэлт</cyrillic></item>
 <item><ref>K1502</ref><unicode>ᠺᠠᠷᠠᠴᠢᠯᠠᠯᠴᠠᠺᠥ</unicode><transcript>gerečilelčekü</transcript><transcript2>gerecilelcegö</transcript2><cyrillic></cyrillic></item>
-<item><ref>K1503</ref><unicode>ᠺᠠᠷᠠᠴᠢᠯᠠᠯᠺᠠ</unicode><transcript>gerečilelge</transcript><transcript2>gerecilelge</transcript2><cyrillic>гэрчлэлгэ</cyrillic></item>
+<item><ref>K1503</ref><unicode>ᠺᠠᠷᠠᠴᠢᠯᠠᠯᠺᠠ</unicode><transcript>gerečilelge</transcript><transcript2>gerecilelge</transcript2><cyrillic>гэрчлэлгэ</cyrillic><variants><v t="unicode">ᠭᠡᠷᠡᠴᠢᠯᠡᠯᠭᠡᠨ</v><v t="cyrillic">гэрчилгээ</v><v t="unicode">гэрчлэлгэн</v><v t="cyrillic">гэрчилгээн</v></variants></item>
 <item><ref>K1504</ref><unicode>ᠺᠠᠷᠠᠴᠢᠯᠠᠺᠠ</unicode><transcript>gerečilege</transcript><transcript2>gerecilege</transcript2><cyrillic>гэрчилгээ</cyrillic></item>
 <item><ref>K1504a</ref><unicode>ᠺᠠᠷᠠᠴᠢᠯᠠᠺᠠᠵᠢᠺᠥ</unicode><transcript>gerečilegeǰikü</transcript><transcript2>gerecilegecigö</transcript2><cyrillic>гэрчилгээжих</cyrillic></item>
 <item><ref>K1505</ref><unicode>ᠺᠠᠷᠠᠴᠢᠯᠠᠺᠥ</unicode><transcript>gerečilekü</transcript><transcript2>gerecilegö</transcript2><cyrillic>гэрэчлэх</cyrillic></item>
@@ -64860,7 +64860,7 @@
 <item><ref>ZK0057</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гэлтгүй</cyrillic></item>
 <item><ref>ZK0059</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гэмшлэг</cyrillic></item>
 <item><ref>ZK0061</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гэрүү</cyrillic></item>
-<item><ref>ZK0062</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гэрчин</cyrillic></item>
+<item><ref>ZK0062</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гэрч</cyrillic><variants><v t="unicode">гэрчин</v></variants></item>
 <item><ref>ZK0063</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гэрэгэ</cyrillic></item>
 <item><ref>ZK0064</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гэрэлгүйдэх</cyrillic></item>
 <item><ref>ZK0065</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гэсгээгч I</cyrillic></item>
@@ -72874,4 +72874,5 @@
 <item><ref>A9085</ref><unicode>ᠠᠳᠠᠮᠢᠷᠠᠯ</unicode><transcript>adamiral</transcript><transcript2></transcript2><cyrillic>адмирал</cyrillic></item>
 <item><ref>A9086</ref><unicode>ᠠᠶᠢᠪᠤᠷᠢᠴᠢ</unicode><transcript>ayiburiči</transcript><transcript2></transcript2><cyrillic>айварч</cyrillic></item>
 <item><ref>A1068a</ref><unicode>ᠠᠬᠰᠠᠯᠴᠠᠬᠣ</unicode><transcript>aγsalčaqu</transcript><transcript2>agsalcago</transcript2><cyrillic>агсалзах</cyrillic></item>
+<item><ref>K5337</ref><unicode>ᠭᠡᠷᠡᠪᠰᠢᠺᠦ</unicode><transcript>gerebsikü</transcript><transcript2></transcript2><cyrillic>гэрэвших</cyrillic></item>
 </list>

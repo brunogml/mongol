@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K0201">
   <head>
     <unicode>ᠭᠡᠨᠡᠳᠳᠡ</unicode>
@@ -6,6 +6,10 @@
     <transcript2>genedde</transcript2>
     <cyrillic>гэнт</cyrillic>
   </head>
+  <derivatives>
+    <ref>K0203</ref>
+    <ref>K0202</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -133,9 +137,11 @@
       <definition>санамсаргүй атал хурамханд болох юм; гэнт ирэв; гэнт тохиолдов; гэнт үзээд маш их сандарлаа.</definition>
       <page>169</page>
     </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гэн[э]т, гэн[э]тийн</cyrillic>
+      <definition>jäh, plötzlich, unerwartet, spontan; осол ~ тохиолдов der Unfall geschah ganz plötzlich; ~ийн өөрчлөлт jähe Wendung; ~ийн үйлдэл impulsive Handlung; ~ийн үхэл jäher Tod</definition>
+      <page>84</page>
+    </entry_item>
   </entries>
-  <derivatives>
-    <ref>K0203</ref>
-    <ref>K0202</ref>
-  </derivatives>
 </entry>

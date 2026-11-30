@@ -6,6 +6,9 @@
     <transcript2>gerecilelge</transcript2>
     <cyrillic>гэрчлэлгэ</cyrillic>
   </head>
+  <related_to>
+    <ref>K1500</ref>
+  </related_to>
   <entries>
     <entry_item>
       <dico>Kowalewski</dico>
@@ -31,8 +34,14 @@
       <dico>lamrd</dico>
       <unicode>ᠺᠠᠷᠠᠴᠢᠯᠠᠯᠺᠠ</unicode>
       <cyrillic>ГЭРЧИЛЭЛГЭ</cyrillic>
-      <definition>свидетельские показания. </definition>
+      <definition>свидетельские показания.</definition>
       <page>0</page>
     </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гэрчилгээ[н]</cyrillic>
+      <definition>Zeugnis n, Bescheinigung f, Nachweis m; сүргүүль тeгссoн ~ Schulabschlußzeugnis n; төрөгсдийн ~ Geburtsurkunde f</definition>
+      <page>85</page>
+    </entry_item>
   </entries>
-<related_to><ref>K1500</ref></related_to></entry>
+</entry>

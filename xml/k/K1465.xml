@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1465">
   <head>
     <unicode>ᠺᠠᠷᠠᠯᠠᠺᠥ</unicode>
@@ -34,7 +34,7 @@
       <dico>lamrd</dico>
       <unicode>ᠺᠠᠷᠠᠯᠠᠺᠥ</unicode>
       <cyrillic>ГЭРЭЭЛЭХ</cyrillic>
-      <definition>проводить контрактацию, контрактовать; контрактоваться; выдавать документы; отдавать в залог, закладывать; ручаться, поручаться. </definition>
+      <definition>проводить контрактацию, контрактовать; контрактоваться; выдавать документы; отдавать в залог, закладывать; ручаться, поручаться.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -43,6 +43,14 @@
       <cyrillic>гэрээлэх</cyrillic>
       <definition>аливаа гэрээ хэлэлцээр тогтоох батлах, гэрээ хийх. нүүрс гэрээлэх, мод гэрээлэх.</definition>
       <page>171</page>
+    </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гэрээлэх</cyrillic>
+      <page>85</page>
+    </entry_item>
+    <entry_item>
+      <definition>in einen Vertrag aufnehmen</definition>
     </entry_item>
   </entries>
 </entry>

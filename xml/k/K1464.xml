@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1464">
   <head>
     <unicode>ᠭᠡᠷᠡᠯ</unicode>
@@ -9,6 +9,15 @@
   <see_also>
     <ref>K1463</ref>
   </see_also>
+  <derivatives>
+    <ref>K1467</ref>
+    <ref>K1468</ref>
+    <ref>K1472</ref>
+    <ref>K1482</ref>
+    <ref>K1490</ref>
+    <ref>K1491</ref>
+    <ref>K1493</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -82,7 +91,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠡᠷᠡᠯ</unicode>
-      <definition>1 éclat, clarté, lumière, splendeur: 
+      <definition>1 éclat, clarté, lumière, splendeur: &#13;
+&#13;
 2 rayon de lumière.</definition>
       <page>2506</page>
       <examples>
@@ -217,14 +227,11 @@
       <definition>орчин ертөнцийг нүдэнд сэрэгдүүлэх сацраг хүч. нарны гэрэл, цонхны гэрэл, галын гэрэл, гэгээ гэрэл, улаан гэрэл.</definition>
       <page>170</page>
     </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гэрлийн</cyrillic>
+      <definition>(Gen von гэрэл) Licht-; ~ туяа[н] Lichtstrahl m; ~ хугарал Phys Lichtbrechung f; ~ хүч[ин] Lichtenergie f; ~ шил[эн] Glühlampe f; ~ шүүр Lichtfilter m</definition>
+      <page>85</page>
+    </entry_item>
   </entries>
-  <derivatives>
-    <ref>K1467</ref>
-    <ref>K1468</ref>
-    <ref>K1472</ref>
-    <ref>K1482</ref>
-    <ref>K1490</ref>
-    <ref>K1491</ref>
-    <ref>K1493</ref>
-  </derivatives>
 </entry>

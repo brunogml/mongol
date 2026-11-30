@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1447">
   <head>
     <unicode>ᠭᠡᠷ᠎ᠡ</unicode>
@@ -103,12 +103,12 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠭᠡᠷ᠎ᠡ</unicode>
-      <definition>1 lueur, éclat: 
-
-2 aurore: 
-
-3 torche, flambeau: 
-
+      <definition>1 lueur, éclat: &#13;
+&#13;
+2 aurore: &#13;
+&#13;
+3 torche, flambeau: &#13;
+&#13;
 4 témoignage, garantie, caution: témoin, garant</definition>
       <page>2504</page>
       <examples>
@@ -230,6 +230,19 @@
       <cyrillic>гэрээ /2</cyrillic>
       <definition>гэгээ гэрэл. гэрээ шарлах, үүрийг гэрээ, гэрээ барих.</definition>
       <page>171</page>
+    </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гэрээ[н]</cyrillic>
+      <definition>1. Vertrag m, Pakt m; ~ байгуулах od тогтох einen Vertrag abschließen; ~ батлах einen Vertrag ratifizieren; ~ зөрчих einen Vertrag brechen; Vertragsbruch m; ~г цуцлах einen Vertrag kündigen; харилцан туслалцах тухай ~ Vertrag über gegenseitige Hilfe &#13;
+2. Licht n; Beleuchtung f; ~ барих beleuchten; ~ шарлах Anbrechen der Morgendämmerung</definition>
+      <page>85</page>
+    </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гэрээний</cyrillic>
+      <definition>(Gen von гэрээ[н]) 1.) Vertrags-; vertraglich; ~ зүйл Vertragsartikel m; ~ торгуул Vertragsstrafe f; ~ тeсeл Vertragsentwurf m; ~ жинхэнэ эх[эн] Originaltext des Vertrages; ~ хугацаа[н] Vertragsfrist f</definition>
+      <page>85</page>
     </entry_item>
   </entries>
 </entry>

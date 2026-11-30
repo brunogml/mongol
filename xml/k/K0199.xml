@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K0199">
   <head>
     <unicode>ᠺᠠᠨᠠᠳᠠᠺᠥ</unicode>
@@ -22,7 +22,7 @@
         <example>
           <unicode>ᠭᠡᠨᠠᠳᠠᠵᠦ ᠳᠠᠶᠢᠰᠤᠨ ᠳ᠋‍‍ᠤ‍ᠷ ᠪᠠᠷᠢᠭᠳᠠᠬᠤ</unicode>
           <transcript>- -zy daisun dur bariγdaxu</transcript>
-          <definition> To be seized by the enemy by surprise.</definition>
+          <definition>To be seized by the enemy by surprise.</definition>
         </example>
       </examples>
     </entry_item>
@@ -50,14 +50,14 @@
       <dico>lamrd</dico>
       <unicode>ᠺᠠᠨᠠᠳᠠᠺᠥ</unicode>
       <cyrillic>ГЭНДЭХ</cyrillic>
-      <definition>гэнэдэх-ийг үз. </definition>
+      <definition>гэнэдэх-ийг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠺᠠᠨᠠᠳᠠᠺᠥ</unicode>
       <cyrillic>ГЭНЭДЭХ</cyrillic>
-      <definition>1) попасть врасплох, оплошать, поступать необдуманно, действовать неосторожно, дать захватить себя врасплох; гэнэдэхээс болгоомжлон в предотвращение неожиданности, всяких случайностей; 2) поддаваться на уловку. </definition>
+      <definition>1) попасть врасплох, оплошать, поступать необдуманно, действовать неосторожно, дать захватить себя врасплох; гэнэдэхээс болгоомжлон в предотвращение неожиданности, всяких случайностей; 2) поддаваться на уловку.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -66,6 +66,12 @@
       <cyrillic>гэндэх</cyrillic>
       <definition>эндэх, осолдох, алдах, буруудах; санамсаргүй байж гэндэв; хууртаж гэндэх; гэндэх гэдэг гэнэнийх.</definition>
       <page>169</page>
+    </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гэн[э]дэх</cyrillic>
+      <definition>Dummheiten machen, einen Fehltritt begehen; irritiert od unsicher werden; хуурдагш ~ hereinfallen (auf -д)</definition>
+      <page>84</page>
     </entry_item>
   </entries>
 </entry>

@@ -5,9 +5,13 @@
     <transcript>geriyesü</transcript>
     <transcript2>geriyesö</transcript2>
     <cyrillic>гэрээс</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>K1562</ref>
   </see_also>
+  <derivatives>
+    <ref>K1565</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -21,27 +25,27 @@
         <example>
           <unicode>ᠭᠡᠷᠢᠶᠠᠰᠥ ᠺᠢᠺᠦ</unicode>
           <transcript>-- kiky</transcript>
-          <definition> To make a will.</definition>
+          <definition>To make a will.</definition>
         </example>
         <example>
           <unicode>ᠭᠡᠷᠢᠶᠠᠰᠥ ᠨᠣᠮᠯᠠᠯ</unicode>
           <transcript>-- nomlal</transcript>
-          <definition> Will, testament.</definition>
+          <definition>Will, testament.</definition>
         </example>
         <example>
           <unicode>ᠭᠡᠷᠢᠶᠠᠰᠥ ᠲᠠᠯᠪᠢᠬᠤ</unicode>
           <transcript>-- talbixu</transcript>
-          <definition> To bequeath, make one's will.</definition>
+          <definition>To bequeath, make one's will.</definition>
         </example>
         <example>
           <unicode>ᠭᠡᠷᠢᠶᠠᠰᠥ ᠦᠭᠡ</unicode>
           <transcript>-- yge</transcript>
-          <definition> Last admonitions (as of a parent on death bed to children, etc.}, Will, testament, bequest.</definition>
+          <definition>Last admonitions (as of a parent on death bed to children, etc.}, Will, testament, bequest.</definition>
         </example>
         <example>
           <unicode>ᠭᠡᠷᠢᠶᠠᠰᠥ ᠵᠠᠷᠯᠢᠭ</unicode>
           <transcript>--zarliγ</transcript>
-          <definition> Last Will, testament, bequest, heirloom.</definition>
+          <definition>Last Will, testament, bequest, heirloom.</definition>
         </example>
       </examples>
     </entry_item>
@@ -83,8 +87,14 @@
       <dico>lamrd</dico>
       <unicode>ᠺᠠᠷᠢᠶᠠᠰᠥ</unicode>
       <cyrillic>ГЭРЭЭС</cyrillic>
-      <definition>1) завет, завещание; последняя воля; гэрээс тавих / гэрээс хийх делать завещание, завещать; гэрээс үг завет, завещание; гэрээсээ хэлэх высказывать последнюю волю; 2) наследственное или из рода в род переходящее имущество. </definition>
+      <definition>1) завет, завещание; последняя воля; гэрээс тавих / гэрээс хийх делать завещание, завещать; гэрээс үг завет, завещание; гэрээсээ хэлэх высказывать последнюю волю; 2) наследственное или из рода в род переходящее имущество.</definition>
       <page>0</page>
     </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гэрээс, гэрээслэл</cyrillic>
+      <definition>Testament n, Vermächtnis n; ~ хийх das Testament machen</definition>
+      <page>85</page>
+    </entry_item>
   </entries>
-<derivatives><ref>K1565</ref></derivatives></entry>
+</entry>
