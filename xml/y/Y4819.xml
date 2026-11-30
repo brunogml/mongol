@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y4819">
   <head>
-    <unicode>ᠵᠣᠷᠢᠬᠴᠢ</unicode>
-    <transcript>ǰoriγči</transcript>
-    <transcript2>yorigci</transcript2>
-    <cyrillic>зоригч</cyrillic>
-  </head><related_to>
+    <unicode>ᠵᠣᠷᠢᠬᠯᠠᠴᠢᠬᠠᠬᠣ</unicode>
+    <transcript>ǰoriγlačiqaqu</transcript>
+    <transcript2>yoriglacigago</transcript2>
+    <cyrillic>зориглочихох</cyrillic>
+  </head>
+  <related_to>
     <ref>Y4815</ref>
   </related_to>
   <entries>
@@ -13,7 +14,7 @@
       <dico>lamrd</dico>
       <unicode>ᠵᠣᠷᠢᠬᠯᠠᠴᠢᠬᠠᠬᠣ</unicode>
       <cyrillic>ЗОРИГЛОЧИХОХ</cyrillic>
-      <definition>зориглох-ын нэгэнтээ., стремиться. </definition>
+      <definition>зориглох-ын нэгэнтээ., стремиться.</definition>
       <page>0</page>
     </entry_item>
   </entries>

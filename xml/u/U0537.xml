@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="U0537">
   <head>
-    <unicode>ᠣᠩᠯᠢᠭᠣᠳ</unicode>
-    <transcript>ungliγud</transcript>
-    <transcript2>ongligod</transcript2>
-  </head><related_to>
+    <unicode>ᠣᠩᠰᠢᠴᠢᠬᠠᠬᠣ</unicode>
+    <transcript>ungsičiqaqu</transcript>
+    <transcript2>ongsicigago</transcript2>
+    <cyrillic>уншчихах</cyrillic>
+  </head>
+  <related_to>
     <ref>U0524</ref>
   </related_to>
   <entries>
@@ -20,7 +22,7 @@
       <dico>lamrd</dico>
       <unicode>ᠣᠩᠰᠢᠴᠢᠬᠠᠬᠣ</unicode>
       <cyrillic>УНШЧИХАХ</cyrillic>
-      <definition>унших-ын нэгэнтээ. </definition>
+      <definition>унших-ын нэгэнтээ.</definition>
       <page>0</page>
     </entry_item>
   </entries>

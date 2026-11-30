@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3347">
   <head>
-    <unicode>ᠺᠠᠷᠢᠺᠠ</unicode>
-    <transcript>karika</transcript>
+    <unicode>ᠭᠠᠷᠢᠬ ᠠ</unicode>
+    <transcript>γariq-a</transcript>
     <transcript2>gariga</transcript2>
-  </head><see_also>
-    <ref>Q3347</ref>
+    <cyrillic>гарахи</cyrillic>
+  </head>
+  <see_also>
+    <ref>Q3347a</ref>
   </see_also>
   <entries>
     <entry_item>
@@ -20,17 +22,17 @@
         <example>
           <unicode>ᠭᠠᠷᠢᠬ᠎ᠠ ᠡᠪᠡᠷ</unicode>
           <transcript>-- eber</transcript>
-          <definition> Curved horn.</definition>
+          <definition>Curved horn.</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠷᠢᠬ᠎ᠠ ᠨᠣᠬᠠᠢ</unicode>
-          <transcript>--noxai, </transcript>
+          <transcript>--noxai,</transcript>
           <definition>Dog with curved tail</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠷᠢᠬ᠎ᠠ ᠬᠤᠶᠠᠭ</unicode>
           <transcript>-- xujaγ</transcript>
-          <definition> Chain mail.</definition>
+          <definition>Chain mail.</definition>
         </example>
       </examples>
     </entry_item>
@@ -39,12 +41,6 @@
       <unicode>ᠭᠠᠷᠢᠬᠠ</unicode>
       <definition>anneau dans les oreilles,</definition>
       <page>1010</page>
-    </entry_item>
-    <entry_item>
-      <dico>Kowalewski</dico>
-      <unicode>ᠺᠠᠷᠢᠺᠠ</unicode>
-      <definition>faisseur, - ese: 2 action en général: 3 art, ou profession: 4 composition., oeuvre, commentaire; vers explicatif.</definition>
-      <page>2435</page>
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>

@@ -1,10 +1,10 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3239">
   <head>
-    <unicode>ᠺᠠᠷᠠᠪᠢᠨ</unicode>
-    <transcript>karabin</transcript>
-    <transcript2>garabin</transcript2>
-    <cyrillic>карабин</cyrillic>
+    <unicode>ᠬᠠᠷᠠᠬᠴᠢ</unicode>
+    <transcript>qaraγči</transcript>
+    <transcript2>garagci</transcript2>
+    <cyrillic>харагч</cyrillic>
   </head>
   <entries>
     <entry_item>
@@ -19,7 +19,7 @@
         <example>
           <unicode>ᠬᠠᠷᠠᠬᠴᠢ ᠭᠡᠭᠦᠦ</unicode>
           <transcript>-- gegyy</transcript>
-          <definition> Black mare.</definition>
+          <definition>Black mare.</definition>
         </example>
       </examples>
     </entry_item>
@@ -50,55 +50,41 @@
       <dico>Boberg</dico>
       <unicode>ᠬᠠᠷᠠᠬᠴᠢ</unicode>
       <uighur>qaraqčin</uighur>
-      <definition>Black (fem.). The tenth of the ten heavenly stems. </definition>
+      <definition>Black (fem.). The tenth of the ten heavenly stems.</definition>
       <page>550</page>
       <examples>
         <example>
-          <uighur>qaraqčin kegün</uighur>
+          <unicode>ᠬᠠᠷᠠᠬᠴᠢᠨ ᠺᠡᠭᠦᠨ</unicode>
           <definition>A black mare.</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
-      <dico>Chinese</dico>
-      <unicode>ᠺᠠᠷᠠᠪᠢᠨ</unicode>
-      <cyrillic>карабин</cyrillic>
-      <definition>〔名〕〈军〉卡宾枪，马枪.</definition>
-      <page>630</page>
-    </entry_item>
-    <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠷᠠᠬᠴᠢ</unicode>
       <cyrillic>ХАРАГЧ</cyrillic>
-      <definition>харагчин I-г үз., харагч гүү вороная кобыла. </definition>
+      <definition>харагчин I-г үз., харагч гүү вороная кобыла.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠷᠠᠬᠴᠢ</unicode>
       <cyrillic>ХАРАГЧИН</cyrillic>
-      <definition>I чёрная, чёрной масти (о самке домашних животных или птиц); харагчин ангал шувуу. каменка чёрная; харагчин үнээ чёрная корова; харагчин хараацай шувуу. чёрная ласточка. </definition>
+      <definition>I чёрная, чёрной масти (о самке домашних животных или птиц); харагчин ангал шувуу. каменка чёрная; харагчин үнээ чёрная корова; харагчин хараацай шувуу. чёрная ласточка.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠷᠠᠬᠴᠢ</unicode>
       <cyrillic>ХАРАГЧИН</cyrillic>
-      <definition>II название второго из пяти цветов, употреблявщихся в хронологии; харагчин усан үхэр жил год водяной чёрной коровы (1073 г. н.э. т.е. через 60 лет). </definition>
+      <definition>II название второго из пяти цветов, употреблявщихся в хронологии; харагчин усан үхэр жил год водяной чёрной коровы (1073 г. н.э. т.е. через 60 лет).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠷᠠᠬᠴᠢ</unicode>
       <cyrillic>ХАРАГЧИН</cyrillic>
-      <definition>III ург. овсянка горная. </definition>
-      <page>0</page>
-    </entry_item>
-    <entry_item>
-      <dico>lamrd</dico>
-      <unicode>ᠬᠠᠷᠠᠬᠴᠢ</unicode>
-      <cyrillic>КАРАБИН</cyrillic>
-      <definition>карабин; карабин буу карабин. </definition>
+      <definition>III ург. овсянка горная.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -106,13 +92,6 @@
       <cyrillic>харагч[ин]</cyrillic>
       <definition>Tierweibchen schwarz; ~ гүү[н] schwarze Stute</definition>
       <page>293</page>
-    </entry_item>
-    <entry_item>
-      <dico>cevel</dico>
-      <unicode>ᠺᠠᠷᠠᠪᠢᠨ</unicode>
-      <cyrillic>карабин</cyrillic>
-      <definition>морин цэргийн богино винтов буу.</definition>
-      <page>313</page>
     </entry_item>
     <entry_item>
       <dico>cevel</dico>

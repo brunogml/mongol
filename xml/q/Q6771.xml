@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6771">
   <head>
-    <unicode>ᠭᠣᠷᠠᠩᠬᠣᠳᠠᠬᠣ</unicode>
-    <transcript>γurangqudaqu</transcript>
+    <unicode>ᠭᠣᠷᠠᠩᠭᠣᠳᠠᠬᠣ</unicode>
+    <transcript>γurangγudaqu</transcript>
     <transcript2>goranggodago</transcript2>
-    <cyrillic>гуринхдах</cyrillic>
-  </head><see_also>
+    <cyrillic>гурангадах</cyrillic>
+  </head>
+  <see_also>
     <ref>Q6766</ref>
-  
-    <ref>Q6771</ref>
+    <ref>Q6771a</ref>
   </see_also>
   <entries>
     <entry_item>
@@ -22,7 +22,7 @@
       <dico>lamrd</dico>
       <unicode>ᠭᠣᠷᠠᠩᠭᠣᠳᠠᠬᠣ</unicode>
       <cyrillic>ГУРАНГАДАХ</cyrillic>
-      <definition>гурангалах-ыг үз. </definition>
+      <definition>гурангалах-ыг үз.</definition>
       <page>0</page>
     </entry_item>
   </entries>

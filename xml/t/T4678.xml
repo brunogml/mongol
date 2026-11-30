@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T4678">
   <head>
-    <unicode>ᠲᠠᠺᠳᠠᠺᠠᠯᠵᠠᠺᠥ</unicode>
-    <transcript>tegdegelǰekü</transcript>
-    <transcript2>degdegelcegö</transcript2>
-    <cyrillic>тэгдгэлзэх</cyrillic>
-  </head><related_to>
+    <unicode>ᠳᠠᠺᠳᠠᠺᠠᠯᠠᠺᠥ</unicode>
+    <transcript>degdegelekü</transcript>
+    <transcript2>degdegelegö</transcript2>
+    <cyrillic>дэгдээлэх</cyrillic>
+  </head>
+  <related_to>
     <ref>T4312</ref>
   </related_to>
   <entries>
@@ -13,7 +14,7 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠺᠳᠠᠺᠠᠯᠠᠺᠥ</unicode>
       <cyrillic>ДЭГДЭЭЛЭХ</cyrillic>
-      <definition>высиживать птенцов, выводить птенцов. </definition>
+      <definition>высиживать птенцов, выводить птенцов.</definition>
       <page>0</page>
     </entry_item>
   </entries>
