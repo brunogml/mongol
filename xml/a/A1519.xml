@@ -108,19 +108,24 @@
     <entry_item>
       <dico>Bawden</dico>
       <cyrillic>аврал</cyrillic>
-      <definition>protection, deliverance, rescue, salvation, advice, ламын авралд багтах to enjoy the protection of a lama (Buddh.), аврал асуух  (=аврал гуйх, аврал эрэх)to ask (a lama) for advice, аврал буулгах  to deliver advice, аврал гүрэм  religious ceremonies or exorcisms performed in order to treat disease, аврал ном  recitations on behalf of a sick person</definition>
+      <definition>protection, deliverance, rescue, salvation, advice, &#13;
+ламын авралд багтах to enjoy the protection of a lama (Buddh.), &#13;
+аврал асуух  (=аврал гуйх, аврал эрэх)to ask (a lama) for advice, &#13;
+аврал буулгах  to deliver advice, &#13;
+аврал гүрэм  religious ceremonies or exorcisms performed in order to treat disease, &#13;
+аврал ном  recitations on behalf of a sick person</definition>
       <page>3</page>
-    </entry_item>
-    <entry_item>
-      <dico>Vietze</dico>
-      <cyrillic>аврал</cyrillic>
-      <definition>Rettung f; зовлонгоос салахын ~ эрэх Rettung aus der Not suchen</definition>
-      <page>21</page>
     </entry_item>
     <entry_item>
       <dico>Bawden</dico>
       <cyrillic>авралүй</cyrillic>
       <definition>rettungslos</definition>
+      <page>21</page>
+    </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>аврал</cyrillic>
+      <definition>Rettung f; зовлонгоос салахын ~ эрэх Rettung aus der Not suchen</definition>
       <page>21</page>
     </entry_item>
     <entry_item>
@@ -131,4 +136,11 @@
       <page>16</page>
     </entry_item>
   </entries>
-<derivatives><ref>A1520</ref><ref>A1520a</ref><ref>A1521</ref><ref>A1522</ref><ref>A1523</ref></derivatives></entry>
+  <derivatives>
+    <ref>A1520</ref>
+    <ref>A1520a</ref>
+    <ref>A1521</ref>
+    <ref>A1522</ref>
+    <ref>A1523</ref>
+  </derivatives>
+</entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A2038">
   <head>
     <unicode>ᠠᠳᠠᠶᠢᠷ</unicode>
@@ -96,9 +96,15 @@
     </entry_item>
     <entry_item>
       <dico>Bawden</dico>
-      <cyrillic>адайр</cyrillic>
-      <definition>"адайр /1</definition>
-      <page>########prickly, quarrelsome####"####</page>
+      <cyrillic>адайр /1</cyrillic>
+      <definition>prickly, quarrelsome</definition>
+      <page>6</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>адайр /2</cyrillic>
+      <definition>heavy, cumbersome (Bur.)</definition>
+      <page>6</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A3413">
   <head>
     <unicode>ᠠᠺᠠᠳᠧᠮᠢᠴᠢ</unicode>
@@ -42,6 +42,12 @@
       <cyrillic>академич</cyrillic>
       <definition>шинжлэх ухааны академийн жинхэнэ гишүүн.</definition>
       <page>28</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>академич</cyrillic>
+      <definition>academician</definition>
+      <page>10</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A2539">
   <head>
     <unicode>ᠠᠯᠪᠢᠨ</unicode>
@@ -90,7 +90,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>албин</cyrillic>
-      <definition>1. böser Geist; Irrlicht n
+      <definition>1. böser Geist; Irrlicht n
+
 2. Chem Kobalt n</definition>
       <page>27</page>
     </entry_item>
@@ -100,6 +101,19 @@
       <cyrillic>албин</cyrillic>
       <definition>ардын домогт нэгэн зүйл ад,ад албан&lt;хорш&gt;.</definition>
       <page>30</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>албин /1</cyrillic>
+      <definition>evil spirit,&#13;
+албин гэрэл	will-o'-the-wisp</definition>
+      <page>11</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>албин /2</cyrillic>
+      <definition>cobalt</definition>
+      <page>11</page>
     </entry_item>
   </entries>
 </entry>

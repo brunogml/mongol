@@ -52,7 +52,8 @@
     <entry_item>
       <dico>Bawden</dico>
       <cyrillic>авч</cyrillic>
-      <definition>though, although, §гол жижиг авч though the stream was small авч үзэх  to look at, to consider авч хэлэлцэх  to take up, to discuss, авч хэрэглэх  to take (steps, measures), to take over, to adopt, авч явуулах  to take (steps, measures)</definition>
+      <definition>though, although, &#13;
+§ гол жижиг авч though the stream was small</definition>
       <page>4</page>
     </entry_item>
     <entry_item>
@@ -69,4 +70,7 @@
       <page>22</page>
     </entry_item>
   </entries>
-<derivatives><ref>A1343</ref></derivatives></entry>
+  <derivatives>
+    <ref>A1343</ref>
+  </derivatives>
+</entry>

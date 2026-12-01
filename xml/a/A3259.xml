@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A3259">
   <head>
     <unicode>ᠠᠵᠢᠬᠴᠢ</unicode>
@@ -36,13 +36,17 @@
     <entry_item>
       <dico>Bawden</dico>
       <cyrillic>ажигч</cyrillic>
-      <definition>observant,</definition>
+      <definition>observant,&#13;
+ажигч бус	unobservant,&#13;
+ажигч гярхай	sharp-eyed, observant,&#13;
+ажигч нүд	sharp eye, keen eye</definition>
       <page>7</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>ажигч</cyrillic>
-      <definition>1. Beobachter m 
+      <definition>1. Beobachter m 
+
 2. wachsam, scharfsichtig</definition>
       <page>25</page>
     </entry_item>

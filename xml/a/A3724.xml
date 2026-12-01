@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A3724">
   <head>
     <unicode>ᠠᠶᠢᠷᠠᠬᠯᠠᠬᠣ</unicode>
@@ -66,7 +66,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>айраглах</cyrillic>
-      <definition>1. Kumys ansetzen 
+      <definition>1. Kumys ansetzen 
+
 2. Gliederschmerzen haben</definition>
       <page>26</page>
     </entry_item>
@@ -76,6 +77,12 @@
       <cyrillic>айраглах</cyrillic>
       <definition>1. сүүг хөрөнгөлөн исгэх;2. жимс ногоо зэрэг гутаж гэмтэх.</definition>
       <page>27</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>айраглах</cyrillic>
+      <definition>to make айраг</definition>
+      <page>10</page>
     </entry_item>
   </entries>
 </entry>

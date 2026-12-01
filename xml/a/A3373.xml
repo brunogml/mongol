@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A3373">
   <head>
     <unicode>ᠠᠵᠢᠷᠠᠬᠣ</unicode>
@@ -127,7 +127,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>ажрах</cyrillic>
-      <definition>1. beachten, bemerken 
+      <definition>1. beachten, bemerken 
+
 2. alt ehrerb gehen od kommen</definition>
       <page>25</page>
     </entry_item>
@@ -155,6 +156,18 @@
       <cyrillic>ажрах</cyrillic>
       <definition>ирэх, одох, орших, нөгцөхийн хүндэтгэл.</definition>
       <page>25</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ажрах</cyrillic>
+      <definition>to pay attention to, to heed, to notice</definition>
+      <page>8</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ажрахгүй</cyrillic>
+      <definition>to pay no attention, to ignore, to be indifferent</definition>
+      <page>8</page>
     </entry_item>
   </entries>
 </entry>

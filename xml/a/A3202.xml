@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A3202">
   <head>
     <unicode>ᠠᠵᠠᠷ</unicode>
@@ -83,15 +83,23 @@
     </entry_item>
     <entry_item>
       <dico>Bawden</dico>
-      <cyrillic>азар</cyrillic>
-      <definition>"азар /1</definition>
-      <page>########teacher, чулуун хуруут азар the ""Stone-fingered Teacher"" of Mongol legend, who came from India to Mongolia seeking the realm of Shambhala (Skr.)"####</page>
+      <cyrillic>азар /1</cyrillic>
+      <definition>teacher, &#13;
+чулуун хуруут азар the "Stone-fingered Teacher" of Mongol legend, who came from India to Mongolia seeking the realm of Shambhala (Skr.)</definition>
+      <page>8</page>
     </entry_item>
     <entry_item>
       <dico>Bawden</dico>
-      <cyrillic>азар</cyrillic>
-      <definition>"азар /2</definition>
-      <page>########Calligonum (hot.), (also Торлог), Монгол азар C. mongolicum (also Торлог)"####8</page>
+      <cyrillic>азар /2</cyrillic>
+      <definition>Calligonum (hot.), (also Торлог), &#13;
+Монгол азар C. mongolicum (also Торлог)</definition>
+      <page>8</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>азар бузар</cyrillic>
+      <definition>(see бузар азар)</definition>
+      <page>8</page>
     </entry_item>
     <entry_item>
       <dico>cevel</dico>

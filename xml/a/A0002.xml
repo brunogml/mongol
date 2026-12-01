@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A0002">
   <head>
     <unicode>ᠠᠢ</unicode>
@@ -261,6 +261,21 @@
       <cyrillic>ай /3</cyrillic>
       <definition>тооны үгтэй хоршиж олны шинж утгыг нэмэх.</definition>
       <page>26</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ай /1</cyrillic>
+      <definition>(ай даа) oh!,&#13;
+ай гэгээн	oh my goodness!,&#13;
+ай зайлуул	(=ай хөөрхий)alas, poor thing!,&#13;
+ай халаг минь	oh dear!, alas!</definition>
+      <page>9</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ай /2</cyrillic>
+      <definition>category</definition>
+      <page>9</page>
     </entry_item>
   </entries>
 </entry>

@@ -155,7 +155,9 @@
     <entry_item>
       <dico>Bawden</dico>
       <cyrillic>агуулах</cyrillic>
-      <definition>1. to store 2. to contain 3. (агуулах байр) store, warehouse</definition>
+      <definition>1. to store &#13;
+2. to contain &#13;
+3. (агуулах байр) store, warehouse</definition>
       <page>5</page>
     </entry_item>
     <entry_item>
@@ -174,4 +176,7 @@
       <page>21</page>
     </entry_item>
   </entries>
-<see_also><ref>A0870</ref></see_also></entry>
+  <see_also>
+    <ref>A0870</ref>
+  </see_also>
+</entry>

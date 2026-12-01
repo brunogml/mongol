@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A3788">
   <head>
     <unicode>ᠠᠶᠣᠮᠠᠬᠠᠢ</unicode>
@@ -45,6 +45,12 @@
       <cyrillic>аюумхай</cyrillic>
       <definition>аймхай.</definition>
       <page>60</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>аймхай</cyrillic>
+      <definition>(аймхай хулчгар,аймхай шалчгар) (see аймтгай)</definition>
+      <page>10</page>
     </entry_item>
   </entries>
 </entry>

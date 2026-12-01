@@ -133,7 +133,7 @@
     "ref": "A0015",
     "transcript": "autobüs",
     "transcript2": "aodobös",
-    "unicode": "ᠠᠤᠢᠲ᠋ᠤᠪᠤᠢᠰ",
+    "unicode": "ᠠᠦ᠋ᠲ᠋ᠣᠪᠦ᠋ᠰ",
     "cyrillic": "автобус",
     "page": "12",
     "sense_no": "",
@@ -248,9 +248,9 @@
   },
   {
     "ref": "A0027",
-    "transcript": "automeqaniγči",
+    "transcript": "automeqanigči",
     "transcript2": "aodomeganigci",
-    "unicode": "ᠠᠤᠢᠲ᠋ᠤᠮᠧᠬᠠᠨᠢᠭᠴᠢ",
+    "unicode": "ᠠᠦ᠋ᠲ᠋ᠣᠮᠧᠬᠠᠨᠢᠺᠴᠢ",
     "cyrillic": "автомеханикч",
     "page": "13",
     "sense_no": "",
@@ -4589,6 +4589,19 @@
     "_item_unicode": "ᠠᠭᠠᠭᠠᠷᠬᠠᠬᠤ"
   },
   {
+    "ref": "A0484",
+    "transcript": "aγaqu",
+    "transcript2": "agago",
+    "unicode": "ᠠᠭᠠᠬᠣ",
+    "cyrillic": "агах",
+    "page": "17",
+    "sense_no": "",
+    "def": "〔动〕①变干，干涸，枯萎；②疲倦，疲劳.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агах",
+    "_item_unicode": "ᠠᠭᠠᠬᠤ"
+  },
+  {
     "ref": "A0487",
     "transcript": "aγaγsiqu",
     "transcript2": "agagsigo",
@@ -5060,7 +5073,7 @@
     "ref": "A0532",
     "transcript": "aγasilγ-a",
     "transcript2": "agasilga",
-    "unicode": "ᠠᠭᠠᠰᠢᠯᠭ᠋ᠠ",
+    "unicode": "ᠠᠭᠠᠰᠢᠯᠭ ᠠ",
     "cyrillic": "аашлага",
     "page": "5",
     "sense_no": "",
@@ -5133,6 +5146,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "агаад",
     "_item_unicode": "ᠠᠭᠠᠳ"
+  },
+  {
+    "ref": "A0542",
+    "transcript": "aγatai",
+    "transcript2": "agadai",
+    "unicode": "ᠠᠭᠠᠳᠠᠢ",
+    "cyrillic": "аатай",
+    "page": "5",
+    "sense_no": "",
+    "def": "〔形〕参见 аат.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аатай",
+    "_item_unicode": "ᠠᠭᠠᠲᠠᠢ"
   },
   {
     "ref": "A0543",
@@ -5237,6 +5263,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "ахдах",
     "_item_unicode": "ᠠᠬᠠᠳᠠᠬᠤ"
+  },
+  {
+    "ref": "A0552",
+    "transcript": "aγadaqu",
+    "transcript2": "agadago",
+    "unicode": "ᠠᠭᠠᠳᠠᠬᠣ",
+    "cyrillic": "агадах",
+    "page": "",
+    "sense_no": "",
+    "def": "〔动〕缩坐，缩成一团.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агадах",
+    "_item_unicode": "ᠠᠭᠠᠳᠠᠬᠤ"
   },
   {
     "ref": "A0553",
@@ -5560,7 +5599,7 @@
     "sense_no": "4",
     "def": "〔名〕风俗习惯，风气，习气.",
     "_item_transcript": "",
-    "_item_cyrillic": "агааль",
+    "_item_cyrillic": "агааль /1",
     "_item_unicode": "ᠠᠭᠠᠯᠢ"
   },
   {
@@ -5573,7 +5612,7 @@
     "sense_no": "5",
     "def": "〔形〕慢的，缓慢的，慢性的：~ хүн 慢性子的人；~ яваарай 慢走，慢慢走吧.",
     "_item_transcript": "",
-    "_item_cyrillic": "агааль",
+    "_item_cyrillic": "агааль /2",
     "_item_unicode": "ᠠᠭᠠᠯᠢ"
   },
   {
@@ -5952,6 +5991,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "аалзархаг",
     "_item_unicode": "ᠠᠭᠠᠯᠵᠢᠷᠬᠠᠭ"
+  },
+  {
+    "ref": "A0611",
+    "transcript": "aγalǰirqaγu",
+    "transcript2": "agalcirgago",
+    "unicode": "ᠠᠭᠠᠯᠵᠢᠷᠬᠠᠭᠣ",
+    "cyrillic": "аалзархуу",
+    "page": "4",
+    "sense_no": "",
+    "def": "〔形〕像蜘蛛的，蜘蛛似的，蜘蛛般的.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аалзархуу",
+    "_item_unicode": "ᠠᠭᠠᠯᠵᠢᠷᠬᠠᠭᠤ"
   },
   {
     "ref": "A0612",
@@ -6591,6 +6643,19 @@
     "_item_unicode": "ᠠᠭᠠᠭᠢᠬᠤ"
   },
   {
+    "ref": "A0678",
+    "transcript": "aγakilaqu",
+    "transcript2": "agagilago",
+    "unicode": "ᠠᠭᠠᠬᠢᠯᠠᠬᠤ",
+    "cyrillic": "аахилах",
+    "page": "5",
+    "sense_no": "",
+    "def": "〔动〕急喘，气喘吁吁：аахилаж гүйх 气喘吁吁地跑步.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аахилах",
+    "_item_unicode": "ᠠᠭᠠᠬᠢᠯᠠᠬᠤ"
+  },
+  {
     "ref": "A0679",
     "transcript": "aγakilaγulqu",
     "transcript2": "agagilagolgo",
@@ -6761,7 +6826,7 @@
   },
   {
     "ref": "A0692",
-    "transcript": "aγariγ",
+    "transcript": "aγariq",
     "transcript2": "agarig",
     "unicode": "ᠠᠭᠠᠷᠢᠭ",
     "cyrillic": "аариг",
@@ -6770,6 +6835,19 @@
     "def": "〔名〕见 аараг.",
     "_item_transcript": "",
     "_item_cyrillic": "аариг",
+    "_item_unicode": "ᠠᠭᠠᠷᠢᠭ"
+  },
+  {
+    "ref": "A0692",
+    "transcript": "aγariq",
+    "transcript2": "agarig",
+    "unicode": "ᠠᠭᠠᠷᠢᠭ",
+    "cyrillic": "аариг",
+    "page": "5",
+    "sense_no": "2",
+    "def": "〔名〕①沟壑纵横地带，崎岖不平的丘陵地带；②死火山.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аараг",
     "_item_unicode": "ᠠᠭᠠᠷᠢᠭ"
   },
   {
@@ -6849,6 +6927,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "агар",
     "_item_unicode": "ᠠᠭᠡᠷᠤ"
+  },
+  {
+    "ref": "A0695",
+    "transcript": "aγaroul",
+    "transcript2": "agarool",
+    "unicode": "ᠠᠭᠠᠷᠤᠤᠯ",
+    "cyrillic": "ааруул",
+    "page": "5",
+    "sense_no": "",
+    "def": "〔名〕奶干，奶酒渣滓.",
+    "_item_transcript": "",
+    "_item_cyrillic": "ааруул",
+    "_item_unicode": "ᠠᠭᠠᠷᠤᠤᠯ"
   },
   {
     "ref": "A0699",
@@ -8060,6 +8151,19 @@
     "_item_unicode": "ᠠᠭᠣᠯᠵᠠᠭᠣᠯᠬᠣ"
   },
   {
+    "ref": "A0878",
+    "transcript": "aγulǰaγur",
+    "transcript2": "agolcagor",
+    "unicode": "ᠠᠭᠣᠯᠵᠠᠭᠣᠷ",
+    "cyrillic": "агуулзуур",
+    "page": "20",
+    "sense_no": "",
+    "def": "〔名〕〈植〉萝摩科.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агуулзуур",
+    "_item_unicode": "ᠠᠭᠤᠯᠵᠠᠭᠤᠷ"
+  },
+  {
     "ref": "A0879",
     "transcript": "aγulǰaburi",
     "transcript2": "agolcabori",
@@ -9178,6 +9282,19 @@
     "_item_unicode": "ᠠᠭᠠᠬᠤ"
   },
   {
+    "ref": "A1048",
+    "transcript": "aqbusba",
+    "transcript2": "agbosba",
+    "unicode": "ᠠᠬᠪᠣᠰᠪᠠ",
+    "cyrillic": "агвууваа",
+    "page": "17",
+    "sense_no": "",
+    "def": "〔名〕〈植〉那核婆.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агвуусваа",
+    "_item_unicode": "ᠠᠭᠪᠤᠰᠪᠠ"
+  },
+  {
     "ref": "A1049",
     "transcript": "aγsan",
     "transcript2": "agsan",
@@ -9384,6 +9501,32 @@
     "_item_transcript": "",
     "_item_cyrillic": "агсуулах /1",
     "_item_unicode": "ᠠᠭᠰᠠᠭᠤᠯᠬᠤ"
+  },
+  {
+    "ref": "A1066",
+    "transcript": "aγsaγurγ-a",
+    "transcript2": "agsagorga",
+    "unicode": "ᠠᠬᠰᠠᠭᠣᠷᠭ᠎ᠠ",
+    "cyrillic": "агсуурга",
+    "page": "19",
+    "sense_no": "",
+    "def": "〔名〕箭袋：сумны агсуурга 箭袋.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агсуурга",
+    "_item_unicode": "ᠠᠭᠰᠠᠭᠤᠷᠭ᠎ᠠ"
+  },
+  {
+    "ref": "A1067",
+    "transcript": "aγsaldaγ-a",
+    "transcript2": "agsaldaga",
+    "unicode": "ᠠᠬᠰᠠᠯᠳᠠᠭ᠎ᠠ",
+    "cyrillic": "агсалдаа",
+    "page": "19",
+    "sense_no": "",
+    "def": "〔名〕参见 туслалцаа.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агсалдаа",
+    "_item_unicode": "ᠠᠭᠰᠠᠯᠳᠠᠭ᠎ᠠ"
   },
   {
     "ref": "A1069",
@@ -10127,6 +10270,19 @@
     "_item_unicode": "ᠠᠺᠲ᠋"
   },
   {
+    "ref": "A1158",
+    "transcript": "aγdaγ-a",
+    "transcript2": "agdaga",
+    "unicode": "ᠠᠬᠳᠠᠭ᠎ᠠ",
+    "cyrillic": "агдага",
+    "page": "17",
+    "sense_no": "",
+    "def": "◊агдага агдага хийх 矮小的东西不断动作，摇摇晃晃.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агдага",
+    "_item_unicode": "ᠠᠭᠳᠠᠭ᠎ᠠ"
+  },
+  {
     "ref": "A1160",
     "transcript": "aγtaγanaqu",
     "transcript2": "agdaganago",
@@ -10309,6 +10465,32 @@
     "_item_unicode": "ᠠᠭᠲᠠᠴᠢᠨ"
   },
   {
+    "ref": "A1176",
+    "transcript": "aγdar",
+    "transcript2": "agdar",
+    "unicode": "ᠠᠬᠳᠠᠷ",
+    "cyrillic": "агдар",
+    "page": "17",
+    "sense_no": "",
+    "def": "〔名〕〈植〉萝蒂属.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агдар",
+    "_item_unicode": "ᠠᠭᠳᠠᠷ"
+  },
+  {
+    "ref": "A1177",
+    "transcript": "aγdarγana",
+    "transcript2": "agdargana",
+    "unicode": "ᠠᠬᠳᠠᠷᠭᠠᠨ᠎ᠠ",
+    "cyrillic": "агдаргана",
+    "page": "17",
+    "sense_no": "",
+    "def": "〔名〕〈植〉百合花.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агдаргана",
+    "_item_unicode": "ᠠᠭᠳᠠᠷᠭᠠᠨ᠎ᠠ"
+  },
+  {
     "ref": "A1179",
     "transcript": "aγduγ-a",
     "transcript2": "agdoga",
@@ -10452,6 +10634,19 @@
     "_item_unicode": "ᠠᠭᠳᠤᠯᠠᠭᠤᠯᠬᠤ"
   },
   {
+    "ref": "A1200",
+    "transcript": "aγdulqu",
+    "transcript2": "agdolgo",
+    "unicode": "ᠠᠬᠳᠣᠯᠬᠣ",
+    "cyrillic": "агдлах",
+    "page": "17",
+    "sense_no": "",
+    "def": "〔动〕强制，强押（人）：агдлан хүлэх 捆绑；агдлан хорих 强押（人）.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агдлах /1",
+    "_item_unicode": "ᠠᠭᠳᠤᠯᠬᠤ"
+  },
+  {
     "ref": "A1201",
     "transcript": "aγdulǰaqu",
     "transcript2": "agdolcago",
@@ -10554,6 +10749,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "аглага",
     "_item_unicode": "ᠠᠭᠯᠠᠭ᠎ᠠ"
+  },
+  {
+    "ref": "A1214",
+    "transcript": "aγlaγasiqu",
+    "transcript2": "aglagasigo",
+    "unicode": "ᠠᠬᠯᠠᠭᠠᠰᠢᠬᠣ",
+    "cyrillic": "аглагших",
+    "page": "18",
+    "sense_no": "",
+    "def": "〔动〕亲族关系变远，成远亲.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аглагаших",
+    "_item_unicode": "ᠠᠭᠯᠠᠭᠠᠰᠢᠬᠤ"
   },
   {
     "ref": "A1216",
@@ -10660,6 +10868,32 @@
     "_item_unicode": "ᠠᠭᠯᠢᠭᠤᠨ"
   },
   {
+    "ref": "A1235",
+    "transcript": "aγliγun",
+    "transcript2": "agligon",
+    "unicode": "ᠠᠬᠯᠢᠭᠣᠨ",
+    "cyrillic": "аглиун",
+    "page": "18",
+    "sense_no": "2",
+    "def": "〔形〕见 аглиун.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аглуун",
+    "_item_unicode": "ᠠᠭᠯᠢᠭᠤᠨ"
+  },
+  {
+    "ref": "A1235",
+    "transcript": "aγliγun",
+    "transcript2": "agligon",
+    "unicode": "ᠠᠬᠯᠢᠭᠣᠨ",
+    "cyrillic": "аглиун",
+    "page": "20",
+    "sense_no": "3",
+    "def": "〔名〕黏性，黏度：агулиун хэмжүүр 黏度计.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агулиун",
+    "_item_unicode": "ᠠᠭᠯᠢᠭᠤᠨ"
+  },
+  {
     "ref": "A1236",
     "transcript": "aγliγunsil",
     "transcript2": "agligonsil",
@@ -10725,6 +10959,19 @@
     "_item_unicode": "ᠠᠭᠯᠢᠭᠤᠰᠬᠤ"
   },
   {
+    "ref": "A1241",
+    "transcript": "aγliγusqu",
+    "transcript2": "agligosgo",
+    "unicode": "ᠠᠬᠯᠢᠭᠣᠰᠬᠣ",
+    "cyrillic": "аглуусах",
+    "page": "18",
+    "sense_no": "2",
+    "def": "〔动〕变得更稠密，变得更紧凑.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аглиусах",
+    "_item_unicode": "ᠠᠭᠯᠢᠭᠤᠰᠬᠤ"
+  },
+  {
     "ref": "A1242",
     "transcript": "aγliγudaqu",
     "transcript2": "agligodago",
@@ -10775,6 +11022,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "агзага",
     "_item_unicode": "ᠠᠭᠵᠠᠭ᠎ᠠ"
+  },
+  {
+    "ref": "A1247",
+    "transcript": "aqčaqai",
+    "transcript2": "agcagai",
+    "unicode": "ᠠᠬᠴᠠᠬᠠᠢ",
+    "cyrillic": "агчаахай",
+    "page": "20",
+    "sense_no": "",
+    "def": "〔名〕〈植〉白鲜属.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агчаахай",
+    "_item_unicode": "ᠠᠭᠴᠠᠬᠠᠢ"
   },
   {
     "ref": "A1248",
@@ -10946,11 +11206,37 @@
     "_item_unicode": "ᠠᠭᠴᠠᠬᠠᠢ"
   },
   {
+    "ref": "A1266",
+    "transcript": "aγčiγaqu",
+    "transcript2": "agcigago",
+    "unicode": "ᠠᠬᠴᠢᠭᠠᠬᠣ",
+    "cyrillic": "агчаах",
+    "page": "21",
+    "sense_no": "",
+    "def": "〔动〕агчих 的使动态.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агчаах",
+    "_item_unicode": "ᠠᠭᠴᠢᠭᠠᠬᠤ"
+  },
+  {
+    "ref": "A1267",
+    "transcript": "aγčiγaγur",
+    "transcript2": "agcigagor",
+    "unicode": "ᠠᠬᠴᠢᠭᠠᠭᠣᠷ",
+    "cyrillic": "агчаагуур",
+    "page": "21",
+    "sense_no": "",
+    "def": "〔名〕抽缩器，压缩机.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агшаагуур",
+    "_item_unicode": "ᠠᠭᠰᠢᠭᠠᠭᠤᠷ"
+  },
+  {
     "ref": "A1273",
-    "transcript": "aqǰiqu",
+    "transcript": "aγčiqu",
     "transcript2": "agcigo",
-    "unicode": "ᠠᠬᠵᠢᠬᠣ",
-    "cyrillic": "",
+    "unicode": "ᠠᠬᠴᠢᠬᠣ",
+    "cyrillic": "агчих",
     "page": "21",
     "sense_no": "",
     "def": "〔动〕收缩，缩短，变短，缩水，缩小：эрээн даавуу угаахад агчдаг 花布洗涤时要缩短；~ саа 〈医〉痉挛性麻痹.",
@@ -11035,6 +11321,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "агчаах",
     "_item_unicode": "ᠠᠭᠴᠢᠭᠠᠬᠤ"
+  },
+  {
+    "ref": "A1288",
+    "transcript": "aqramba",
+    "transcript2": "agramba",
+    "unicode": "ᠠᠬᠷᠠᠮᠪᠠ",
+    "cyrillic": "аграмба",
+    "page": "18",
+    "sense_no": "",
+    "def": "〔名〕〈宗〉佛教的一种职称.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агримба",
+    "_item_unicode": "ᠠᠭᠷᠠᠮᠪᠠ"
   },
   {
     "ref": "A1288a",
@@ -11142,7 +11441,7 @@
   },
   {
     "ref": "A1293",
-    "transcript": "agrotekniγ",
+    "transcript": "agroteknik",
     "transcript2": "agrodegnig",
     "unicode": "ᠠᠭᠷᠣᠲ᠋ᠧᠺᠨᠢᠺ",
     "cyrillic": "агротехник",
@@ -11155,7 +11454,7 @@
   },
   {
     "ref": "A1294",
-    "transcript": "agrotekniγči",
+    "transcript": "agroteknigči",
     "transcript2": "agrodegnigci",
     "unicode": "ᠠᠭᠷᠣᠲ᠋ᠧᠺᠨᠢᠺᠴᠢ",
     "cyrillic": "агротехникч",
@@ -11291,19 +11590,6 @@
     "cyrillic": "авга",
     "page": "8",
     "sense_no": "3",
-    "def": "〔名〕〈植〉荠菜.",
-    "_item_transcript": "",
-    "_item_cyrillic": "авга /3",
-    "_item_unicode": "ᠠᠪᠤᠭ᠎ᠠ"
-  },
-  {
-    "ref": "A1300",
-    "transcript": "abaγ-a",
-    "transcript2": "abaga",
-    "unicode": "ᠠᠪᠠᠭ᠎ᠠ",
-    "cyrillic": "авга",
-    "page": "8",
-    "sense_no": "4",
     "def": "〔名〕阿巴嘎（内蒙古一旗名）.",
     "_item_transcript": "",
     "_item_cyrillic": "Авга /2",
@@ -11317,23 +11603,23 @@
     "cyrillic": "авгай",
     "page": "8",
     "sense_no": "",
-    "def": "〔名〕参见 гуай;先生，君，兄，老兄（对长者尊称，用于人名后）：Дамдинсүрэн ~ 达木丁苏伦先生.",
-    "_item_transcript": "",
-    "_item_cyrillic": "авгай /1",
-    "_item_unicode": "ᠠᠪᠤᠭᠠᠢ"
-  },
-  {
-    "ref": "A1301",
-    "transcript": "abaγai",
-    "transcript2": "abagai",
-    "unicode": "ᠠᠪᠠᠭᠠᠢ",
-    "cyrillic": "авгай",
-    "page": "8",
-    "sense_no": "2",
     "def": "〔名〕①老妇，尼姑；②夫人，妻子.",
     "_item_transcript": "",
     "_item_cyrillic": "авгай /2",
     "_item_unicode": "ᠠᠪᠠᠭᠠᠢ"
+  },
+  {
+    "ref": "A1302",
+    "transcript": "abaqai",
+    "transcript2": "abagai",
+    "unicode": "ᠠᠪᠠᠬᠠᠢ",
+    "cyrillic": "авхай",
+    "page": "13",
+    "sense_no": "",
+    "def": "〔名〕（称呼名门贵族之女）小姐，女士 ：авхайн ааш 小姐脾气.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авхай",
+    "_item_unicode": "ᠠᠪᠠᠬᠠᠢ"
   },
   {
     "ref": "A1303",
@@ -11386,6 +11672,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "авгалдай /2",
     "_item_unicode": "ᠠᠪᠠᠭᠠᠯᠳᠠᠢ"
+  },
+  {
+    "ref": "A1315",
+    "transcript": "abaγayitai",
+    "transcript2": "abagayidai",
+    "unicode": "ᠠᠪᠠᠭᠠᠶᠢᠲᠠᠢ",
+    "cyrillic": "авгaйтай",
+    "page": "13",
+    "sense_no": "",
+    "def": "〔名〕女士，夫人.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авхайтан",
+    "_item_unicode": "ᠠᠪᠠᠬᠠᠢᠲᠠᠨ"
   },
   {
     "ref": "A1322",
@@ -11518,6 +11817,32 @@
     "_item_unicode": "ᠠᠪᠠᠯᠠᠯᠲᠠ"
   },
   {
+    "ref": "A1334",
+    "transcript": "abalalduqu",
+    "transcript2": "abalaldogo",
+    "unicode": "ᠠᠪᠠᠯᠠᠯᠳᠣᠬᠣ",
+    "cyrillic": "авлалдах",
+    "page": "10",
+    "sense_no": "",
+    "def": "〔名〕①авлах 的互动态；②互相纠缠，争斗，殴斗.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авлалдах",
+    "_item_unicode": "ᠠᠪᠠᠯᠠᠯᠳᠤᠬᠤ"
+  },
+  {
+    "ref": "A1335",
+    "transcript": "abalalčaqu",
+    "transcript2": "abalalcago",
+    "unicode": "ᠠᠪᠠᠯᠠᠯᠴᠠᠬᠣ",
+    "cyrillic": "авлалцах",
+    "page": "10",
+    "sense_no": "",
+    "def": "〔动〕①авлах 的共动态；②一起争斗，纠缠，斗殴，打群架.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авлалцах",
+    "_item_unicode": "ᠠᠪᠠᠯᠠᠯᠴᠠᠬᠤ"
+  },
+  {
     "ref": "A1336",
     "transcript": "abalaǰaγaqu",
     "transcript2": "abalacagago",
@@ -11583,6 +11908,19 @@
     "_item_unicode": "ᠠᠪᠠᠴᠢᠭᠤᠯᠬᠤ"
   },
   {
+    "ref": "A1348",
+    "transcript": "abaču",
+    "transcript2": "abaco",
+    "unicode": "ᠠᠪᠠᠴᠣ",
+    "cyrillic": "авч",
+    "page": "14",
+    "sense_no": "",
+    "def": "〔连〕参见 боловч.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авч",
+    "_item_unicode": "ᠠᠪᠠᠴᠤ"
+  },
+  {
     "ref": "A1349",
     "transcript": "abayilaqu",
     "transcript2": "abayilago",
@@ -11609,6 +11947,19 @@
     "_item_unicode": "ᠠᠪᠠᠷ"
   },
   {
+    "ref": "A1353",
+    "transcript": "abarai",
+    "transcript2": "abarai",
+    "unicode": "ᠠᠪᠠᠷᠠᠢ",
+    "cyrillic": "аврай",
+    "page": "11",
+    "sense_no": "",
+    "def": "〔名〕〈植〉芒果.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аврай",
+    "_item_unicode": "ᠠᠪᠠᠷᠠᠢ"
+  },
+  {
     "ref": "A1356",
     "transcript": "abari",
     "transcript2": "abari",
@@ -11632,6 +11983,19 @@
     "def": "见 ~ өвс 〈植〉爬墙虎.",
     "_item_transcript": "",
     "_item_cyrillic": "авирх",
+    "_item_unicode": "ᠠᠪᠠᠷᠢᠬᠤ"
+  },
+  {
+    "ref": "A1359",
+    "transcript": "abariqu",
+    "transcript2": "abarigo",
+    "unicode": "ᠠᠪᠠᠷᠢᠬᠣ",
+    "cyrillic": "авирах",
+    "page": "9",
+    "sense_no": "2",
+    "def": "〔动〕爬上，攀登，登高，上：мод өөд авирах 上树，爬树；уул өөд авирах 爬山，登山；авирах өвс 〈植〉爬山虎.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авирах",
     "_item_unicode": "ᠠᠪᠠᠷᠢᠬᠤ"
   },
   {
@@ -11726,6 +12090,19 @@
     "_item_unicode": "ᠠᠪᠠᠷᠢᠮᠠᠲᠠᠭᠠᠢ"
   },
   {
+    "ref": "A1374",
+    "transcript": "abarimar",
+    "transcript2": "abarimar",
+    "unicode": "ᠠᠪᠠᠷᠢᠮᠠᠷ",
+    "cyrillic": "авирмаар",
+    "page": "10",
+    "sense_no": "",
+    "def": "〔形〕可爬上的，易攀登的.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авирмаар",
+    "_item_unicode": "ᠠᠪᠠᠷᠢᠮᠠᠷ"
+  },
+  {
     "ref": "A1375",
     "transcript": "abarimar-a",
     "transcript2": "abarimar-a",
@@ -11804,21 +12181,8 @@
     "_item_unicode": "ᠠᠪᠢᠳᠠ"
   },
   {
-    "ref": "A1388",
-    "transcript": "abida",
-    "transcript2": "abida",
-    "unicode": "ᠠᠪᠢᠳᠠ",
-    "cyrillic": "авид",
-    "page": "9",
-    "sense_no": "2",
-    "def": "〔名〕〈宗〉阿弥陀佛.",
-    "_item_transcript": "",
-    "_item_cyrillic": "авида",
-    "_item_unicode": "ᠠᠪᠢᠳᠠ"
-  },
-  {
     "ref": "A1390",
-    "transcript": "abidarma",
+    "transcript": "abidarm-a",
     "transcript2": "abidarma",
     "unicode": "ᠠᠪᠢᠳᠠᠷᠮ᠎ᠠ",
     "cyrillic": "авидарма",
@@ -11833,36 +12197,10 @@
     "ref": "A1392",
     "transcript": "abiči",
     "transcript2": "abici",
-    "unicode": "ᠠᠪᠢᠼᠢ",
+    "unicode": "ᠠᠪᠢᠽᠢ",
     "cyrillic": "авиз",
     "page": "9",
     "sense_no": "",
-    "def": "〔名〕汇款通知单，发货单.",
-    "_item_transcript": "",
-    "_item_cyrillic": "авиз",
-    "_item_unicode": "ᠠᠪᠢᠽ"
-  },
-  {
-    "ref": "A1392",
-    "transcript": "abiči",
-    "transcript2": "abici",
-    "unicode": "ᠠᠪᠢᠼᠢ",
-    "cyrillic": "авиз",
-    "page": "9",
-    "sense_no": "2",
-    "def": "〔名〕〈天〉牛宿.",
-    "_item_transcript": "",
-    "_item_cyrillic": "авизий",
-    "_item_unicode": "ᠠᠪᠢᠽᠢ"
-  },
-  {
-    "ref": "A1392",
-    "transcript": "abiči",
-    "transcript2": "abici",
-    "unicode": "ᠠᠪᠢᠼᠢ",
-    "cyrillic": "авиз",
-    "page": "9",
-    "sense_no": "3",
     "def": "〔名〕〈天〉牛宿.",
     "_item_transcript": "",
     "_item_cyrillic": "авизий",
@@ -12298,6 +12636,32 @@
     "_item_unicode": "ᠠᠪᠤᠩᠭᠠᠷ"
   },
   {
+    "ref": "A1442",
+    "transcript": "abuγ-a",
+    "transcript2": "aboga",
+    "unicode": "ᠠᠪᠣᠭ᠎ᠠ",
+    "cyrillic": "абга",
+    "page": "8",
+    "sense_no": "",
+    "def": "〔名〕〈植〉荠菜.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авга /3",
+    "_item_unicode": "ᠠᠪᠤᠭ᠎ᠠ"
+  },
+  {
+    "ref": "A1443",
+    "transcript": "abuγai",
+    "transcript2": "abogai",
+    "unicode": "ᠠᠪᠣᠭᠠᠢ",
+    "cyrillic": "авгай",
+    "page": "8",
+    "sense_no": "",
+    "def": "〔名〕参见 гуай;先生，君，兄，老兄（对长者尊称，用于人名后）：Дамдинсүрэн ~ 达木丁苏伦先生.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авгай /1",
+    "_item_unicode": "ᠠᠪᠤᠭᠠᠢ"
+  },
+  {
     "ref": "A1445",
     "transcript": "abuγal",
     "transcript2": "abogal",
@@ -12387,19 +12751,6 @@
     "_item_transcript": "",
     "_item_cyrillic": "авгайцуул /1",
     "_item_unicode": "ᠠᠪᠤᠭᠠᠢᠴᠤᠤᠯ"
-  },
-  {
-    "ref": "A1453",
-    "transcript": "abuγayičoul",
-    "transcript2": "abogayicool",
-    "unicode": "ᠠᠪᠣᠭᠠᠶᠢᠴᠣᠣᠯ",
-    "cyrillic": "авгайцуул",
-    "page": "8",
-    "sense_no": "2",
-    "def": "〔名〕女士们.",
-    "_item_transcript": "",
-    "_item_cyrillic": "авгайцуул /2",
-    "_item_unicode": "ᠠᠪᠠᠭᠠᠢᠴᠤᠤᠯ"
   },
   {
     "ref": "A1454",
@@ -12636,10 +12987,10 @@
     "_item_unicode": "ᠠᠪᠤᠯᠲᠠᠢ"
   },
   {
-    "ref": "A1480",
-    "transcript": "abulduqu",
-    "transcript2": "aboldogo",
-    "unicode": "ᠠᠪᠣᠯᠳᠣᠬᠣ",
+    "ref": "A1476",
+    "transcript": "abuldaqu",
+    "transcript2": "aboldago",
+    "unicode": "ᠠᠪᠣᠯᠲᠠᠬᠣ",
     "cyrillic": "авалдах",
     "page": "6",
     "sense_no": "",
@@ -12766,6 +13117,19 @@
     "_item_unicode": "ᠠᠪᠤᠯᠴᠠᠮᠠᠯ"
   },
   {
+    "ref": "A1495",
+    "transcript": "abumaqai",
+    "transcript2": "abomagai",
+    "unicode": "ᠠᠪᠣᠮᠠᠬᠠᠢ",
+    "cyrillic": "авамхай",
+    "page": "5",
+    "sense_no": "",
+    "def": "〔形〕①贪婪的，贪财的；②参见 авамгай.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авамхай",
+    "_item_unicode": "ᠠᠪᠤᠮᠠᠬᠠᠢ"
+  },
+  {
     "ref": "A1496",
     "transcript": "abumaγai",
     "transcript2": "abomagai",
@@ -12777,6 +13141,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "авамгай",
     "_item_unicode": "ᠠᠪᠤᠮᠠᠭᠠᠢ"
+  },
+  {
+    "ref": "A1497",
+    "transcript": "abumataγai",
+    "transcript2": "abomadagai",
+    "unicode": "ᠠᠪᠣᠮᠠᠲᠠᠭᠠᠢ",
+    "cyrillic": "авамтгай",
+    "page": "7",
+    "sense_no": "",
+    "def": "〔形〕参见 авамгай.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авамтгай",
+    "_item_unicode": "ᠠᠪᠤᠮᠠᠲᠠᠭᠠᠢ"
   },
   {
     "ref": "A1498",
@@ -12832,9 +13209,9 @@
   },
   {
     "ref": "A1503",
-    "transcript": "abumgüi",
+    "transcript": "abumagüi",
     "transcript2": "abomgöi",
-    "unicode": "ᠠᠪᠣᠮᠺᠥᠢ",
+    "unicode": "ᠠᠪᠣᠮᠠᠺᠥᠢ",
     "cyrillic": "авамгүй",
     "page": "7",
     "sense_no": "",
@@ -13104,6 +13481,19 @@
     "_item_unicode": "ᠠᠪᠤᠷᠠᠵᠠᠭᠠᠬᠤ"
   },
   {
+    "ref": "A1528",
+    "transcript": "aburi",
+    "transcript2": "abori",
+    "unicode": "ᠠᠪᠣᠷᠢ",
+    "cyrillic": "авир",
+    "page": "9",
+    "sense_no": "",
+    "def": "〔名〕性格，脾气，品性，癖性：сайн зан авир 优良的品性.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авир /1",
+    "_item_unicode": "ᠠᠪᠤᠷᠢ"
+  },
+  {
     "ref": "A1529",
     "transcript": "aburida",
     "transcript2": "aborida",
@@ -13127,6 +13517,19 @@
     "def": "〔副〕参见 авирд.",
     "_item_transcript": "",
     "_item_cyrillic": "авуурьд",
+    "_item_unicode": "ᠠᠪᠤᠷᠢᠳᠠ"
+  },
+  {
+    "ref": "A1529",
+    "transcript": "aburida",
+    "transcript2": "aborida",
+    "unicode": "ᠠᠪᠣᠷᠢᠳᠠ",
+    "cyrillic": "авирд",
+    "page": "9",
+    "sense_no": "3",
+    "def": "〔副〕总是，常常，永运.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авирд",
     "_item_unicode": "ᠠᠪᠤᠷᠢᠳᠠ"
   },
   {
@@ -13413,6 +13816,19 @@
     "def": "〔动〕①авах 的使动态：тарга ~ 〈牧〉抓膘；арга хэмжээ ~ 让（人）采取措施；②意同 автах；③换母畜哺乳幼畜：хурга ~ 换母羊哺乳羊羔.",
     "_item_transcript": "",
     "_item_cyrillic": "авхуулах",
+    "_item_unicode": "ᠠᠪᠬᠠᠭᠤᠯᠬᠤ"
+  },
+  {
+    "ref": "A1557",
+    "transcript": "abqaγulqu",
+    "transcript2": "abgagolgo",
+    "unicode": "ᠠᠪᠬᠠᠭᠣᠯᠬᠣ",
+    "cyrillic": "авахуулах",
+    "page": "8",
+    "sense_no": "2",
+    "def": "〔动〕见 авхуулах.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авахуулах",
     "_item_unicode": "ᠠᠪᠬᠠᠭᠤᠯᠬᠤ"
   },
   {
@@ -13910,6 +14326,19 @@
     "_item_unicode": "ᠠᠪᠲᠠᠷᠠᠬᠤ"
   },
   {
+    "ref": "A1615",
+    "transcript": "abdaralaqu",
+    "transcript2": "abdaralago",
+    "unicode": "ᠠᠪᠳᠠᠷᠠᠯᠠᠬᠣ",
+    "cyrillic": "авдарлах",
+    "page": "8",
+    "sense_no": "",
+    "def": "〔动〕①装箱；②收集，积蓄，积攒（指财物）.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авдарлах",
+    "_item_unicode": "ᠠᠪᠳᠠᠷᠠᠯᠠᠬᠤ"
+  },
+  {
     "ref": "A1616",
     "transcript": "abdaralaγulqu",
     "transcript2": "abdaralagolgo",
@@ -13966,26 +14395,13 @@
     "transcript": "abdarači",
     "transcript2": "abdaraci",
     "unicode": "ᠠᠪᠳᠠᠷᠠᠴᠢ",
-    "cyrillic": "авдарч(ин)",
+    "cyrillic": "авдарч",
     "page": "9",
     "sense_no": "",
     "def": "〔名〕做箱者，箱子匠.",
     "_item_transcript": "",
     "_item_cyrillic": "авдарч(ин)",
     "_item_unicode": "ᠠᠪᠳᠠᠷᠠᠴᠢ"
-  },
-  {
-    "ref": "A1625",
-    "transcript": "abdarlaqu",
-    "transcript2": "abdarlago",
-    "unicode": "ᠠᠪᠳᠠᠷᠯᠠᠬᠣ",
-    "cyrillic": "авдарлах",
-    "page": "8",
-    "sense_no": "",
-    "def": "〔动〕①装箱；②收集，积蓄，积攒（指财物）.",
-    "_item_transcript": "",
-    "_item_cyrillic": "авдарлах",
-    "_item_unicode": "ᠠᠪᠳᠠᠷᠠᠯᠠᠬᠤ"
   },
   {
     "ref": "A1626",
@@ -14103,6 +14519,32 @@
     "_item_transcript": "",
     "_item_cyrillic": "авлис /2",
     "_item_unicode": "ᠠᠪᠯᠢᠰ"
+  },
+  {
+    "ref": "A1636",
+    "transcript": "abčaγ-a",
+    "transcript2": "abcaga",
+    "unicode": "ᠠᠪᠴᠠᠭ᠎ᠠ",
+    "cyrillic": "абцаа",
+    "page": "13",
+    "sense_no": "",
+    "def": "〔名〕连贯；联结，关联.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авцаа /1",
+    "_item_unicode": "ᠠᠪᠴᠠᠭ᠎ᠠ"
+  },
+  {
+    "ref": "A1636",
+    "transcript": "abčaγ-a",
+    "transcript2": "abcaga",
+    "unicode": "ᠠᠪᠴᠠᠭ᠎ᠠ",
+    "cyrillic": "абцаа",
+    "page": "13",
+    "sense_no": "2",
+    "def": "〔名〕（放出的）债，债务；债权：авцааны хүн 债主.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авцаа /2",
+    "_item_unicode": "ᠠᠪᠴᠠᠭ᠎ᠠ"
   },
   {
     "ref": "A1637",
@@ -14337,6 +14779,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "авчих /2",
     "_item_unicode": "ᠠᠪᠠᠴᠢᠬᠤ"
+  },
+  {
+    "ref": "A1665",
+    "transcript": "abčiγu",
+    "transcript2": "abcigo",
+    "unicode": "ᠠᠪᠴᠢᠭᠣ",
+    "cyrillic": "авчуу",
+    "page": "14",
+    "sense_no": "",
+    "def": "〔形〕狭窄的：авчуу газар 狭窄地带；◊авчуу тавчуу 狭窄的；紧迫的.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авчуу",
+    "_item_unicode": "ᠠᠪᠴᠢᠭᠤ"
   },
   {
     "ref": "A1666",
@@ -16838,7 +17293,7 @@
     "ref": "A1966",
     "transcript": "adasγ-a",
     "transcript2": "adasg-a",
-    "unicode": "ᠠᠳᠠᠰᠬᠠ",
+    "unicode": "ᠠᠳᠠᠰᠬ᠎ᠠ",
     "cyrillic": "адасга",
     "page": "23",
     "sense_no": "",
@@ -16851,7 +17306,7 @@
     "ref": "A1966",
     "transcript": "adasγ-a",
     "transcript2": "adasg-a",
-    "unicode": "ᠠᠳᠠᠰᠬᠠ",
+    "unicode": "ᠠᠳᠠᠰᠬ᠎ᠠ",
     "cyrillic": "адасга",
     "page": "24",
     "sense_no": "2",
@@ -16989,6 +17444,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "адилавтар",
     "_item_unicode": "ᠠᠳᠠᠯᠢᠪᠲᠤᠷ"
+  },
+  {
+    "ref": "A1981",
+    "transcript": "adalisaqu",
+    "transcript2": "adalisago",
+    "unicode": "ᠠᠳᠠᠯᠢᠰᠠᠬᠣ",
+    "cyrillic": "адилсах",
+    "page": "23",
+    "sense_no": "",
+    "def": "〔动〕变相同，变相似，成为类似的.",
+    "_item_transcript": "",
+    "_item_cyrillic": "адилсах",
+    "_item_unicode": "ᠠᠳᠠᠯᠢᠰᠬᠤ"
   },
   {
     "ref": "A1982",
@@ -17132,6 +17600,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "адилдуухан",
     "_item_unicode": "ᠠᠳᠠᠯᠢᠳᠠᠭᠤᠬᠠᠨ"
+  },
+  {
+    "ref": "A2003",
+    "transcript": "adalidaγulqu",
+    "transcript2": "adalidagolgo",
+    "unicode": "ᠠᠳᠠᠯᠢᠳᠠᠭᠣᠯᠬᠣ",
+    "cyrillic": "адилуулах",
+    "page": "23",
+    "sense_no": "",
+    "def": "〔动〕адилдах 的使动态.",
+    "_item_transcript": "",
+    "_item_cyrillic": "адилдуулах",
+    "_item_unicode": "ᠠᠳᠠᠯᠢᠳᠠᠭᠤᠯᠬᠤ"
   },
   {
     "ref": "A2004",
@@ -17576,6 +18057,19 @@
     "_item_unicode": "ᠠᠳᠠᠷᠠᠬᠤ"
   },
   {
+    "ref": "A2055",
+    "transcript": "adaraγulqu",
+    "transcript2": "adaragolgo",
+    "unicode": "ᠠᠳᠠᠷᠠᠭᠣᠯᠬᠣ",
+    "cyrillic": "адруулах",
+    "page": "24",
+    "sense_no": "",
+    "def": "〔动〕адрах 的使动态.",
+    "_item_transcript": "",
+    "_item_cyrillic": "адруулах",
+    "_item_unicode": "ᠠᠳᠠᠷᠠᠭᠤᠯᠬᠤ"
+  },
+  {
     "ref": "A2057",
     "transcript": "adaralaγulqu",
     "transcript2": "adaralagolgo",
@@ -17587,6 +18081,32 @@
     "_item_transcript": "",
     "_item_cyrillic": "адарлуулах",
     "_item_unicode": "ᠠᠳᠠᠷᠯᠠᠭᠤᠯᠬᠤ"
+  },
+  {
+    "ref": "A2058",
+    "transcript": "adaram-a",
+    "transcript2": "adaram-a",
+    "unicode": "ᠠᠳᠠᠷᠠᠮ᠎ᠠ",
+    "cyrillic": "адармаа",
+    "page": "22",
+    "sense_no": "",
+    "def": "〔名〕①麻烦，艰难：адармаатай зам 难走的路；адармаатай цоож 难开的锁；②固执，执拗，怪僻.",
+    "_item_transcript": "",
+    "_item_cyrillic": "адармаа",
+    "_item_unicode": "ᠠᠳᠠᠷᠠᠮ᠎ᠠ"
+  },
+  {
+    "ref": "A2059",
+    "transcript": "adaramatai",
+    "transcript2": "adaramadai",
+    "unicode": "ᠠᠳᠠᠷᠠᠮᠠᠲᠠᠢ",
+    "cyrillic": "адармаатай",
+    "page": "23",
+    "sense_no": "",
+    "def": "〔形〕①麻烦的，艰难的；②细心的，仔佃的，认真的：адармаатай хүн 细心的人；③执拗的，古怪的.",
+    "_item_transcript": "",
+    "_item_cyrillic": "адармаатай",
+    "_item_unicode": "ᠠᠳᠠᠷᠠᠮᠠᠲᠠᠢ"
   },
   {
     "ref": "A2060",
@@ -17626,6 +18146,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "адармаатуулах",
     "_item_unicode": "ᠠᠳᠠᠷᠠᠮᠠᠲᠤᠭᠤᠯᠬᠤ"
+  },
+  {
+    "ref": "A2063",
+    "transcript": "adaramalaqu",
+    "transcript2": "adaramalago",
+    "unicode": "ᠠᠳᠠᠷᠠᠮᠠᠯᠠᠬᠣ",
+    "cyrillic": "адармаалах",
+    "page": "22",
+    "sense_no": "",
+    "def": "〔动〕装假，耍滑：执拗，任性；惹麻烦；адармаалаад очихгүй 假装…而不去.",
+    "_item_transcript": "",
+    "_item_cyrillic": "адармаалах",
+    "_item_unicode": "ᠠᠳᠠᠷᠠᠮᠠᠯᠠᠬᠤ"
   },
   {
     "ref": "A2064",
@@ -18224,6 +18757,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "адуусан",
     "_item_unicode": "ᠠᠳᠤᠭᠤᠰᠤᠨ"
+  },
+  {
+    "ref": "A2135",
+    "transcript": "aduγulaqu",
+    "transcript2": "adogolago",
+    "unicode": "ᠠᠳᠣᠭᠣᠯᠠᠬᠣ",
+    "cyrillic": "адуулах",
+    "page": "25",
+    "sense_no": "",
+    "def": "〔动〕牧马；放牧，放牲口.",
+    "_item_transcript": "",
+    "_item_cyrillic": "адуулах /2",
+    "_item_unicode": "ᠠᠳᠤᠭᠤᠯᠠᠬᠤ"
   },
   {
     "ref": "A2136",
@@ -19147,19 +19693,6 @@
     "_item_transcript": "",
     "_item_cyrillic": "атлетик",
     "_item_unicode": "ᠠᠲ᠋ᠯᠧᠲ᠋ᠢᠺ"
-  },
-  {
-    "ref": "A2237",
-    "transcript": "admiral",
-    "transcript2": "admiral",
-    "unicode": "ᠠᠲᠮᠢᠷᠠᠯ",
-    "cyrillic": "адмирал",
-    "page": "24",
-    "sense_no": "",
-    "def": "〔名〕〈军〉海军上将；海军将官，舰队司令：~ онгоц 旗舰.",
-    "_item_transcript": "",
-    "_item_cyrillic": "адмирал",
-    "_item_unicode": "ᠠᠳᠠᠮᠢᠷᠠᠯ"
   },
   {
     "ref": "A2240",
@@ -28458,7 +28991,7 @@
   },
   {
     "ref": "A3222",
-    "transcript": "aǰiγana",
+    "transcript": "aǰiγan-a",
     "transcript2": "acigana",
     "unicode": "ᠠᠵᠢᠭᠠᠨ᠎ᠠ",
     "cyrillic": "ажигана",
@@ -29760,8 +30293,8 @@
     "ref": "A3338",
     "transcript": "aǰiy-a",
     "transcript2": "aciy-a",
-    "unicode": "ᠠᠼᠢᠶ᠎ᠠ",
-    "cyrillic": "",
+    "unicode": "ᠠᠵᠢᠶ ᠠ",
+    "cyrillic": "ажаа",
     "page": "2",
     "sense_no": "",
     "def": "〔名〕见 аажий.",
@@ -29773,8 +30306,8 @@
     "ref": "A3338",
     "transcript": "aǰiy-a",
     "transcript2": "aciy-a",
-    "unicode": "ᠠᠼᠢᠶ᠎ᠠ",
-    "cyrillic": "",
+    "unicode": "ᠠᠵᠢᠶ ᠠ",
+    "cyrillic": "ажаа",
     "page": "26",
     "sense_no": "2",
     "def": "〔名〕①爸爸，父亲（喇嘛用语）；②对同族长辈的尊称；③参见 аажий.",
@@ -30134,6 +30667,19 @@
     "_item_unicode": "ᠠᠵᠢᠷᠭᠠᠨ"
   },
   {
+    "ref": "A3378",
+    "transcript": "aǰirγan-a",
+    "transcript2": "acirgana",
+    "unicode": "ᠠᠵᠢᠷᠭᠠᠨ᠎ᠠ",
+    "cyrillic": "азаргана",
+    "page": "30",
+    "sense_no": "",
+    "def": "〔名〕〈植〉①洋海棠；②笔管菜.",
+    "_item_transcript": "",
+    "_item_cyrillic": "азаргана",
+    "_item_unicode": "ᠠᠵᠠᠷᠭᠠᠨ᠎ᠠ"
+  },
+  {
     "ref": "A3381",
     "transcript": "aǰirγasaqu",
     "transcript2": "acirgasago",
@@ -30384,7 +30930,7 @@
     "ref": "A3401",
     "transcript": "ačot",
     "transcript2": "acod",
-    "unicode": "ᠠᠼᠥᠲ",
+    "unicode": "ᠠᠽᠣᠲ᠋",
     "cyrillic": "азот",
     "page": "30",
     "sense_no": "",
@@ -30421,7 +30967,7 @@
   },
   {
     "ref": "A3405",
-    "transcript": "ačotliγ",
+    "transcript": "ačotliq",
     "transcript2": "acodlig",
     "unicode": "ᠠᠼᠣᠲᠯᠢᠭ",
     "cyrillic": "азотлог",
@@ -30431,6 +30977,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "азотлог",
     "_item_unicode": "ᠠᠽᠣᠲ᠋ᠯᠢᠭ"
+  },
+  {
+    "ref": "A3419",
+    "transcript": "age",
+    "transcript2": "age",
+    "unicode": "ᠠᠺᠠ",
+    "cyrillic": "агь",
+    "page": "",
+    "sense_no": "",
+    "def": "〔名〕〈陈〉公子，少爷.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агь",
+    "_item_unicode": "ᠠᠺᠠ"
   },
   {
     "ref": "A3421",
@@ -30447,7 +31006,7 @@
   },
   {
     "ref": "A3423",
-    "transcript": "agentliγ",
+    "transcript": "agentliq",
     "transcript2": "agendlig",
     "unicode": "ᠠᠭᠡᠨᠲᠯᠢᠭ",
     "cyrillic": "агентлаг",
@@ -30639,6 +31198,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "агилуулах",
     "_item_unicode": "ᠠᠭᠢᠯᠠᠭᠤᠯᠬᠤ"
+  },
+  {
+    "ref": "A3442",
+    "transcript": "akiliγ",
+    "transcript2": "agilig",
+    "unicode": "ᠠᠺᠢᠯᠢᠬ",
+    "cyrillic": "ахилаг",
+    "page": "17",
+    "sense_no": "",
+    "def": "〔名〕〈植〉参见 агалиг.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агилаг",
+    "_item_unicode": "ᠠᠭᠢᠯᠢᠭ"
   },
   {
     "ref": "A3443",
@@ -32045,6 +32617,19 @@
     "_item_unicode": "ᠠᠢᠪᠤᠩ"
   },
   {
+    "ref": "A3595",
+    "transcript": "ayiburilaqu",
+    "transcript2": "ayiborilago",
+    "unicode": "ᠠᠶᠢᠪᠣᠷᠢᠯᠠᠬᠣ",
+    "cyrillic": "айварлах",
+    "page": "31",
+    "sense_no": "",
+    "def": "〔动〕①胡说，信口开河；饶舌；②借故推托，借故逃避工作；强词夺理.",
+    "_item_transcript": "",
+    "_item_cyrillic": "айварлах",
+    "_item_unicode": "ᠠᠢᠪᠤᠷᠢᠯᠠᠬᠤ"
+  },
+  {
     "ref": "A3596",
     "transcript": "ayiburilaγulqu",
     "transcript2": "ayiborilagolgo",
@@ -32056,32 +32641,6 @@
     "_item_transcript": "",
     "_item_cyrillic": "айварлуулах",
     "_item_unicode": "ᠠᠢᠪᠤᠷᠢᠯᠠᠭᠤᠯᠬᠤ"
-  },
-  {
-    "ref": "A3597",
-    "transcript": "ayiburlaqu",
-    "transcript2": "ayiborlago",
-    "unicode": "ᠠᠶᠢᠪᠣᠷᠯᠠᠬᠣ",
-    "cyrillic": "айварлах",
-    "page": "31",
-    "sense_no": "",
-    "def": "〔动〕①胡说，信口开河；饶舌；②借故推托，借故逃避工作；强词夺理.",
-    "_item_transcript": "",
-    "_item_cyrillic": "айварлах",
-    "_item_unicode": "ᠠᠢᠪᠤᠷᠢᠯᠠᠬᠤ"
-  },
-  {
-    "ref": "A3598",
-    "transcript": "ayiburči",
-    "transcript2": "ayiborci",
-    "unicode": "ᠠᠶᠢᠪᠣᠷᠴᠢ",
-    "cyrillic": "айварч",
-    "page": "31",
-    "sense_no": "",
-    "def": "〔名〕①空谈者，乱谈一气者；饶舌者；②强词夺理的人.",
-    "_item_transcript": "",
-    "_item_cyrillic": "айварч",
-    "_item_unicode": "ᠠᠢᠪᠤᠷᠢᠴᠢ"
   },
   {
     "ref": "A3603",
@@ -33486,6 +34045,45 @@
     "_item_transcript": "",
     "_item_cyrillic": "аюулгах",
     "_item_unicode": "ᠠᠶᠤᠯᠭᠠᠬᠤ"
+  },
+  {
+    "ref": "A3773",
+    "transcript": "ayulγaγur",
+    "transcript2": "ayolgagor",
+    "unicode": "ᠠᠶᠣᠯᠭᠠᠭᠣᠷ",
+    "cyrillic": "айлгуур",
+    "page": "32",
+    "sense_no": "",
+    "def": "〔形〕威慑的，霸道的，强横的.",
+    "_item_transcript": "",
+    "_item_cyrillic": "айлгуур",
+    "_item_unicode": "ᠠᠶᠤᠯᠭᠠᠭᠤᠷ"
+  },
+  {
+    "ref": "A3774",
+    "transcript": "ayulγaγurtai",
+    "transcript2": "ayolgagordai",
+    "unicode": "ᠠᠶᠣᠯᠭᠠᠭᠣᠷᠲᠠᠢ",
+    "cyrillic": "айлгууртай",
+    "page": "32",
+    "sense_no": "",
+    "def": "〔形〕有威慑力的，霸道的，蛮横的.",
+    "_item_transcript": "",
+    "_item_cyrillic": "айлгууртай",
+    "_item_unicode": "ᠠᠶᠤᠯᠭᠠᠭᠤᠷᠲᠠᠢ"
+  },
+  {
+    "ref": "A3775",
+    "transcript": "ayulγaγurči",
+    "transcript2": "ayolgagorci",
+    "unicode": "ᠠᠶᠣᠯᠭᠠᠭᠣᠷᠴᠢ",
+    "cyrillic": "айлгуурч",
+    "page": "32",
+    "sense_no": "",
+    "def": "〔名〕威严可畏的人；好耍态度的人，好发脾气的人.",
+    "_item_transcript": "",
+    "_item_cyrillic": "айлгуурч",
+    "_item_unicode": "ᠠᠶᠤᠯᠭᠠᠭᠤᠷᠴᠢ"
   },
   {
     "ref": "A3777",
@@ -39429,19 +40027,6 @@
     "_item_unicode": "ᠠᠷᠬᠢᠯᠠᠨ"
   },
   {
-    "ref": "A4483",
-    "transcript": "argilsiqu",
-    "transcript2": "argilsigo",
-    "unicode": "ᠠᠷᠺᠢᠯᠰᠢᠬᠣ",
-    "cyrillic": "аргилших",
-    "page": "80",
-    "sense_no": "",
-    "def": "〔动〕嗥，嗥叫，吼叫，咆哮.",
-    "_item_transcript": "",
-    "_item_cyrillic": "архилах",
-    "_item_unicode": "ᠠᠷᠬᠢᠯᠠᠬᠤ"
-  },
-  {
     "ref": "A4482",
     "transcript": "argilaqu",
     "transcript2": "argilago",
@@ -39453,6 +40038,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "аргилах",
     "_item_unicode": "ᠠᠷᠠᠭᠢᠯᠠᠬᠤ"
+  },
+  {
+    "ref": "A4483",
+    "transcript": "argilsiqu",
+    "transcript2": "argilsigo",
+    "unicode": "ᠠᠷᠺᠢᠯᠰᠢᠬᠣ",
+    "cyrillic": "аргилших",
+    "page": "80",
+    "sense_no": "",
+    "def": "〔动〕嗥，嗥叫，吼叫，咆哮.",
+    "_item_transcript": "",
+    "_item_cyrillic": "архилах",
+    "_item_unicode": "ᠠᠷᠬᠢᠯᠠᠬᠤ"
   },
   {
     "ref": "A4484",
@@ -39611,6 +40209,19 @@
     "_item_unicode": "ᠠᠷᠺᠲ᠋ᠢᠺ"
   },
   {
+    "ref": "A4502",
+    "transcript": "avangγard",
+    "transcript2": "avanggard",
+    "unicode": "ᠠᠸᠠᠩᠭᠠᠷᠳ᠋",
+    "cyrillic": "авангард",
+    "page": "7",
+    "sense_no": "",
+    "def": "〔名〕先锋，先锋队，前卫（队），先头部队.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авангард",
+    "_item_unicode": "ᠠᠸᠠᠩᠭᠠᠷᠳ᠋"
+  },
+  {
     "ref": "A4503",
     "transcript": "avangγarda",
     "transcript2": "avanggarda",
@@ -39622,6 +40233,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "авангард",
     "_item_unicode": "ᠠᠸᠠᠩᠭᠠᠷᠳ᠋"
+  },
+  {
+    "ref": "A4504",
+    "transcript": "avangγardlaqu",
+    "transcript2": "avanggardlago",
+    "unicode": "ᠠᠸᠠᠩᠭᠠᠷᠳ᠋ᠯᠠᠬᠤ",
+    "cyrillic": "авангардлах",
+    "page": "7",
+    "sense_no": "",
+    "def": "〔动〕打先锋，率先，率领.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авангардлах",
+    "_item_unicode": "ᠠᠸᠠᠩᠭᠠᠷᠳ᠋ᠯᠠᠬᠤ"
   },
   {
     "ref": "A4505",
@@ -44655,7 +45279,7 @@
     "_item_unicode": "ᠡᠳᠡᠢ"
   },
   {
-    "ref": "E0629",
+    "ref": "E0629a",
     "transcript": "edener",
     "transcript2": "edener",
     "unicode": "ᠠᠳᠠᠨᠠᠷ",
@@ -60060,19 +60684,6 @@
     "_item_unicode": "ᠢᠰᠬᠦᠯᠡᠩ"
   },
   {
-    "ref": "I0305",
-    "transcript": "isgülbüri",
-    "transcript2": "isgölböri",
-    "unicode": "ᠢᠰᠺᠥᠯᠪᠥᠷᠢ",
-    "cyrillic": "өшиглөвөр",
-    "page": "868",
-    "sense_no": "",
-    "def": "〔名〕发条，弹簧.",
-    "_item_transcript": "",
-    "_item_cyrillic": "өшиглөвөр",
-    "_item_unicode": "ᠢᠰᠬᠦᠯᠪᠦᠷᠢ"
-  },
-  {
     "ref": "I0306",
     "transcript": "isgülügülkü",
     "transcript2": "isgölögölgö",
@@ -60084,6 +60695,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "өшиглүүлэх",
     "_item_unicode": "ᠢᠰᠬᠦᠯᠦᠭᠦᠯᠬᠦ"
+  },
+  {
+    "ref": "I0305a",
+    "transcript": "isgülbüri",
+    "transcript2": "isgölböri",
+    "unicode": "ᠢᠰᠺᠥᠯᠪᠥᠷᠢ",
+    "cyrillic": "өшиглөвөр",
+    "page": "868",
+    "sense_no": "",
+    "def": "〔名〕发条，弹簧.",
+    "_item_transcript": "",
+    "_item_cyrillic": "өшиглөвөр",
+    "_item_unicode": "ᠢᠰᠬᠦᠯᠪᠦᠷᠢ"
   },
   {
     "ref": "I0309",
@@ -69746,10 +70370,10 @@
   },
   {
     "ref": "U0292a",
-    "transcript": "ontuγ-a",
-    "transcript2": "ondoga",
-    "unicode": "ᠣᠨᠲᠣᠭ᠎ᠠ",
-    "cyrillic": "",
+    "transcript": "ondourqaqu",
+    "transcript2": "ondoorgago",
+    "unicode": "ᠣᠨᠳᠣᠣᠷᠬᠠᠬᠣ",
+    "cyrillic": "ондоорхох",
     "page": "806",
     "sense_no": "",
     "def": "〔动〕显得别致，别出心裁.",
@@ -70161,7 +70785,7 @@
     "_item_unicode": "ᠤᠨᠳᠤᠷᠤᠭᠤᠯᠬᠤ"
   },
   {
-    "ref": "U0342a",
+    "ref": "U0342b",
     "transcript": "ončadaqu",
     "transcript2": "oncadago",
     "unicode": "ᠣᠨᠴᠠᠳᠠᠬᠣ",
@@ -105067,10 +105691,10 @@
   },
   {
     "ref": "O1690",
-    "transcript": "ögsügün",
-    "transcript2": "ögsögön",
-    "unicode": "ᠥᠺᠰᠥᠺᠥᠨ",
-    "cyrillic": "",
+    "transcript": "ögsügüü",
+    "transcript2": "ögsögöö",
+    "unicode": "ᠥᠺᠰᠥᠺᠥᠥ",
+    "cyrillic": "өгсүү",
     "page": "835",
     "sense_no": "",
     "def": "〔形〕上升的，渐渐上升的；上涨的：~ дараалал 上升次第.",
@@ -118015,10 +118639,10 @@
   },
   {
     "ref": "N1010",
-    "transcript": "nelkegerdekü",
-    "transcript2": "nelgegerdegö",
-    "unicode": "ᠨᠠᠯᠺᠠᠺᠠᠷᠳᠠᠺᠥ",
-    "cyrillic": "нэлхгэрдэх",
+    "transcript": "nelkeger",
+    "transcript2": "nelgeger",
+    "unicode": "ᠨᠠᠯᠺᠠᠺᠠᠷ",
+    "cyrillic": "нэлхгэр",
     "page": "774",
     "sense_no": "",
     "def": "〔形〕①宽大的，肥大的（指衣服等）；②发粘的，粘软的.",
@@ -128428,10 +129052,10 @@
   },
   {
     "ref": "N2273",
-    "transcript": "nolčaγardaqu",
-    "transcript2": "nolcagardago",
-    "unicode": "ᠨᠣᠯᠴᠠᠭᠠᠷᠳᠠᠬᠣ",
-    "cyrillic": "нолцгордох",
+    "transcript": "nolčaγar",
+    "transcript2": "nolcagar",
+    "unicode": "ᠨᠣᠯᠴᠠᠭᠠᠷ",
+    "cyrillic": "нолцгор",
     "page": "746",
     "sense_no": "",
     "def": "〔形〕①质次的：~ бөс 次布；②虚弱的，疲惫的.",
@@ -132718,10 +133342,10 @@
   },
   {
     "ref": "Q0030",
-    "transcript": "qaugiyatuqu",
-    "transcript2": "gaogiyadogo",
-    "unicode": "ᠬᠠᠣᠺᠢᠶᠠᠲᠣᠬᠣ",
-    "cyrillic": "хуугиатах",
+    "transcript": "qaugiyadaqu",
+    "transcript2": "gaogiyadago",
+    "unicode": "ᠬᠠᠣᠺᠢᠶᠠᠳᠠᠬᠣ",
+    "cyrillic": "хуугиадах",
     "page": "1441",
     "sense_no": "",
     "def": "〔动〕表现得十分轻率、太轻浮；变太疏忽大意.",
@@ -132730,13 +133354,13 @@
     "_item_unicode": "ᠬᠠᠤᠭᠢᠶᠠᠳᠠᠬᠤ"
   },
   {
-    "ref": "Q0030",
+    "ref": "Q0030a",
     "transcript": "qaugiyatuqu",
     "transcript2": "gaogiyadogo",
     "unicode": "ᠬᠠᠣᠺᠢᠶᠠᠲᠣᠬᠣ",
     "cyrillic": "хуугиатах",
     "page": "1441",
-    "sense_no": "2",
+    "sense_no": "",
     "def": "〔动〕表现得轻率、轻浮，疏忽大意.",
     "_item_transcript": "",
     "_item_cyrillic": "хуугиатах",
@@ -139205,10 +139829,10 @@
   },
   {
     "ref": "Q0945a",
-    "transcript": "kabalig",
-    "transcript2": "gabalig",
-    "unicode": "ᠺᠠᠪᠠᠯᠢᠺ",
-    "cyrillic": "",
+    "transcript": "kabeli",
+    "transcript2": "gabeli",
+    "unicode": "ᠺᠠᠪᠧᠯᠢ",
+    "cyrillic": "кабель",
     "page": "628",
     "sense_no": "",
     "def": "〔名〕电缆.",
@@ -155870,7 +156494,7 @@
     "_item_unicode": "ᠬᠠᠷᠠᠭᠳᠠᠮᠠᠷ"
   },
   {
-    "ref": "Q3239",
+    "ref": "Q3239a",
     "transcript": "karabin",
     "transcript2": "garabin",
     "unicode": "ᠺᠠᠷᠠᠪᠢᠨ",
@@ -156026,7 +156650,7 @@
     "_item_unicode": "ᠬᠠᠷᠠᠳᠠᠮᠠᠲᠠᠭᠠᠢ"
   },
   {
-    "ref": "Q3267",
+    "ref": "Q3267a",
     "transcript": "karate",
     "transcript2": "garade",
     "unicode": "ᠺᠠᠷᠠᠲᠧ",
@@ -159836,10 +160460,10 @@
   },
   {
     "ref": "Q3828",
-    "transcript": "γouldasu",
-    "transcript2": "gooldaso",
-    "unicode": "ᠭᠣᠣᠯᠳᠠᠰᠣ",
-    "cyrillic": "голдос",
+    "transcript": "γouldaγulqu",
+    "transcript2": "gooldagolgo",
+    "unicode": "ᠭᠣᠣᠯᠳᠠᠭᠣᠯᠬᠣ",
+    "cyrillic": "голдуулах",
     "page": "304",
     "sense_no": "",
     "def": "〔动〕голдох 的使动态.",
@@ -174694,7 +175318,7 @@
     "_item_unicode": "ᠭᠤᠯᠳᠤᠷᠬᠤ"
   },
   {
-    "ref": "Q5862",
+    "ref": "Q5862a",
     "transcript": "kollegi",
     "transcript2": "gollegi",
     "unicode": "ᠺᠣᠯᠯᠧᠭᠢ",
@@ -176918,10 +177542,10 @@
   },
   {
     "ref": "Q6122a",
-    "transcript": "kombinečon",
-    "transcript2": "gombinecon",
-    "unicode": "ᠺᠣᠮᠪᠢᠨᠧᠼᠥᠠ",
-    "cyrillic": "комбинезон",
+    "transcript": "kombinat",
+    "transcript2": "gombinad",
+    "unicode": "ᠺᠣᠮᠪᠢᠨᠠᠲ",
+    "cyrillic": "комбинат",
     "page": "634",
     "sense_no": "",
     "def": "〔名〕①联合企业：ажүйлдвэрийн ~ 工业联合企业；мах ~ 肉类联合工厂；②联合职业学校：сургуулийн 一联合职业学校.",
@@ -176930,13 +177554,13 @@
     "_item_unicode": "ᠺᠣᠮᠪᠢᠨᠠᠲ᠋"
   },
   {
-    "ref": "Q6122a",
+    "ref": "Q6122b",
     "transcript": "kombinečon",
     "transcript2": "gombinecon",
     "unicode": "ᠺᠣᠮᠪᠢᠨᠧᠼᠥᠠ",
     "cyrillic": "комбинезон",
     "page": "634",
-    "sense_no": "2",
+    "sense_no": "",
     "def": "〔名〕工作服，连衫裤：нисэгчийн ~ 飞行月艮.",
     "_item_transcript": "",
     "_item_cyrillic": "комбинезон",
@@ -181884,10 +182508,10 @@
   },
   {
     "ref": "Q6771",
-    "transcript": "γurangqudaqu",
+    "transcript": "γurangγudaqu",
     "transcript2": "goranggodago",
-    "unicode": "ᠭᠣᠷᠠᠩᠬᠣᠳᠠᠬᠣ",
-    "cyrillic": "гуринхдах",
+    "unicode": "ᠭᠣᠷᠠᠩᠭᠣᠳᠠᠬᠣ",
+    "cyrillic": "гурангадах",
     "page": "330",
     "sense_no": "",
     "def": "〔动〕（狗、狼等）饿极，饿瘦.",
@@ -203945,10 +204569,10 @@
   },
   {
     "ref": "B1749",
-    "transcript": "belečilekü",
-    "transcript2": "belecilegö",
-    "unicode": "ᠪᠠᠯᠠᠴᠢᠯᠠᠺᠥ",
-    "cyrillic": "бэлчлэх",
+    "transcript": "beleǰeglekü",
+    "transcript2": "beleceglegö",
+    "unicode": "ᠪᠠᠯᠠᠵᠠᠺᠯᠠᠺᠥ",
+    "cyrillic": "бэлзэглэх",
     "page": "242",
     "sense_no": "",
     "def": "〔动〕①做成环状；做箍子；②套箍，扎箍；霸戒指.",
@@ -213032,10 +213656,10 @@
   },
   {
     "ref": "B2937a",
-    "transcript": "bošuγtu",
-    "transcript2": "bosogdo",
-    "unicode": "ᠪᠣᠱᠣᠬᠲᠣ",
-    "cyrillic": "бошигт",
+    "transcript": "bosuγul",
+    "transcript2": "bosogol",
+    "unicode": "ᠪᠣᠰᠣᠭᠣᠯ",
+    "cyrillic": "босуул",
     "page": "181",
     "sense_no": "",
     "def": "〔名〕逃亡者，流亡者；开小差者，逃兵.",
@@ -214722,9 +215346,9 @@
   },
   {
     "ref": "B3176a",
-    "transcript": "buddhism",
-    "transcript2": "boddhism",
-    "unicode": "ᠪᠣᠳᠲᠾᠢᠰᠮ",
+    "transcript": "buddism",
+    "transcript2": "boddism",
+    "unicode": "ᠪᠤᠳ᠋ᠳ᠋ᠢᠰᠮ",
     "cyrillic": "буддизм",
     "page": "197",
     "sense_no": "",
@@ -217244,10 +217868,10 @@
   },
   {
     "ref": "B3529",
-    "transcript": "bulǰaγči",
-    "transcript2": "bolcagci",
-    "unicode": "ᠪᠣᠯᠵᠠᠬᠴᠢ",
-    "cyrillic": "булзагч",
+    "transcript": "bulǰaγulqu",
+    "transcript2": "bolcagolgo",
+    "unicode": "ᠪᠣᠯᠵᠠᠭᠣᠯᠬᠣ",
+    "cyrillic": "булзуулах",
     "page": "203",
     "sense_no": "",
     "def": "〔动〕булзах /1、/2 的使动态.",
@@ -232544,7 +233168,7 @@
     "_item_unicode": "ᠫᠷᠣᠭᠷᠠᠮᠴᠢᠯᠠᠬᠤ"
   },
   {
-    "ref": "B5138",
+    "ref": "B5138a",
     "transcript": "propeller",
     "transcript2": "propeller",
     "unicode": "ᠫᠷᠣᠫᠧᠯᠯᠧᠷ",
@@ -285429,10 +286053,10 @@
   },
   {
     "ref": "T0186",
-    "transcript": "tangγalai",
-    "transcript2": "danggalai",
-    "unicode": "ᠲᠠᠩᠭᠠᠯᠠᠢ",
-    "cyrillic": "тангалай",
+    "transcript": "dangqas",
+    "transcript2": "danggas",
+    "unicode": "ᠳᠠᠩᠬᠠᠰ",
+    "cyrillic": "данхас",
     "page": "391",
     "sense_no": "",
     "def": "见 ~ ~ хийх （大头笨重物）摇摇晃晃，摇来摆去.",
@@ -306801,7 +307425,7 @@
   },
   {
     "ref": "T2983",
-    "transcript": "tarčiqqan",
+    "transcript": "tarčiγqan",
     "transcript2": "darciggan",
     "unicode": "ᠲᠠᠷᠴᠢᠬᠬᠠᠨ",
     "cyrillic": "тарчигхан",
@@ -310336,10 +310960,10 @@
     "_item_unicode": "ᠳᠡᠪᠢᠭᠦᠷᠳᠡᠭᠦᠯᠬᠦ"
   },
   {
-    "ref": "T3502a",
+    "ref": "T3502c",
     "transcript": "depo",
     "transcript2": "depo",
-    "unicode": "",
+    "unicode": "ᠳ᠋ᠧᠫᠣ",
     "cyrillic": "депо",
     "page": "403",
     "sense_no": "",
@@ -310352,7 +310976,7 @@
     "ref": "T3502b",
     "transcript": "deputat",
     "transcript2": "depodad",
-    "unicode": "",
+    "unicode": "ᠳ᠋ᠧᠫᠦ᠋ᠲ᠋ᠠᠲ᠋",
     "cyrillic": "депутат",
     "page": "403",
     "sense_no": "",
@@ -322910,7 +323534,7 @@
     "ref": "T5365",
     "transcript": "tonǰiy-a",
     "transcript2": "donciy-a",
-    "unicode": "ᠲᠣᠨᠵᠢᠶᠠ",
+    "unicode": "ᠲᠣᠨᠵᠢᠶ ᠠ",
     "cyrillic": "тонжоо",
     "page": "1072",
     "sense_no": "",
@@ -324418,7 +325042,7 @@
     "ref": "T5564",
     "transcript": "donggiy-a",
     "transcript2": "donggiy-a",
-    "unicode": "ᠳᠣᠩᠺᠢᠶᠠ",
+    "unicode": "ᠳᠣᠩᠭᠢᠶ ᠠ",
     "cyrillic": "донгио",
     "page": "415",
     "sense_no": "",
@@ -326537,7 +327161,7 @@
     "ref": "T5875",
     "transcript": "toγum-a",
     "transcript2": "dogom-a",
-    "unicode": "ᠲᠣᠭᠣᠮᠠ",
+    "unicode": "ᠲᠣᠭᠤᠮ ᠠ",
     "cyrillic": "тоом",
     "page": "1075",
     "sense_no": "",
@@ -328367,11 +328991,11 @@
     "_item_unicode": "ᠲᠣᠭᠲᠠᠪᠤᠷᠢᠵᠢᠵᠠᠭᠠᠬᠤ"
   },
   {
-    "ref": "T6119a",
-    "transcript": "toγtaburigüyiǰikü",
-    "transcript2": "dogdaborigöyicigö",
-    "unicode": "ᠲᠣᠬᠲᠠᠪᠣᠷᠢᠺᠥᠶᠢᠵᠢᠺᠥ",
-    "cyrillic": "тогтворгүйжих",
+    "ref": "T6119b",
+    "transcript": "toγtaburigüyitükü",
+    "transcript2": "dogdaborigöyidögö",
+    "unicode": "ᠲᠣᠬᠲᠠᠪᠣᠷᠢᠺᠥᠶᠢᠲᠥᠺᠥ",
+    "cyrillic": "тогтворгүйтэх",
     "page": "1055",
     "sense_no": "",
     "def": "〔动〕变不稳定，变不坚定.",
@@ -328446,10 +329070,10 @@
   },
   {
     "ref": "T6128",
-    "transcript": "toγtalčaγaǰiqu",
-    "transcript2": "dogdalcagacigo",
-    "unicode": "ᠲᠣᠬᠲᠠᠯᠴᠠᠭᠠᠵᠢᠬᠣ",
-    "cyrillic": "тогтолцоожих",
+    "transcript": "toγtalčaγatu",
+    "transcript2": "dogdalcagado",
+    "unicode": "ᠲᠣᠬᠲᠠᠯᠴᠠᠭᠠᠲᠣ",
+    "cyrillic": "тогтолцоот",
     "page": "1057",
     "sense_no": "",
     "def": "〔形〕系统的，体系的：~ чанар 系统性.",
@@ -329680,6 +330304,19 @@
     "_item_unicode": "ᠲᠣᠪᠣᠯᠵᠠᠭᠤᠯᠬᠤ"
   },
   {
+    "ref": "T6286",
+    "transcript": "dobučaγ",
+    "transcript2": "",
+    "unicode": "ᠳᠣᠪᠣᠴᠠᠬ",
+    "cyrillic": "довцог",
+    "page": "407",
+    "sense_no": "",
+    "def": "〔名〕小土丘，小土岗：~ толгой 土包，土岗；~т царам 丘陵笞原；~ элс 沙丘.",
+    "_item_transcript": "",
+    "_item_cyrillic": "довцог",
+    "_item_unicode": "ᠳᠣᠪᠣᠴᠠᠭ"
+  },
+  {
     "ref": "T6287",
     "transcript": "dobučaγtai",
     "transcript2": "dobocagdai",
@@ -329691,19 +330328,6 @@
     "_item_transcript": "",
     "_item_cyrillic": "довцогтой",
     "_item_unicode": "ᠳᠣᠪᠣᠴᠠᠭ ᠲᠠᠢ"
-  },
-  {
-    "ref": "T6288",
-    "transcript": "dobučuγ",
-    "transcript2": "dobocog",
-    "unicode": "ᠳᠣᠪᠣᠴᠣᠬ",
-    "cyrillic": "довцог",
-    "page": "407",
-    "sense_no": "",
-    "def": "〔名〕小土丘，小土岗：~ толгой 土包，土岗；~т царам 丘陵笞原；~ элс 沙丘.",
-    "_item_transcript": "",
-    "_item_cyrillic": "довцог",
-    "_item_unicode": "ᠳᠣᠪᠣᠴᠠᠭ"
   },
   {
     "ref": "T6289",
@@ -330474,10 +331098,10 @@
   },
   {
     "ref": "T6391",
-    "transcript": "tobčiraγutuqu",
-    "transcript2": "dobciragodogo",
-    "unicode": "ᠲᠣᠪᠴᠢᠷᠠᠭᠣᠲᠣᠬᠣ",
-    "cyrillic": "товчруутах",
+    "transcript": "tobčiraγu",
+    "transcript2": "dobcirago",
+    "unicode": "ᠲᠣᠪᠴᠢᠷᠠᠭᠣ",
+    "cyrillic": "товчруу",
     "page": "1053",
     "sense_no": "",
     "def": "〔名〕①（纽扣状的）疙瘩；②（马鞭梢头编成的）疙瘩.",
@@ -330486,13 +331110,13 @@
     "_item_unicode": "ᠲᠣᠪᠴᠢᠷᠠᠭᠤ"
   },
   {
-    "ref": "T6391",
+    "ref": "T6391a",
     "transcript": "tobčiraγutuqu",
     "transcript2": "dobciragodogo",
     "unicode": "ᠲᠣᠪᠴᠢᠷᠠᠭᠣᠲᠣᠬᠣ",
     "cyrillic": "товчруутах",
     "page": "1053",
-    "sense_no": "2",
+    "sense_no": "",
     "def": "〔动〕形成纽扣似的疙瘩.",
     "_item_transcript": "",
     "_item_cyrillic": "товчруутах",
@@ -331072,7 +331696,7 @@
   },
   {
     "ref": "T6478",
-    "transcript": "tusiyaltai",
+    "transcript": "",
     "transcript2": "dosiyaldai",
     "unicode": "ᠲᠣᠰᠢᠶᠠᠯᠲᠠᠢ",
     "cyrillic": "тушаалтай",
@@ -337585,8 +338209,8 @@
   },
   {
     "ref": "T7308",
-    "transcript": "tuǰarγa - tuǰarγ-a",
-    "transcript2": "docarga - docarg-a",
+    "transcript": "tuǰarγ-a",
+    "transcript2": "docarga",
     "unicode": "ᠲᠣᠵᠠᠷᠭ᠎ᠠ",
     "cyrillic": "тузрага",
     "page": "1107",
@@ -340642,7 +341266,7 @@
     "ref": "T7682",
     "transcript": "duralam-a",
     "transcript2": "doralam-a",
-    "unicode": "ᠳᠣᠷᠠᠯᠠᠮᠠ",
+    "unicode": "ᠳᠤᠷᠠᠯᠠᠮ ᠠ",
     "cyrillic": "дурлам",
     "page": "443",
     "sense_no": "",
@@ -343902,7 +344526,7 @@
     "_item_unicode": "ᠳᠦᠢᠴᠡ"
   },
   {
-    "ref": "T8128",
+    "ref": "T8128a",
     "transcript": "düičel",
     "transcript2": "döicel",
     "unicode": "ᠳᠥᠢᠴᠠᠯ",
@@ -348258,9 +348882,9 @@
   },
   {
     "ref": "T8772",
-    "transcript": "tölügene",
+    "transcript": "tölügen-e",
     "transcript2": "dölögene",
-    "unicode": "ᠲᠥᠯᠥᠺᠠᠨᠠ",
+    "unicode": "ᠲᠥᠯᠦᠭᠡᠨ ᠡ",
     "cyrillic": "төлөөнөө",
     "page": "1097",
     "sense_no": "",
@@ -352066,7 +352690,7 @@
     "_item_unicode": "ᠳᠦᠷᠢᠮᠴᠢ"
   },
   {
-    "ref": "T9298a",
+    "ref": "T9298d",
     "transcript": "dürimčilel",
     "transcript2": "dörimcilel",
     "unicode": "ᠳᠥᠷᠢᠮᠴᠢᠯᠠᠯ",
@@ -354238,10 +354862,10 @@
   },
   {
     "ref": "T9605",
-    "transcript": "dühba",
-    "transcript2": "döhba",
-    "unicode": "ᠳᠥᠾᠪᠠ",
-    "cyrillic": "дүгба",
+    "transcript": "törküǰigülkü",
+    "transcript2": "dörgöcigölgö",
+    "unicode": "ᠲᠥᠷᠺᠥᠵᠢᠺᠥᠯᠺᠥ",
+    "cyrillic": "төрхжүүлэх",
     "page": "1102",
     "sense_no": "",
     "def": "〔动〕төрхжих 的使动态.",
@@ -366809,25 +367433,12 @@
   },
   {
     "ref": "M0882",
-    "transcript": "mavuǰar",
-    "transcript2": "mavocar",
-    "unicode": "ᠮᠠᠸᠣᠵᠠᠷ",
-    "cyrillic": "",
+    "transcript": "markǰiγulqu",
+    "transcript2": "margcigolgo",
+    "unicode": "ᠮᠠᠷᠺᠵᠢᠭᠣᠯᠬᠣ",
+    "cyrillic": "маркжуулах",
     "page": "664",
     "sense_no": "",
-    "def": "〔动〕маркжих 的使动态.",
-    "_item_transcript": "",
-    "_item_cyrillic": "маркжуулах",
-    "_item_unicode": "ᠮᠠᠷᠺᠵᠢᠭᠤᠯᠬᠤ"
-  },
-  {
-    "ref": "M0882",
-    "transcript": "mavuǰar",
-    "transcript2": "mavocar",
-    "unicode": "ᠮᠠᠸᠣᠵᠠᠷ",
-    "cyrillic": "",
-    "page": "664",
-    "sense_no": "2",
     "def": "〔动〕маркжих 的使动态.",
     "_item_transcript": "",
     "_item_cyrillic": "маркжуулах",
@@ -416846,10 +417457,10 @@
   },
   {
     "ref": "K1372",
-    "transcript": "keyisbüriǰikü",
-    "transcript2": "geyisböricigö",
-    "unicode": "ᠺᠠᠶᠢᠰᠪᠥᠷᠢᠵᠢᠺᠥ",
-    "cyrillic": "хийсвэржих",
+    "transcript": "keyisbürilegülkü",
+    "transcript2": "geyisbörilegölgö",
+    "unicode": "ᠺᠠᠶᠢᠰᠪᠥᠷᠢᠯᠠᠺᠥᠯᠺᠥ",
+    "cyrillic": "хийсвэрлүүлэх",
     "page": "1337",
     "sense_no": "",
     "def": "〔动〕хийсвэрлэх 的使动态.",
@@ -446317,10 +446928,10 @@
   },
   {
     "ref": "Y0526",
-    "transcript": "yaγundu",
-    "transcript2": "yagondo",
-    "unicode": "ᠶᠠᠭᠣᠨᠳᠣ",
-    "cyrillic": "юунд",
+    "transcript": "ǰaγunta",
+    "transcript2": "yagonda",
+    "unicode": "ᠵᠠᠭᠣᠨᠲᠠ",
+    "cyrillic": "зуунт",
     "page": "581",
     "sense_no": "",
     "def": "〔数〕一百次.",
@@ -446329,13 +446940,13 @@
     "_item_unicode": "ᠵᠠᠭᠤᠨᠲᠠ"
   },
   {
-    "ref": "Y0526",
+    "ref": "Y0526a",
     "transcript": "yaγundu",
     "transcript2": "yagondo",
     "unicode": "ᠶᠠᠭᠣᠨᠳᠣ",
     "cyrillic": "юунд",
     "page": "1731",
-    "sense_no": "2",
+    "sense_no": "",
     "def": "〔副〕①юу /1 之给在格：үүнийг ~ хийх вэ? 把这个放在哪里头？~ боолт той байв? 包在什么里头了？②（作疑问代词）为什么，为何，干嘛：чи ~ хуралд эс ирэв? 你为什么没来开会？та нар ~ хоцров? 你们为什么落后了？",
     "_item_transcript": "",
     "_item_cyrillic": "юунд",
@@ -464595,10 +465206,10 @@
   },
   {
     "ref": "Y3176a",
-    "transcript": "ǰimlekü",
-    "transcript2": "yimlegö",
-    "unicode": "ᠵᠢᠮᠯᠡᠺᠥ",
-    "cyrillic": "жимлэх",
+    "transcript": "ǰimseglekü",
+    "transcript2": "yimseglegö",
+    "unicode": "ᠵᠢᠮᠰᠡᠺᠯᠡᠺᠥ",
+    "cyrillic": "зэмсэглэх",
     "page": "594",
     "sense_no": "",
     "def": "〔动〕①（在马具，刀具上）配饰件；②戴头饰.",
@@ -483523,10 +484134,10 @@
   },
   {
     "ref": "V0061a",
-    "transcript": "vaǰigin",
-    "transcript2": "vacigin",
-    "unicode": "ᠸᠠᠵᠢᠺᠢᠨ",
-    "cyrillic": "важгин",
+    "transcript": "vačelindaqu",
+    "transcript2": "vacelindago",
+    "unicode": "ᠸᠠᠽᠧᠯᠢᠨᠳᠠᠬᠤ",
+    "cyrillic": "вазелиндах",
     "page": "256",
     "sense_no": "",
     "def": "〔动〕涂凡士林，抹凡士林.",
@@ -484888,7 +485499,7 @@
   },
   {
     "ref": "X0009",
-    "transcript": "adačavr",
+    "transcript": "adazavr",
     "transcript2": "adacavr",
     "unicode": "ᠠᠳᠠᠽᠠᠸᠷ",
     "cyrillic": "адазавр",
@@ -485306,14 +485917,14 @@
     "ref": "X0041",
     "transcript": "autogreyider",
     "transcript2": "aodogreyider",
-    "unicode": "ᠠᠦ᠋ᠲ᠋ᠣᠭᠷᠧᠢᠳᠧᠷ",
+    "unicode": "ᠠᠦ᠋ᠲ᠋ᠣᠺᠷᠧᠢᠳᠧᠷ",
     "cyrillic": "автогрейдер",
     "page": "12",
     "sense_no": "",
     "def": "〔名〕自动平土车.",
     "_item_transcript": "",
     "_item_cyrillic": "автогрейдер",
-    "_item_unicode": "ᠠᠦ᠋ᠲ᠋ᠣᠭᠷᠧᠢᠳᠧᠷ"
+    "_item_unicode": "ᠠᠦ᠋ᠲ᠋ᠣᠺᠷᠧᠢᠳᠧᠷ"
   },
   {
     "ref": "X0042",
@@ -485626,19 +486237,6 @@
     "_item_transcript": "",
     "_item_cyrillic": "агаарлуулга",
     "_item_unicode": "ᠠᠭᠠᠷᠯᠠᠭᠤᠯᠭ᠎ᠠ"
-  },
-  {
-    "ref": "X0066",
-    "transcript": "aγilig",
-    "transcript2": "agilig",
-    "unicode": "ᠠᠭᠢᠯᠢᠭ",
-    "cyrillic": "агилаг",
-    "page": "17",
-    "sense_no": "",
-    "def": "〔名〕〈植〉参见 агалиг.",
-    "_item_transcript": "",
-    "_item_cyrillic": "агилаг",
-    "_item_unicode": "ᠠᠭᠢᠯᠢᠭ"
   },
   {
     "ref": "X0067",
@@ -494609,5 +495207,187 @@
     "_item_transcript": "",
     "_item_cyrillic": "ороонготох",
     "_item_unicode": "ᠣᠷᠢᠶᠠᠩᠭᠤᠲᠤᠬᠤ"
+  },
+  {
+    "ref": "A9075",
+    "transcript": "anda",
+    "transcript2": "",
+    "unicode": "ᠠᠨᠳᠠ",
+    "cyrillic": "аандаа",
+    "page": "5",
+    "sense_no": "",
+    "def": "〔副〕一般地；随便地，自然地：аандаа явах 随便走走.",
+    "_item_transcript": "ᠠᠨᠳᠠ",
+    "_item_cyrillic": "аандаа",
+    "_item_unicode": ""
+  },
+  {
+    "ref": "A9076",
+    "transcript": "ar",
+    "transcript2": "",
+    "unicode": "ᠠᠷ",
+    "cyrillic": "аар",
+    "page": "5",
+    "sense_no": "",
+    "def": "◊аар саар 零星的，琐碎的，微小的：аар саар юмаар хөөцөлдөх 致力于琐事，在细节上浪费精力；аар саар юм авахаар хотод ирэв 进城来买点零星东西.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аар",
+    "_item_unicode": "ᠠᠷ"
+  },
+  {
+    "ref": "A9077",
+    "transcript": "ašar-a",
+    "transcript2": "",
+    "unicode": "ᠠᠱᠠᠷ ᠠ",
+    "cyrillic": "аашаар",
+    "page": "5",
+    "sense_no": "",
+    "def": "〔副〕①慢慢地，缓缓地：алгуур аашаар 慢慢地，缓缓地；②以后，后来.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аашаар",
+    "_item_unicode": "ᠠᠱᠠᠷ᠎ᠠ"
+  },
+  {
+    "ref": "A9078",
+    "transcript": "avangγardlaγulqu",
+    "transcript2": "",
+    "unicode": "ᠠᠸᠠᠩᠭᠠᠷᠳ᠋ᠯᠠᠭᠤᠯᠬᠤ",
+    "cyrillic": "авангардлуулах",
+    "page": "7",
+    "sense_no": "",
+    "def": "〔动〕авангардлах 的使动态.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авангардлуулах",
+    "_item_unicode": "ᠠᠸᠠᠩᠭᠠᠷᠳ᠋ᠯᠠᠭᠤᠯᠬᠤ"
+  },
+  {
+    "ref": "A9079",
+    "transcript": "abaγayičoul",
+    "transcript2": "",
+    "unicode": "ᠠᠪᠠᠭᠠᠶᠢᠴᠣᠤᠯ",
+    "cyrillic": "авгайцуул",
+    "page": "8",
+    "sense_no": "",
+    "def": "〔名〕女士们.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авгайцуул /2",
+    "_item_unicode": "ᠠᠪᠠᠭᠠᠢᠴᠤᠤᠯ"
+  },
+  {
+    "ref": "A9080",
+    "transcript": "avgitit",
+    "transcript2": "",
+    "unicode": "ᠠᠸᠭᠢᠲ᠋ᠢᠲ᠋",
+    "cyrillic": "авгитит",
+    "page": "8",
+    "sense_no": "",
+    "def": "〔名〕〈矿〉辉石岩：авгитит гялганатас 玻基辉石岩.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авгитит",
+    "_item_unicode": "ᠠᠸᠭᠢᠲ᠋ᠢᠲ᠋"
+  },
+  {
+    "ref": "A9081",
+    "transcript": "avgür",
+    "transcript2": "",
+    "unicode": "ᠠᠸᠭᠦ᠋ᠷ",
+    "cyrillic": "авгур",
+    "page": "8",
+    "sense_no": "",
+    "def": "〔名〕（古罗马的）占卜官，预言者：ромын авгур 罗马的预言家.",
+    "_item_transcript": "",
+    "_item_cyrillic": "авгур",
+    "_item_unicode": "ᠠᠸᠭᠦ᠋ᠷ"
+  },
+  {
+    "ref": "A9082",
+    "transcript": "autojabud",
+    "transcript2": "",
+    "unicode": "ᠠᠦ᠋ᠲ᠋ᠣᠵᠠᠪᠤᠳ᠋",
+    "cyrillic": "автозавод",
+    "page": "12",
+    "sense_no": "",
+    "def": "〔名〕汽车工厂，汽车制造厂.",
+    "_item_transcript": "",
+    "_item_cyrillic": "автозавод",
+    "_item_unicode": "ᠠᠦ᠋ᠲ᠋ᠣᠵᠠᠪᠤᠳ᠋"
+  },
+  {
+    "ref": "A9083",
+    "transcript": "autoštürman",
+    "transcript2": "",
+    "unicode": "ᠠᠦ᠋ᠲ᠋ᠣᠱᠲ᠋ᠦ᠋ᠷᠮᠠᠨ",
+    "cyrillic": "автоштурман",
+    "page": "13",
+    "sense_no": "",
+    "def": "〔名〕自动领航仪；自动测量仪.",
+    "_item_transcript": "",
+    "_item_cyrillic": "автоштурман",
+    "_item_unicode": "ᠠᠦ᠋ᠲ᠋ᠣᠱᠲ᠋ᠦ᠋ᠷᠮᠠᠨ"
+  },
+  {
+    "ref": "A9084",
+    "transcript": "aγduγalǰaqu",
+    "transcript2": "aqduqaljaqu",
+    "unicode": "ᠠᠭᠳᠤᠭᠠᠯᠵᠠᠬᠤ",
+    "cyrillic": "агдгалзах",
+    "page": "17",
+    "sense_no": "",
+    "def": "〔动〕①（昆虫）蠕动；②参见 агдалзах.",
+    "_item_transcript": "",
+    "_item_cyrillic": "агдгалзах",
+    "_item_unicode": "ᠠᠭᠳᠤᠭᠠᠯᠵᠠᠬᠤ"
+  },
+  {
+    "ref": "A9085",
+    "transcript": "adamiral",
+    "transcript2": "",
+    "unicode": "ᠠᠳᠠᠮᠢᠷᠠᠯ",
+    "cyrillic": "адмирал",
+    "page": "24",
+    "sense_no": "",
+    "def": "〔名〕〈军〉海军上将；海军将官，舰队司令：~ онгоц 旗舰.",
+    "_item_transcript": "",
+    "_item_cyrillic": "адмирал",
+    "_item_unicode": "ᠠᠳᠠᠮᠢᠷᠠᠯ"
+  },
+  {
+    "ref": "A9086",
+    "transcript": "ayiburiči",
+    "transcript2": "",
+    "unicode": "ᠠᠶᠢᠪᠤᠷᠢᠴᠢ",
+    "cyrillic": "айварч",
+    "page": "31",
+    "sense_no": "",
+    "def": "〔名〕①空谈者，乱谈一气者；饶舌者；②强词夺理的人.",
+    "_item_transcript": "",
+    "_item_cyrillic": "айварч",
+    "_item_unicode": "ᠠᠢᠪᠤᠷᠢᠴᠢ"
+  },
+  {
+    "ref": "A9087",
+    "transcript": "ayičam",
+    "transcript2": "",
+    "unicode": "ᠠᠢᠽᠠᠮ",
+    "cyrillic": "айзам",
+    "page": "32",
+    "sense_no": "",
+    "def": "〔名〕〈植〉番杏：айзам овог 番杏科.",
+    "_item_transcript": "",
+    "_item_cyrillic": "айзам /2",
+    "_item_unicode": "ᠠᠢᠽᠠᠮ"
+  },
+  {
+    "ref": "A4508A",
+    "transcript": "avar",
+    "transcript2": "avar",
+    "unicode": "ᠠᠸᠠᠷ",
+    "cyrillic": "аваар",
+    "page": "6",
+    "sense_no": "",
+    "def": "〔名〕见 авар.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аваар",
+    "_item_unicode": "ᠠᠸᠠᠷ"
   }
 ]

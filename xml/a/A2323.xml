@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A2323">
   <head>
     <unicode>ᠠᠯᠠᠯᠳᠣᠭᠠᠨ</unicode>
@@ -42,6 +42,12 @@
       <cyrillic>алалдаан</cyrillic>
       <definition>харилцан алалдан тулалдах.</definition>
       <page>29</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>алалдаан</cyrillic>
+      <definition>bloodshed</definition>
+      <page>11</page>
     </entry_item>
   </entries>
 </entry>

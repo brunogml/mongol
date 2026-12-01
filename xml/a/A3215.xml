@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A3215">
   <head>
     <unicode>ᠠᠵᠢᠨ</unicode>
@@ -43,7 +43,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>ажин</cyrillic>
-      <definition>1. Frau f des jüngeren Bruders aus der Sicht der Frau des älteren Bruders 
+      <definition>1. Frau f des jüngeren Bruders aus der Sicht der Frau des älteren Bruders 
+
 2.: ~ тужин lautlos, still</definition>
       <page>25</page>
     </entry_item>
@@ -53,6 +54,12 @@
       <cyrillic>ажин</cyrillic>
       <definition>дүүгийн эхнэр нь нөхрийн ахын эхнэрийн ажин болно.</definition>
       <page>25</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ажин</cyrillic>
+      <definition>wife of the younger brother from the point of view of the wife of the elder brother</definition>
+      <page>8</page>
     </entry_item>
   </entries>
 </entry>

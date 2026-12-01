@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A2635">
   <head>
     <unicode>ᠠᠯᠳᠠᠷᠲᠠᠢ</unicode>
@@ -65,6 +65,12 @@
       <cyrillic>алдартай</cyrillic>
       <definition>алдар бүхий, алдар ихтэй.</definition>
       <page>31</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>алдартай</cyrillic>
+      <definition>(see алдарт)</definition>
+      <page>12</page>
     </entry_item>
   </entries>
 </entry>

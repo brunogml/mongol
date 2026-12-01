@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A2589">
   <head>
     <unicode>ᠠᠯᠳᠠᠯ</unicode>
@@ -118,7 +118,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>алдал</cyrillic>
-      <definition>1. Verlust m
+      <definition>1. Verlust m
+
 2. Versäumnis n</definition>
       <page>27</page>
     </entry_item>
@@ -134,6 +135,19 @@
       <cyrillic>алдал</cyrillic>
       <definition>1. осол, эндэгдэл, буруудал;2. алдсан сарнисан юм.</definition>
       <page>31</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>алдал</cyrillic>
+      <definition>1. loss&#13;
+2. fault</definition>
+      <page>12</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>алдалгүй</cyrillic>
+      <definition>without fail, unerringly, without a lapse</definition>
+      <page>12</page>
     </entry_item>
   </entries>
 </entry>
