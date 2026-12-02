@@ -2529,7 +2529,7 @@
 <item><ref>A2339</ref><unicode>ᠠᠯᠢᠬ</unicode><transcript>aliγ</transcript><transcript2>alig</transcript2><cyrillic>алиг</cyrillic></item>
 <item><ref>A2340</ref><unicode>ᠠᠯᠢᠬᠠᠨ</unicode><transcript>aliqan</transcript><transcript2>aligan</transcript2><cyrillic>алихан</cyrillic></item>
 <item><ref>A2341</ref><unicode>ᠠᠯᠢᠭ᠎ᠠ</unicode><transcript>aliγ-a</transcript><transcript2>aliga</transcript2><cyrillic></cyrillic></item>
-<item><ref>A2342</ref><unicode>ᠠᠯᠢᠭᠠᠯᠢ</unicode><transcript>aliγali</transcript><transcript2>aligali</transcript2><cyrillic>алигали</cyrillic></item>
+<item><ref>A2342</ref><unicode>ᠠᠯᠢᠭᠠᠯᠢ</unicode><transcript>aliγali</transcript><transcript2>aligali</transcript2><cyrillic>алигали</cyrillic><variants><v t="unicode">ᠠᠯᠢ ᠭᠠᠯᠢ</v></variants></item>
 <item><ref>A2343</ref><unicode>ᠠᠯᠢᠬᠯᠠᠬᠣ</unicode><transcript>aliγlaqu</transcript><transcript2>aliglago</transcript2><cyrillic>алиглах</cyrillic></item>
 <item><ref>A2344</ref><unicode>ᠠᠯᠢᠪ</unicode><transcript>alib</transcript><transcript2>alib</transcript2><cyrillic>алив</cyrillic></item>
 <item><ref>A2345</ref><unicode>ᠠᠯᠢᠪᠠ</unicode><transcript>aliba</transcript><transcript2>aliba</transcript2><cyrillic>аливаа</cyrillic></item>
@@ -2540,8 +2540,8 @@
 <item><ref>A2350</ref><unicode>ᠠᠯᠢᠳᠣᠭᠠᠷ</unicode><transcript>aliduγar</transcript><transcript2>alidogar</transcript2><cyrillic></cyrillic></item>
 <item><ref>A2351</ref><unicode>ᠠᠯᠢᠮ᠎ᠠ</unicode><transcript>alim-a</transcript><transcript2>alima</transcript2><cyrillic>алим</cyrillic><variants><v t="cyrillic">алиман</v><v t="unicode">ᠠᠯᠢᠮᠠ</v><v t="unicode">ᠠᠯᠢᠮᠠᠨ</v></variants></item>
 <item><ref>A2352</ref><unicode>ᠠᠯᠢᠮᠠᠳ</unicode><transcript>alimad</transcript><transcript2>alimad</transcript2><cyrillic>алимад</cyrillic></item>
-<item><ref>A2353</ref><unicode>A2353</unicode><transcript>alimqan</transcript><transcript2>alimgan</transcript2><cyrillic>алимхан</cyrillic></item>
-<item><ref>A2354</ref><unicode>ᠠᠯᠢᠼᠠᠷᠢᠨ</unicode><transcript>aličarin</transcript><transcript2>alicarin</transcript2><cyrillic>ализарин</cyrillic></item>
+<item><ref>A2353</ref><unicode>ᠠᠯᠢᠮᠬᠠᠨ</unicode><transcript>alimqan</transcript><transcript2>alimgan</transcript2><cyrillic>алимхан</cyrillic></item>
+<item><ref>A2354</ref><unicode>ᠠᠯᠢᠼᠠᠷᠢᠨ</unicode><transcript>aličarin</transcript><exact_transcript>aliçarin</exact_transcript><transcript2>alicarin</transcript2><cyrillic>ализарин</cyrillic></item>
 <item><ref>A2355</ref><unicode>ᠠᠯᠢᠵᠢᠶ᠎ᠠ</unicode><transcript>aliǰiy-a</transcript><transcript2>aliciy-a</transcript2><cyrillic></cyrillic></item>
 <item><ref>A2356</ref><unicode>ᠠᠯᠢᠴᠣ</unicode><transcript>aliču</transcript><transcript2>alico</transcript2><cyrillic></cyrillic></item>
 <item><ref>A2357</ref><unicode>ᠠᠯᠢᠺᠢ</unicode><transcript>aliki</transcript><transcript2>aligi</transcript2><cyrillic></cyrillic></item>
@@ -2860,7 +2860,7 @@
 <item><ref>A2652</ref><unicode>ᠠᠯᠮᠠᠰ</unicode><transcript>almas</transcript><transcript2>almas</transcript2><cyrillic>алмас</cyrillic></item>
 <item><ref>A2653</ref><unicode>ᠠᠯᠮᠠᠲᠣ</unicode><transcript>almatu</transcript><transcript2>almado</transcript2><cyrillic>алмат</cyrillic></item>
 <item><ref>A2654</ref><unicode>ᠠᠯᠮᠠᠯᠠᠬᠣ</unicode><transcript>almalaqu</transcript><transcript2>almalago</transcript2><cyrillic>аламлах</cyrillic></item>
-<item><ref>A2655</ref><unicode>ᠠᠯᠮᠠᠵᠠ</unicode><transcript>almaǰa</transcript><transcript2>almaca</transcript2><cyrillic>алмаз</cyrillic></item>
+<item><ref>A2655</ref><unicode>ᠠᠯᠮᠠᠵᠠ</unicode><transcript>almaǰa</transcript><transcript2>almaca</transcript2><cyrillic>алмаз</cyrillic><variants><v t="cyrillic">алмаас</v></variants></item>
 <item><ref>A2656</ref><unicode>ᠠᠯᠮᠠᠶᠢᠰᠢᠬ</unicode><transcript>almayisiγ</transcript><transcript2>almayisig</transcript2><cyrillic>алмайшиг</cyrillic></item>
 <item><ref>A2657</ref><unicode>ᠠᠯᠮᠠᠶᠢᠳᠠᠬᠣ</unicode><transcript>almayidaqu</transcript><transcript2>almayidago</transcript2><cyrillic>алмайдах</cyrillic></item>
 <item><ref>A2658</ref><unicode>ᠠᠯᠮᠠᠶᠢᠳᠠᠭᠣ</unicode><transcript>almayidaγu</transcript><transcript2>almayidago</transcript2><cyrillic>алмайдуу</cyrillic></item>
@@ -2943,7 +2943,7 @@
 <item><ref>A2729</ref><unicode>ᠠᠯᠴᠣᠬ᠎ᠠ</unicode><transcript>alčuqa</transcript><transcript2>alcoga</transcript2><cyrillic>алачуха</cyrillic></item>
 <item><ref>A2730</ref><unicode>ᠠᠯᠵᠣᠯᠠ</unicode><transcript>alǰula</transcript><transcript2>alcola</transcript2><cyrillic>алзул</cyrillic></item>
 <item><ref>A2731</ref><unicode>ᠠᠯᠴᠣᠷ</unicode><transcript>alčur</transcript><transcript2>alcor</transcript2><cyrillic></cyrillic></item>
-<item><ref>A2731a</ref><unicode>ᠠᠯᠺᠧᠪᠷ</unicode><transcript>algebr</transcript><transcript2>algebr</transcript2><cyrillic>алгебр</cyrillic></item>
+<item><ref>A2731a</ref><unicode>ᠠᠯᠺᠧᠪᠷ</unicode><transcript>algebr</transcript><exact_transcript>algêbr</exact_transcript><transcript2>algebr</transcript2><cyrillic>алгебр</cyrillic></item>
 <item><ref>A2732</ref><unicode>ᠠᠯᠺᠢ</unicode><transcript>alki</transcript><transcript2>algi</transcript2><cyrillic></cyrillic></item>
 <item><ref>A2733</ref><unicode>ᠠᠯᠺᠢᠨᠴᠢᠯᠠᠬᠣ</unicode><transcript>alginčilaqu</transcript><transcript2>algincilago</transcript2><cyrillic>алгинчлах</cyrillic></item>
 <item><ref>A2734</ref><unicode>ᠠᠯᠺᠢᠬᠣ</unicode><transcript>alkiqu</transcript><transcript2>algigo</transcript2><cyrillic>алхих</cyrillic></item>
@@ -71737,29 +71737,29 @@
 <item><ref>X0098</ref><unicode>ᠠᠺᠷᠢᠯᠣᠨᠢᠲ᠋ᠷᠢᠯ</unicode><transcript>akrilonitril</transcript><transcript2>agrilonidril</transcript2><cyrillic>акрилонитрил</cyrillic></item>
 <item><ref>X0099</ref><unicode>ᠠᠺᠷᠣᠪᠠᠲ᠋ᠢᠺ</unicode><transcript>akrobatik</transcript><transcript2>agrobadig</transcript2><cyrillic>акробатик</cyrillic></item>
 <item><ref>X0100</ref><unicode>ᠠᠺᠷᠣᠯᠧᠢᠨ</unicode><transcript>akroleyin</transcript><transcript2>agroleyin</transcript2><cyrillic>акролеин</cyrillic></item>
-<item><ref>X0101</ref><unicode>ᠠᠺᠰᠧᠯᠧᠷᠠᠲ᠋ᠣᠷ</unicode><transcript>akselerator</transcript><transcript2>agselerador</transcript2><cyrillic>акселератор</cyrillic></item>
+<item><ref>X0101</ref><unicode>ᠠᠺᠰᠧᠯᠧᠷᠠᠲ᠋ᠣᠷ</unicode><transcript>akselerator</transcript><exact_transcript>aksêlêrator</exact_transcript><transcript2>agselerador</transcript2><cyrillic>акселератор</cyrillic></item>
 <item><ref>X0102</ref><unicode>ᠠᠺᠰᠢᠣᠮ</unicode><transcript>aksiom</transcript><transcript2>agsiom</transcript2><cyrillic>аксиом</cyrillic></item>
 <item><ref>X0103</ref><unicode>ᠠᠺᠲ᠋ᠢᠸ</unicode><transcript>aktiv</transcript><transcript2>agdiv</transcript2><cyrillic>актив</cyrillic></item>
 <item><ref>X0104</ref><unicode>ᠠᠺᠲ᠋ᠯᠠᠭᠳᠠᠬᠤ</unicode><transcript>aktlaγdaqu</transcript><transcript2>agdlagdago</transcript2><cyrillic>актлагдах</cyrillic></item>
 <item><ref>X0105</ref><unicode>ᠠᠺᠲ᠋ᠯᠠᠭᠤᠯᠬᠤ</unicode><transcript>aktlaγulqu</transcript><transcript2>agdlagolgo</transcript2><cyrillic>актлуулах</cyrillic></item>
-<item><ref>X0106</ref><unicode>ᠠᠺᠼᠧᠫᠲ᠋</unicode><transcript>akčept</transcript><transcript2>agcepd</transcript2><cyrillic>акцепт</cyrillic></item>
-<item><ref>X0107</ref><unicode>ᠠᠺᠼᠧᠫᠲ᠋ᠯᠠᠭᠳᠠᠬᠤ</unicode><transcript>akčeptlaγdaqu</transcript><transcript2>agcepdlagdago</transcript2><cyrillic>акцептлагдах</cyrillic></item>
-<item><ref>X0108</ref><unicode>ᠠᠺᠼᠧᠫᠲ᠋ᠯᠠᠬᠤ</unicode><transcript>akčeptlaqu</transcript><transcript2>agcepdlago</transcript2><cyrillic>акцептлах</cyrillic></item>
-<item><ref>X0109</ref><unicode>ᠠᠺᠼᠧᠫᠲ᠋ᠯᠠᠭᠤᠯᠬᠤ</unicode><transcript>akčeptlaγulqu</transcript><transcript2>agcepdlagolgo</transcript2><cyrillic>акцептлуулах</cyrillic></item>
+<item><ref>X0106</ref><unicode>ᠠᠺᠼᠧᠫᠲ᠋</unicode><transcript>akčept</transcript><exact_transcript>akçêpt</exact_transcript><transcript2>agcepd</transcript2><cyrillic>акцепт</cyrillic></item>
+<item><ref>X0107</ref><unicode>ᠠᠺᠼᠧᠫᠲ᠋ᠯᠠᠭᠳᠠᠬᠤ</unicode><transcript>akčeptlaγdaqu</transcript><exact_transcript>akçêptlaγdaqu</exact_transcript><transcript2>agcepdlagdago</transcript2><cyrillic>акцептлагдах</cyrillic></item>
+<item><ref>X0108</ref><unicode>ᠠᠺᠼᠧᠫᠲ᠋ᠯᠠᠬᠤ</unicode><transcript>akčeptlaqu</transcript><exact_transcript>akçêptlaqu</exact_transcript><transcript2>agcepdlago</transcript2><cyrillic>акцептлах</cyrillic></item>
+<item><ref>X0109</ref><unicode>ᠠᠺᠼᠧᠫᠲ᠋ᠯᠠᠭᠤᠯᠬᠤ</unicode><transcript>akčeptlaγulqu</transcript><exact_transcript>akçêptlaγulqu</exact_transcript><transcript2>agcepdlagolgo</transcript2><cyrillic>акцептлуулах</cyrillic></item>
 <item><ref>X0110</ref><unicode>ᠠᠯᠠᠭᠯᠠᠩᠬᠠᠨ</unicode><transcript>alaγlangqan</transcript><transcript2>alaglanggan</transcript2><cyrillic>алагланхан</cyrillic></item>
 <item><ref>X0111</ref><unicode>ᠠᠯᠪᠢᠴᠢᠨ</unicode><transcript>albičin</transcript><transcript2>albicin</transcript2><cyrillic>албичин</cyrillic></item>
 <item><ref>X0112</ref><unicode>ᠠᠯᠭᠣᠷᠢᠲ᠋ᠮ</unicode><transcript>alγoritm</transcript><transcript2>algoridm</transcript2><cyrillic>алгоритм</cyrillic></item>
 <item><ref>X0113</ref><unicode>ᠠᠯᠳᠠᠬᠤ᠎ᠦᠭᠡᠢᠬᠡᠨ</unicode><transcript>aldaqu ügeyiken</transcript><transcript2>aldago ögeyigen</transcript2><cyrillic>алдахгүйхэн</cyrillic></item>
 <item><ref>X0114</ref><unicode>ᠠᠯᠳᠠᠳᠠᠭ</unicode><transcript>aldadaγ</transcript><transcript2>aldadag</transcript2><cyrillic>алддаг</cyrillic></item>
-<item><ref>X0115</ref><unicode>ᠠᠯᠧᠪᠠᠰᠲ᠋ᠷ</unicode><transcript>alebastr</transcript><transcript2>alebasdr</transcript2><cyrillic>алебастр</cyrillic></item>
-<item><ref>X0116</ref><unicode>ᠠᠯᠧᠸᠷᠢᠲ᠋</unicode><transcript>alevrit</transcript><transcript2>alevrid</transcript2><cyrillic>алеврит</cyrillic></item>
+<item><ref>X0115</ref><unicode>ᠠᠯᠧᠪᠠᠰᠲ᠋ᠷ</unicode><transcript>alebastr</transcript><exact_transcript>alêbastr</exact_transcript><transcript2>alebasdr</transcript2><cyrillic>алебастр</cyrillic></item>
+<item><ref>X0116</ref><unicode>ᠠᠯᠧᠸᠷᠢᠲ᠋</unicode><transcript>alevrit</transcript><exact_transcript>alêvrit</exact_transcript><transcript2>alevrid</transcript2><cyrillic>алеврит</cyrillic></item>
 <item><ref>X0117</ref><unicode>ᠠᠯᠺᠠᠯᠣᠶ᠍ᠢᠳ᠋</unicode><transcript>alkaloyid</transcript><transcript2>algaloyid</transcript2><cyrillic>алкалоид</cyrillic></item>
 <item><ref>X0118</ref><unicode>ᠠᠯᠺᠢᠯ</unicode><transcript>alkil</transcript><transcript2>algil</transcript2><cyrillic>алкил</cyrillic></item>
 <item><ref>X0119</ref><unicode>ᠠᠯᠺᠣᠭᠣᠯᠢ</unicode><transcript>alkoγoli</transcript><transcript2>algogoli</transcript2><cyrillic>алкоголь</cyrillic></item>
-<item><ref>X0120</ref><unicode>ᠠᠯᠯᠧᠨ</unicode><transcript>allen</transcript><transcript2>allen</transcript2><cyrillic>аллен</cyrillic></item>
+<item><ref>X0120</ref><unicode>ᠠᠯᠯᠧᠨ</unicode><transcript>allen</transcript><exact_transcript>allên</exact_transcript><transcript2>allen</transcript2><cyrillic>аллен</cyrillic></item>
 <item><ref>X0121</ref><unicode>ᠠᠯᠯᠣᠺᠰᠣᠨ</unicode><transcript>allokson</transcript><transcript2>allogson</transcript2><cyrillic>аллоксон</cyrillic></item>
 <item><ref>X0122</ref><unicode>ᠠᠯᠯᠣᠹᠠᠨ</unicode><transcript>allofan</transcript><transcript2>allofan</transcript2><cyrillic>аллофан</cyrillic></item>
-<item><ref>X0123</ref><unicode>ᠠᠯᠣᠧ</unicode><transcript>aloe</transcript><transcript2>aloe</transcript2><cyrillic>алоэ</cyrillic></item>
+<item><ref>X0123</ref><unicode>ᠠᠯᠣᠧ</unicode><transcript>aloe</transcript><exact_transcript>aloê</exact_transcript><transcript2>aloe</transcript2><cyrillic>алоэ</cyrillic></item>
 <item><ref>X0124</ref><unicode>ᠠᠯᠲᠠᠨ ᠴᠡᠭᠴᠦᠬᠡᠢ</unicode><transcript>altan čegčükei</transcript><transcript2>aldan cegcögei</transcript2><cyrillic>алтанцэгцүүхэй</cyrillic></item>
 <item><ref>X0125</ref><unicode>ᠠᠯᠢᠪᠠᠲ᠋ᠷᠣᠰ</unicode><transcript>alibatros</transcript><transcript2>alibadros</transcript2><cyrillic>альбатрос</cyrillic></item>
 <item><ref>X0126</ref><unicode>ᠠᠯᠢᠪᠣᠮ</unicode><transcript>alibom</transcript><transcript2>alibom</transcript2><cyrillic>альбом</cyrillic></item>
