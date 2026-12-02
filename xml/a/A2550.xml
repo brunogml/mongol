@@ -19,7 +19,7 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠠᠯᠳᠠᠢ</unicode>
-      <definition>chaine de montagnes d&apos;Altay</definition>
+      <definition>chaine de montagnes d'Altay</definition>
       <page>84</page>
     </entry_item>
     <entry_item>
@@ -46,7 +46,7 @@
     <entry_item>
       <dico>Mostaert</dico>
       <unicode>ᠠᠯᠲᠠᠢ</unicode>
-      <definition>nom d&apos;une chaîne de montagnes</definition>
+      <definition>nom d'une chaîne de montagnes</definition>
       <page>17</page>
     </entry_item>
     <entry_item>
@@ -56,12 +56,20 @@
       <definition>〔名〕〈地〉阿尔泰：~ уул 阿尔泰山；~ овгийн хэл 〈语〉阿尔泰语系；~ язгуурын хэл 〈语〉阿尔泰语言；~ уулархаг муж 阿尔泰山区；~н далан хальс 〈植〉蓝果金银花；~н гоньтог 〈植〉阿尔泰糖芥；~н түмэн тана 阿尔泰地蔷薇；~н хамбил 〈植〉阿尔泰葶苈；~н хонин зажлуур 〈动〉阿尔泰柳穿鱼；~н хонлин 〈植〉阿尔泰免耳草；~н хулганцар 〈动〉阿尔泰长尾鼠；~н хорс 〈植〉阿尔泰乌头；~н хувиланги 〈植〉阿尔泰马先蒿；~н шаргалин 〈植〉阿尔泰道罗菊；~н шээрэнгэ 〈植〉阿尔泰麦瓶草.</definition>
       <page>45</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>Алтай</cyrillic>
-    <definition>Geogr Altai m</definition>
-    <page>28</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>Алтай</cyrillic>
+      <definition>Geogr Altai m</definition>
+      <page>28</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>алтай</cyrillic>
+      <definition>1. Altai mountains,&#13;
+2. Altaic,&#13;
+Алтайн нуруу	Altai Chain&#13;
+Алтайн хэл	Altaic language</definition>
+      <page>14</page>
+    </entry_item>
   </entries>
 </entry>

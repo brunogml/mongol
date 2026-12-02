@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A2726">
   <head>
     <unicode>ᠠᠯᠴᠣ</unicode>
@@ -35,6 +35,12 @@
       <cyrillic>алц</cyrillic>
       <definition>шагайны хажуугийн хотгор этгээдийн нэр, тэмээ ч гэнэ.</definition>
       <page>36</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>алц</cyrillic>
+      <definition>(see алцуу)</definition>
+      <page>15</page>
     </entry_item>
   </entries>
 </entry>

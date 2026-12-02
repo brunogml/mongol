@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A2758">
   <head>
     <unicode>ᠠᠮᠠᠭᠠᠶᠢᠪᠴᠢ</unicode>
@@ -42,6 +42,18 @@
       <cyrillic>амгайвч</cyrillic>
       <definition>амгай.</definition>
       <page>38</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>амгайвч /1</cyrillic>
+      <definition>(see амгай)</definition>
+      <page>17</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>амгайвч /2</cyrillic>
+      <definition>loop of a bow-string</definition>
+      <page>17</page>
     </entry_item>
   </entries>
 </entry>

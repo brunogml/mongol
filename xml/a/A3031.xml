@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A3031">
   <head>
     <unicode>ᠠᠮᠣᠷᠯᠢᠩᠭᠣᠢ</unicode>
@@ -64,7 +64,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠠᠮᠤᠷᠯᠢᠩᠭᠤᠢ</unicode>
-      <definition>1 tranquillité, douceur: humilité, partic.. tranquillité de l'âme. état d'indifférence pour toutes les sensations de peine et de plaisir: ordinairement c'est le résultat d'une grande dévotion et de l'habitude de la méditation religieuse: 
+      <definition>1 tranquillité, douceur: humilité, partic.. tranquillité de l'âme. état d'indifférence pour toutes les sensations de peine et de plaisir: ordinairement c'est le résultat d'une grande dévotion et de l'habitude de la méditation religieuse: 
+
 2 doux, calme; tranquille, paisible</definition>
       <page>111</page>
       <examples>
@@ -149,6 +150,12 @@
       <cyrillic>амарлингуй</cyrillic>
       <definition>1. зан ааль номхон эелдэг, тайван амар;2. &lt;шилжсэн&gt;залхуу хойрго, лаглайн суудаг; улс ардын чухал яаралтай үйл хэрэгт амарлингуй ханджээ.</definition>
       <page>38</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>амарлингуй</cyrillic>
+      <definition>peaceful, serene, untroubled, carefree</definition>
+      <page>17</page>
     </entry_item>
   </entries>
 </entry>

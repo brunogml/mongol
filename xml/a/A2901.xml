@@ -9,7 +9,9 @@
   <derivatives>
     <ref>A2902</ref>
     <ref>A2905</ref>
-  <ref>A2903</ref><ref>A2904</ref></derivatives>
+    <ref>A2903</ref>
+    <ref>A2904</ref>
+  </derivatives>
   <see_also>
     <ref>A2893</ref>
   </see_also>
@@ -42,5 +44,14 @@
       <definition>амьсгаа давхцан сүйлхийлэх.</definition>
       <page>42</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>амьсгаадах</cyrillic>
+      <definition>to pant, to breathe heavily</definition>
+      <page>19</page>
+    </entry_item>
   </entries>
-<related_to><ref>A2897</ref></related_to></entry>
+  <related_to>
+    <ref>A2897</ref>
+  </related_to>
+</entry>

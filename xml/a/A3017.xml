@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A3017">
   <head>
     <unicode>ᠠᠮᠣᠷ</unicode>
@@ -120,8 +120,10 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠠᠮᠣᠷ</unicode>
-      <definition>1 tranquillité, paix, repos, 
-2 plaisir; bienêtre, aise, prospérité; 
+      <definition>1 tranquillité, paix, repos, 
+
+2 plaisir; bienêtre, aise, prospérité; 
+
 3 impassibilité</definition>
       <page>110</page>
       <examples>
@@ -279,8 +281,10 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>амар</cyrillic>
-      <definition>1. auch ~ амгалан[г], ~ заяа[н] Ruhe f, Frieden m, Wohlergehen n; ~ жаргал Glückseligkeit f, Frieden m; ~ заяа үзүүлэхгүй байх nicht in Ruhe lassen (jmdm. -д); ~ мэнд Wohl n, Wohlergehen n; ~ мэнд асуух Willkommensgruß m; амрыг эрэх begrüßen (jmdm. -ын); таны амрыг эрье ich begrüße Sie; таны ~ амгаланг айлтгая wie ist Ihr Wohlergehen? 
-2. auch ~ тайван ruhig, friedlich; ~ байлган zufrieden lassen; санаа ~ unbesorgt, ruhigen Gewissens 
+      <definition>1. auch ~ амгалан[г], ~ заяа[н] Ruhe f, Frieden m, Wohlergehen n; ~ жаргал Glückseligkeit f, Frieden m; ~ заяа үзүүлэхгүй байх nicht in Ruhe lassen (jmdm. -д); ~ мэнд Wohl n, Wohlergehen n; ~ мэнд асуух Willkommensgruß m; амрыг эрэх begrüßen (jmdm. -ын); таны амрыг эрье ich begrüße Sie; таны ~ амгаланг айлтгая wie ist Ihr Wohlergehen? 
+
+2. auch ~ тайван ruhig, friedlich; ~ байлган zufrieden lassen; санаа ~ unbesorgt, ruhigen Gewissens 
+
 3. leicht, einfach; ~т тооцох leichtnehmen; хэлэхэд ~, хийхэд хэцүү leicht gesagt, schwer getan</definition>
       <page>29</page>
     </entry_item>
@@ -296,6 +300,34 @@
       <cyrillic>амар /2</cyrillic>
       <definition>&lt;амьтан&gt;байдал мөргөтэй адил, өнгө харавтар, нэг зүйл загас.</definition>
       <page>38</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>амар</cyrillic>
+      <definition>1. peace, &#13;
+2. peaceful, &#13;
+3.(амар хялбар) easy,&#13;
+амар болгох	to comfort,&#13;
+амар жаргал	happiness, felicity,&#13;
+амар жаргалтай	happy,&#13;
+амар жимрийн	peaceful,&#13;
+амар жимэр	in peace, happily,&#13;
+амар заяаг үзүүлэхгүй	not to leave (someone) in peace, to be a nuisance,&#13;
+амар мэдэх	(=амар мэнд асуух, амар мэнд мэдэх, амар эрэх) to greet,&#13;
+амар мэнд	(=амар тайван) safe,&#13;
+амар сайн уу	greetings!, how are you?,&#13;
+амар сайхан	peace and joy, felicity,&#13;
+амар сайхан жаргаж гэнэ	and they lived happily ever after,&#13;
+амар түвшин	peaceful, calm, quiet&#13;
+амар хялбар амьдрах	to have an easy life&#13;
+амрыг харах	(=биеийн амрыг бодох) to take the easy way out, to cut corners</definition>
+      <page>16</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>амаргүй</cyrillic>
+      <definition>not easy, difficult, hard, tough</definition>
+      <page>17</page>
     </entry_item>
   </entries>
 </entry>

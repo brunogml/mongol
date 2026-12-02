@@ -6,9 +6,6 @@
     <transcript2>amincir</transcript2>
     <cyrillic>аминцар</cyrillic>
   </head>
-  <variants>
-    <variant type="cyrillic">аминчир</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>Chinese</dico>
@@ -23,6 +20,18 @@
       <cyrillic>аминчир</cyrillic>
       <definition>〔形〕见 аминцар: ~ үзэл 利己主义.</definition>
       <page>52</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>аминцар</cyrillic>
+      <definition>selfish, egoistic, self-centred</definition>
+      <page>17</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>аминчир</cyrillic>
+      <definition>(see аминцар)</definition>
+      <page>17</page>
     </entry_item>
   </entries>
 </entry>

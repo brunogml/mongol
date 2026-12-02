@@ -5,13 +5,15 @@
     <transcript>alǰaqu</transcript>
     <transcript2>alcago</transcript2>
     <cyrillic>алзах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>Q5490</ref>
-  
     <ref>Q5491</ref>
-  </derivatives><see_also>
+  </derivatives>
+  <see_also>
     <ref>A2687</ref>
-  <ref>A2688</ref></see_also>
+    <ref>A2688</ref>
+  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -57,12 +59,20 @@
       <definition>〔形〕（юунд ）受得了…的，不觉得…的，不当回事的：хүйтэнд ~ 耐冷的，不觉冷的.</definition>
       <page>42</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>алзах</cyrillic>
-    <definition>leiden, erdulden</definition>
-    <page>28</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>алзах</cyrillic>
+      <definition>leiden, erdulden</definition>
+      <page>28</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>алзах</cyrillic>
+      <definition>to be in trouble,&#13;
+алзахгүй	to be all right, no problem, &#13;
+юу алзах вэ? not to worry!, &#13;
+§ саалийн хувингаар алзахгүйto be all right for milking pails</definition>
+      <page>13</page>
+    </entry_item>
   </entries>
 </entry>

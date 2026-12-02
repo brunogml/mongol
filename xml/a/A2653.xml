@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A2653">
   <head>
     <unicode>ᠠᠯᠮᠠᠲᠣ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>алмат</cyrillic>
       <definition>усны хавчиг.</definition>
       <page>33</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>алмат</cyrillic>
+      <definition>tub for water</definition>
+      <page>13</page>
     </entry_item>
   </entries>
 </entry>

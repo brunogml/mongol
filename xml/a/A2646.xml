@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A2646">
   <head>
     <unicode>ᠠᠯᠮᠠᠩ</unicode>
@@ -33,6 +33,14 @@
       <cyrillic>алман</cyrillic>
       <definition>дугаригийн хэлтгий хэлбэр.</definition>
       <page>33</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>алман</cyrillic>
+      <definition>crescent-shaped,&#13;
+алман сар	crescent moon,&#13;
+алман сүх	battle-axe</definition>
+      <page>13</page>
     </entry_item>
   </entries>
 </entry>
