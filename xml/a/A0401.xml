@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A0401">
   <head>
     <unicode>ᠠᠩᠵᠠᠭᠠᠷᠭ᠋ᠠ</unicode>
@@ -40,6 +40,18 @@
       <cyrillic>анзаарга</cyrillic>
       <definition>анхаарал,ажиглал, сэрэмж.</definition>
       <page>45</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>анзаарга</cyrillic>
+      <definition>attention, ...талаар анзаарга тавих to turn one's attention to ...</definition>
+      <page>21</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>анзааргагүй</cyrillic>
+      <definition>slow to notice, unperceptive</definition>
+      <page>21</page>
     </entry_item>
   </entries>
 </entry>

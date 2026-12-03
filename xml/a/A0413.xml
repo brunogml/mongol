@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A0413">
   <head>
     <unicode>ᠠᠩᠭᠢᠨᠠ</unicode>
@@ -26,6 +26,12 @@
       <cyrillic>ангина</cyrillic>
       <definition>хоолойн нэг зүйл үрэвсэл өвчин.</definition>
       <page>44</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ангина</cyrillic>
+      <definition>tonsillitis</definition>
+      <page>21</page>
     </entry_item>
   </entries>
 </entry>

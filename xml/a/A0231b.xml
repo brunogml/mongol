@@ -1,8 +1,9 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<entry ref="A0231b">
+<?xml version="1.0" encoding="UTF-8"?>
+<entry ref="A0231B">
   <head>
     <unicode>ᠠᠨ᠋ᠲ᠋ᠧᠨ</unicode>
     <transcript>anten</transcript>
+    <exact_transcript>antên</exact_transcript>
     <transcript2>anden</transcript2>
     <cyrillic>антен</cyrillic>
   </head>
@@ -26,6 +27,12 @@
       <cyrillic>антен</cyrillic>
       <definition>радио долгион дамжуулах хэрэгсэл; хүлээн авагчийн антен.</definition>
       <page>46</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>антенн</cyrillic>
+      <definition>aerial (Russ.)</definition>
+      <page>22</page>
     </entry_item>
   </entries>
 </entry>

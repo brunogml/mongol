@@ -134,8 +134,8 @@
 <item><ref>A0126</ref><unicode>ᠠᠨᠢᠰᠠᠬᠠ</unicode><transcript>anisaqa</transcript><transcript2>anisaga</transcript2><cyrillic>анисга</cyrillic></item>
 <item><ref>A0127</ref><unicode>ᠠᠨᠢᠰᠠᠬᠠᠬᠣ</unicode><transcript>anisaqaqu</transcript><transcript2>anisagago</transcript2><cyrillic>аньсгах</cyrillic></item>
 <item><ref>A0128</ref><unicode>ᠠᠨᠢᠰᠠᠬᠲᠠᠰᠣ</unicode><transcript>anisaγtasu</transcript><transcript2>anisagdaso</transcript2><cyrillic>аньсгатас</cyrillic></item>
-<item><ref>A0129</ref><unicode>ᠠᠨᠢᠰᠣ</unicode><transcript>anisu</transcript><transcript2>aniso</transcript2><cyrillic>анис</cyrillic></item>
-<item><ref>A0130</ref><unicode>ᠠᠨᠢᠰᠬ᠎ᠠ</unicode><transcript>anisq-a</transcript><transcript2>anisga</transcript2><cyrillic>анисга</cyrillic><variants><v t="unicode">ᠠᠨᠢᠰᠬᠠ</v><v t="unicode">ᠠᠨᠢᠰᠬᠠᠨ</v><v t="cyrillic">аньсага</v><v t="cyrillic">анисган</v><v t="cyrillic">аньсаган</v></variants></item>
+<item><ref>A0129</ref><unicode>ᠠᠨᠢᠰᠣ</unicode><transcript>anisu</transcript><transcript2>aniso</transcript2><cyrillic>анис</cyrillic><variants><v t="cyrillic">аньс</v></variants></item>
+<item><ref>A0130</ref><unicode>ᠠᠨᠢᠰᠬ᠎ᠠ</unicode><transcript>anisq-a</transcript><transcript2>anisga</transcript2><cyrillic>анисга</cyrillic><variants><v t="unicode">ᠠᠨᠢᠰᠬᠠ</v><v t="unicode">ᠠᠨᠢᠰᠬᠠᠨ</v><v t="cyrillic">аньсга</v><v t="cyrillic">аньсага</v><v t="cyrillic">анисган</v><v t="unicode">аньсган</v></variants></item>
 <item><ref>A0131</ref><unicode>ᠠᠨᠢᠰᠬᠠᠲᠣ</unicode><transcript>anisqatu</transcript><transcript2>anisgado</transcript2><cyrillic>анисгат</cyrillic></item>
 <item><ref>A0132</ref><unicode>ᠠᠨᠢᠰᠬᠢᠬᠥ</unicode><transcript>aniskikü</transcript><transcript2>anisgigö</transcript2><cyrillic>анисхийх</cyrillic></item>
 <item><ref>A0133</ref><unicode>ᠠᠨᠢᠲᠢᠶᠠᠳ</unicode><transcript>anitiyad</transcript><transcript2>anidiyad</transcript2><cyrillic></cyrillic></item>
@@ -281,7 +281,7 @@
 <item><ref>A0261</ref><unicode>ᠠᠨᠵᠤᠯᠠᠬᠤ</unicode><transcript>anǰulaqu</transcript><transcript2>ancolago</transcript2><cyrillic>анзлах</cyrillic></item>
 <item><ref>A0262</ref><unicode>ᠠᠨᠵᠤᠯᠠᠭᠤᠯᠬᠤ</unicode><transcript>anǰulaγulqu</transcript><transcript2>ancolagolgo</transcript2><cyrillic>анзлуулах</cyrillic></item>
 <item><ref>A0263</ref><unicode>ᠠᠩ</unicode><transcript>ang</transcript><transcript2>ang</transcript2><cyrillic>ан</cyrillic></item>
-<item><ref>A0263a</ref><unicode>ᠠᠨ᠋ᠺᠧᠲ</unicode><transcript>anket</transcript><transcript2>anged</transcript2><cyrillic>анкет</cyrillic></item>
+<item><ref>A0263a</ref><unicode>ᠠᠨ᠋ᠺᠧᠲ</unicode><transcript>anket</transcript><exact_transcript>ankêt</exact_transcript><transcript2>anged</transcript2><cyrillic>анкет</cyrillic></item>
 <item><ref>A0263b</ref><unicode>ᠠᠨ᠋ᠺᠧᠲ᠋ᠯᠠᠬᠤ</unicode><transcript>anketlaqu</transcript><transcript2>angedlago</transcript2><cyrillic>анкетлах</cyrillic></item>
 <item><ref>A0264</ref><unicode>ᠠᠩᠢ</unicode><transcript>angi</transcript><transcript2>angi</transcript2><cyrillic></cyrillic></item>
 <item><ref>A0265</ref><unicode>ᠠᠩᠨᠠᠭ</unicode><transcript>angnaγ</transcript><transcript2>angnag</transcript2><cyrillic>аннаг</cyrillic></item>
@@ -380,7 +380,7 @@
 <item><ref>A0353</ref><unicode>ᠠᠩᠭ᠋ᠠᠷᠠᠢᠢᠳᠤᠬᠤ</unicode><transcript>angγarayituqu</transcript><transcript2>anggarayidogo</transcript2><cyrillic>ангарайтах</cyrillic></item>
 <item><ref>A0353a</ref><unicode>ᠠᠩᠭ᠋ᠠᠷᠠᠬᠤ</unicode><transcript>angγaruqu</transcript><transcript2>anggarogo</transcript2><cyrillic></cyrillic></item>
 <item><ref>A0354</ref><unicode>ᠠᠩᠬᠠᠷᠤᠭᠤᠰᠢᠳᠠᠢ</unicode><transcript>angqaruγusitai</transcript><transcript2>anggarogosidai</transcript2><cyrillic>анхаарууштай</cyrillic></item>
-<item><ref>A0355</ref><unicode>ᠠᠩᠬᠠᠷᠤᠭᠤᠯᠭ᠋ᠠ</unicode><transcript>angqaruγulγ-a</transcript><transcript2>anggarogolga</transcript2><cyrillic>анхааруулга</cyrillic></item>
+<item><ref>A0355</ref><unicode>ᠠᠩᠬᠠᠷᠤᠭᠤᠯᠭ ᠠ</unicode><transcript>angqaruγulγ-a</transcript><transcript2>anggarogolga</transcript2><cyrillic>анхааруулга</cyrillic><variants><v t="unicode">ᠠᠩᠬᠠᠷᠤᠭᠤᠯᠭ᠋ᠠ</v></variants></item>
 <item><ref>A0356</ref><unicode>ᠠᠩᠭ᠋ᠠᠷᠠᠭᠣᠯᠬᠤ</unicode><transcript>angqaruγulqu</transcript><transcript2>anggarogolgo</transcript2><cyrillic>анхааpуулах</cyrillic></item>
 <item><ref>A0357</ref><unicode>ᠠᠩᠬᠠᠷᠤᠭᠤᠯᠬᠤ</unicode><transcript>angqaruγdaqu</transcript><transcript2>anggarogdago</transcript2><cyrillic>анхаарагдах</cyrillic></item>
 <item><ref>A0358</ref><unicode>ᠠᠩᠬᠠᠷᠤᠯ</unicode><transcript>angqarul</transcript><transcript2>anggarol</transcript2><cyrillic>анхаарал</cyrillic></item>
@@ -1762,7 +1762,7 @@
 <item><ref>A1623</ref><unicode>ᠠᠪᠳᠠᠷᠠᠯᠵᠠᠭᠠᠬᠣ</unicode><transcript>abdaralǰaγaqu</transcript><transcript2>abdaralcagago</transcript2><cyrillic>авдарлацгаах</cyrillic></item>
 <item><ref>A1624</ref><unicode>ᠠᠪᠳᠠᠷᠠᠴᠢ</unicode><transcript>abdarači</transcript><transcript2>abdaraci</transcript2><cyrillic>авдарч</cyrillic><variants><v t="unicode">ᠠᠪᠳᠠᠷᠠᠴᠢᠨ</v><v t="cyrillic">авдарчин</v></variants></item>
 <item><ref>A1625</ref><unicode>ᠠᠪᠳᠠᠷᠯᠠᠬᠣ</unicode><transcript>abdarlaqu</transcript><transcript2>abdarlago</transcript2><cyrillic>авдарлах</cyrillic></item>
-<item><ref>A1626</ref><unicode>ᠠᠫᠲ᠋ᠧᠺ</unicode><transcript>aptek</transcript><transcript2>apdeg</transcript2><cyrillic>аптек</cyrillic></item>
+<item><ref>A1626</ref><unicode>ᠠᠫᠲ᠋ᠧᠺ</unicode><transcript>aptek</transcript><exact_transcript>aptêk</exact_transcript><transcript2>apdeg</transcript2><cyrillic>аптек</cyrillic></item>
 <item><ref>A1627</ref><unicode>ᠠᠪᠯᠠᠬᠣ</unicode><transcript>ablaqu</transcript><transcript2>ablago</transcript2><cyrillic></cyrillic></item>
 <item><ref>A1628</ref><unicode>ᠠᠪᠯᠢᠭ᠎ᠠ</unicode><transcript>abliγ-a</transcript><transcript2>abliga</transcript2><cyrillic>авилга</cyrillic><variants><v t="cyrillic">авлига</v><v t="unicode">ᠠᠪᠯᠢᠭᠠ</v></variants></item>
 <item><ref>A1629</ref><unicode>ᠠᠪᠯᠢᠭᠠᠯ</unicode><transcript>abliγal</transcript><transcript2>abligal</transcript2><cyrillic>авлигал</cyrillic></item>
@@ -72877,4 +72877,5 @@
 <item><ref>K5337</ref><unicode>ᠭᠡᠷᠡᠪᠰᠢᠺᠦ</unicode><transcript>gerebsikü</transcript><transcript2></transcript2><cyrillic>гэрэвших</cyrillic></item>
 <item><ref>A9087</ref><unicode>ᠠᠢᠽᠠᠮ</unicode><transcript>ayičam</transcript><exact_transcript>ayizam</exact_transcript><transcript2></transcript2><cyrillic>айзам</cyrillic></item>
 <item><ref>A4508A</ref><unicode>ᠠᠸᠠᠷ</unicode><transcript>avar</transcript><transcript2>avar</transcript2><cyrillic>аваар</cyrillic><variants><v t="cyrillic">аваарь</v></variants></item>
+<item><ref>A0231B</ref><unicode>ᠠᠨ᠋ᠲ᠋ᠧᠨ</unicode><transcript>anten</transcript><exact_transcript>antên</exact_transcript><transcript2>anden</transcript2><cyrillic>антен</cyrillic><variants><v t="cyrillic">антенн</v></variants></item>
 </list>

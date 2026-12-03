@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A0101">
   <head>
     <unicode>ᠠᠨᠢᠭᠠᠨᠠᠬᠤ</unicode>
@@ -31,6 +31,12 @@
       <cyrillic>аниганах</cyrillic>
       <definition>анигар хүний анига анига хийх.</definition>
       <page>45</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>аниганах</cyrillic>
+      <definition>to keep blinking</definition>
+      <page>22</page>
     </entry_item>
   </entries>
 </entry>

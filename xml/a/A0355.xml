@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A0355">
   <head>
-    <unicode>ᠠᠩᠬᠠᠷᠤᠭᠤᠯᠭ᠋ᠠ</unicode>
+    <unicode>ᠠᠩᠬᠠᠷᠤᠭᠤᠯᠭ ᠠ</unicode>
     <transcript>angqaruγulγ-a</transcript>
     <transcript2>anggarogolga</transcript2>
     <cyrillic>анхааруулга</cyrillic>
@@ -20,6 +20,13 @@
       <cyrillic>АНХААРУУЛГА</cyrillic>
       <definition>предупреждение; замечание.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>анхааруулга</cyrillic>
+      <definition>warning,&#13;
+анхааруулга дохио санамж	warning signal, warning</definition>
+      <page>22</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A0129">
   <head>
     <unicode>ᠠᠨᠢᠰᠣ</unicode>
@@ -68,7 +68,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>анис</cyrillic>
-      <definition>1. Bot Dill m; ~ын жимсгэнэ Bot Preiselbeere f
+      <definition>1. Bot Dill m; ~ын жимсгэнэ Bot Preiselbeere f&#13;
 2. Wesen n; ~ыг олох das Wesen erkennen</definition>
       <page>32</page>
     </entry_item>
@@ -85,6 +85,18 @@
       <cyrillic>аньс /2</cyrillic>
       <definition>юмны чухамхүү ончтой газар; аньсгыг олох.</definition>
       <page>47</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>анис</cyrillic>
+      <definition>(see Алирс)</definition>
+      <page>22</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>аньс</cyrillic>
+      <definition>(see Алирс)</definition>
+      <page>22</page>
     </entry_item>
   </entries>
 </entry>

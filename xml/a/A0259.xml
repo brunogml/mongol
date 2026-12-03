@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A0259">
   <head>
     <unicode>ᠠᠨᠵᠣ</unicode>
@@ -55,6 +55,13 @@
       <cyrillic>анз</cyrillic>
       <definition>бага сага торгож шийтгэх ял.</definition>
       <page>45</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>анз</cyrillic>
+      <definition>a fine (hist.) ,&#13;
+анз торгох	to fine, to impose a fine</definition>
+      <page>21</page>
     </entry_item>
   </entries>
 </entry>

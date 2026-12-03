@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A0163">
   <head>
     <unicode>ᠠᠨᠢᠷᠳᠤᠬᠤ</unicode>
@@ -37,6 +37,12 @@
       <cyrillic>аниртах</cyrillic>
       <definition>дууны анир гарах сонсогдох.</definition>
       <page>46</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>аниртах</cyrillic>
+      <definition>(see анирдах)</definition>
+      <page>22</page>
     </entry_item>
   </entries>
 </entry>

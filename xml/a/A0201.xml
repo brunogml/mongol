@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A0201">
   <head>
     <unicode>ᠠᠨᠳᠠᠭᠤ</unicode>
@@ -40,6 +40,24 @@
       <cyrillic>андуу /2</cyrillic>
       <definition>андуурамтгай, ташаарамтгай;андуу эндүү&lt;хорш&gt;;андуу ташаа&lt;хорш&gt;; андуу харах.</definition>
       <page>45</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>андуу /1</cyrillic>
+      <definition>wooden water vessel</definition>
+      <page>21</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>андуу /2</cyrillic>
+      <definition>(андуу ташаа) wrong, mistaken, erroneous, in error</definition>
+      <page>21</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>андуугүй</cyrillic>
+      <definition>without a mistake, unfailingly</definition>
+      <page>21</page>
     </entry_item>
   </entries>
 </entry>

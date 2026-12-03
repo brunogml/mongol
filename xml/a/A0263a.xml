@@ -1,8 +1,9 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A0263a">
   <head>
     <unicode>ᠠᠨ᠋ᠺᠧᠲ</unicode>
     <transcript>anket</transcript>
+    <exact_transcript>ankêt</exact_transcript>
     <transcript2>anged</transcript2>
     <cyrillic>анкет</cyrillic>
   </head>
@@ -26,6 +27,12 @@
       <cyrillic>анкет</cyrillic>
       <definition>хариу авах тодорхой асуулт бүхий хүснэгт; анкет бичих.</definition>
       <page>46</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>анкет</cyrillic>
+      <definition>form, questionnaire (Russ.)</definition>
+      <page>22</page>
     </entry_item>
   </entries>
 </entry>

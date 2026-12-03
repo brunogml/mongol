@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A0232">
   <head>
     <unicode>ᠠᠨᠳᠢᠰᠣ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>андис</cyrillic>
       <definition>анжис.</definition>
       <page>45</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>андис</cyrillic>
+      <definition>(see анжис)</definition>
+      <page>21</page>
     </entry_item>
   </entries>
 </entry>
