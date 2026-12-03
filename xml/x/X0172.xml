@@ -1,8 +1,9 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="X0172">
   <head>
     <unicode>ᠠᠨᠠᠯᠢᠽ</unicode>
     <transcript>analič</transcript>
+    <exact_transcript>analiz</exact_transcript>
     <transcript2>analic</transcript2>
     <cyrillic>анализ</cyrillic>
   </head>
@@ -20,6 +21,13 @@
       <cyrillic>анализ</cyrillic>
       <definition>ямар нэгэн бүхэл юмны бүрэлдэхүүн, шинж чанарыг тал бүрээс нь ялган салгаж задлах шинжилгээний арга; анализ хийх.</definition>
       <page>43</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>анализ</cyrillic>
+      <definition>analysis, &#13;
+чанарын анализ qualitative analysis (Russ.)</definition>
+      <page>20</page>
     </entry_item>
   </entries>
 </entry>
