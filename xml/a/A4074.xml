@@ -5,7 +5,8 @@
     <transcript>aruγsilaqu</transcript>
     <transcript2>arogsilago</transcript2>
     <cyrillic>арагшлах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>A4075</ref>
   </derivatives>
   <entries>
@@ -16,5 +17,14 @@
       <definition>подаваться, идти, пятиться назад, отойти, отступить, пятиться раком, задом; отхлынуть; бага зэрэг арагшлах / жаахан арагшлах немного отступить, чуть попятиться назад; † арагшилсан хазалт анаг. дистальный прикус.</definition>
       <page>0</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>арагшлах</cyrillic>
+      <definition>to go backwards, to retreat</definition>
+      <page>23</page>
+    </entry_item>
   </entries>
-<related_to><ref>A4073</ref></related_to></entry>
+  <related_to>
+    <ref>A4073</ref>
+  </related_to>
+</entry>

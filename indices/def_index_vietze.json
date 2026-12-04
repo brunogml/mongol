@@ -527,7 +527,7 @@
     "cyrillic": "анис",
     "page": "32",
     "sense_no": "",
-    "def": "1. Bot Dill m; ~ын жимсгэнэ Bot Preiselbeere f\n2. Wesen n; ~ыг олох das Wesen erkennen",
+    "def": "1. Bot Dill m; ~ын жимсгэнэ Bot Preiselbeere f\r\n2. Wesen n; ~ыг олох das Wesen erkennen",
     "_item_transcript": "",
     "_item_cyrillic": "анис",
     "_item_unicode": ""
@@ -6301,7 +6301,7 @@
     "sense_no": "",
     "def": "auch ~ жөтөө[н] od хорсол Neid m, Mißgunst f; Eifersucht f; ~ жөтөөгүй neidlos; ~ тэмцэл Rivalität f; ~ хөдлөх neidisch od eifersüchtig werden",
     "_item_transcript": "",
-    "_item_cyrillic": "атаа[н],",
+    "_item_cyrillic": "атаа[н]",
     "_item_unicode": ""
   },
   {
@@ -207568,6 +207568,19 @@
     "def": "zurückhaltend sein, Scheu haben, scheuen (vor -ааc)",
     "_item_transcript": "",
     "_item_cyrillic": "гэрэвших",
+    "_item_unicode": ""
+  },
+  {
+    "ref": "A0231B",
+    "transcript": "anten",
+    "transcript2": "anden",
+    "unicode": "ᠠᠨ᠋ᠲ᠋ᠧᠨ",
+    "cyrillic": "антен",
+    "page": "32",
+    "sense_no": "",
+    "def": "Antenne f",
+    "_item_transcript": "",
+    "_item_cyrillic": "антен[на]",
     "_item_unicode": ""
   }
 ]

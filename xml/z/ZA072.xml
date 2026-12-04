@@ -2,9 +2,9 @@
 <entry ref="ZA072">
   <head>
     <cyrillic>арматурчин</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>ZA071</ref>
-  
     <ref>ZA074</ref>
   </see_also>
   <entries>
@@ -14,6 +14,12 @@
       <cyrillic>арматурч(ин)</cyrillic>
       <definition>〔名〕钢筋工人，钢架工人.</definition>
       <page>78</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>арматурчин</cyrillic>
+      <definition>steel erector, spiderman</definition>
+      <page>26</page>
     </entry_item>
   </entries>
 </entry>

@@ -5,9 +5,9 @@
     <transcript>arkivlaqu</transcript>
     <transcript2>argivlago</transcript2>
     <cyrillic>архивлах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>A4500</ref>
-  
     <ref>A4498</ref>
   </derivatives>
   <entries>
@@ -24,6 +24,12 @@
       <cyrillic>АРХИВЛАХ</cyrillic>
       <definition>сдавать, передавать в архив.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>архивлах</cyrillic>
+      <definition>to file</definition>
+      <page>27</page>
     </entry_item>
   </entries>
 </entry>

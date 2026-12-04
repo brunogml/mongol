@@ -6,6 +6,9 @@
     <transcript2>arigici</transcript2>
     <cyrillic>архич</cyrillic>
   </head>
+  <related_to>
+    <ref>A4038</ref>
+  </related_to>
   <entries>
     <entry_item>
       <dico>Schmidt</dico>
@@ -49,12 +52,23 @@
       <definition>архичин–ы харьяал., пьяный, алкогольный; архичны балаг последствия пьянства; архичны дэмийрэл алкогольный бред; архичны дон запой; архичны солиотой үг бред, бредовые слова алкоголика; архичны орж гарсан ухаан алкогольное беспамятство.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>архич[ин]</cyrillic>
-    <definition>Trinker m, Alkoholiker m</definition>
-    <page>35</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>архич[ин]</cyrillic>
+      <definition>Trinker m, Alkoholiker m</definition>
+      <page>35</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>архич</cyrillic>
+      <definition>drunkard, drinker, alcoholic, boozer, архаг архич chronic alcoholic</definition>
+      <page>27</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>архичин</cyrillic>
+      <definition>(see архич)</definition>
+      <page>27</page>
+    </entry_item>
   </entries>
-<related_to><ref>A4038</ref></related_to></entry>
+</entry>

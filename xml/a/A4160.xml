@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A4160">
   <head>
     <unicode>ᠠᠷᠭᠠᠯᠢ</unicode>
@@ -76,6 +76,19 @@
       <cyrillic>аргаль</cyrillic>
       <definition>&lt;амьтан&gt;хонин гөрөөсний эм.</definition>
       <page>50</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>аргаль</cyrillic>
+      <definition>1. (аргаль угалз) Wild Sheep, Ovis ammon &#13;
+2. female of the wild sheep (see УгалзI.)</definition>
+      <page>25</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>аргалын унд</cyrillic>
+      <definition>Zygophyllun Potaninii (bot.) (see Хотир)</definition>
+      <page>25</page>
     </entry_item>
   </entries>
 </entry>

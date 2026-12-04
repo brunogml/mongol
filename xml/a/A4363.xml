@@ -1,8 +1,9 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A4363">
   <head>
     <unicode>ᠠᠷᠲ᠋ᠧᠯᠢ</unicode>
     <transcript>arteli</transcript>
+    <exact_transcript>artêli</exact_transcript>
     <transcript2>ardeli</transcript2>
     <cyrillic>артель</cyrillic>
   </head>
@@ -49,6 +50,12 @@
       <cyrillic>артель</cyrillic>
       <definition>үйлдвэрлэлийн багаж хэрэгслийг нийгэмчлэн нэгдсэн иргэний үйлдвэрийн социалист хэлбэр; хөдөө аж ахуйн артель; гар үйлдвэрийн артель; артелийн дүрэм.</definition>
       <page>52</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>артель</cyrillic>
+      <definition>craft co-operative (ftuss.)</definition>
+      <page>26</page>
     </entry_item>
   </entries>
 </entry>

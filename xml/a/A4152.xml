@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A4152">
   <head>
     <unicode>ᠠᠷᠭᠠᠯ</unicode>
@@ -82,6 +82,26 @@
       <cyrillic>аргал</cyrillic>
       <definition>үхэр малын хатсан баас; аргал түүх.</definition>
       <page>50</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>аргал /1</cyrillic>
+      <definition>dried cow dung (as used for fuel) , &#13;
+үхрийн аргал dried cowpats,&#13;
+аргал түүх	to gather dung (for fuel)</definition>
+      <page>25</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>аргал /2</cyrillic>
+      <definition>(see Аргаль)</definition>
+      <page>25</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>аргал шаргал</cyrillic>
+      <definition>(see шаргал)</definition>
+      <page>25</page>
     </entry_item>
   </entries>
 </entry>

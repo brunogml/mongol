@@ -3214,7 +3214,7 @@
     "ref": "A0355",
     "transcript": "angqaruγulγ-a",
     "transcript2": "anggarogolga",
-    "unicode": "ᠠᠩᠬᠠᠷᠤᠭᠤᠯᠭ᠋ᠠ",
+    "unicode": "ᠠᠩᠬᠠᠷᠤᠭᠤᠯᠭ ᠠ",
     "cyrillic": "анхааруулга",
     "page": "67",
     "sense_no": "",
@@ -19773,6 +19773,19 @@
     "_item_unicode": "ᠠᠯᠠᠨᠢᠨ"
   },
   {
+    "ref": "A2245",
+    "transcript": "alang",
+    "transcript2": "alang",
+    "unicode": "ᠠᠯᠠᠩ",
+    "cyrillic": "алан",
+    "page": "37",
+    "sense_no": "",
+    "def": "〔形〕散慢的，懒散的：алан салан 散散慢慢的，吊儿郎当的.",
+    "_item_transcript": "",
+    "_item_cyrillic": "алан",
+    "_item_unicode": "ᠠᠯᠠᠩ"
+  },
+  {
     "ref": "A2247",
     "transcript": "alanggir",
     "transcript2": "alanggir",
@@ -20005,6 +20018,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "алуун",
     "_item_unicode": "ᠠᠯᠠᠭᠤᠨ"
+  },
+  {
+    "ref": "A2270",
+    "transcript": "alaγuqan",
+    "transcript2": "alagogan",
+    "unicode": "ᠠᠯᠠᠭᠣᠬᠠᠨ",
+    "cyrillic": "алгуухан",
+    "page": "39",
+    "sense_no": "",
+    "def": "〔形〕алгуу 的小称；较糊涂的，好健忘的.",
+    "_item_transcript": "",
+    "_item_cyrillic": "алгуухан",
+    "_item_unicode": "ᠠᠯᠭᠠᠤᠬᠠᠨ"
   },
   {
     "ref": "A2273",
@@ -20829,7 +20855,7 @@
     "ref": "A2353",
     "transcript": "alimqan",
     "transcript2": "alimgan",
-    "unicode": "A2353",
+    "unicode": "ᠠᠯᠢᠮᠬᠠᠨ",
     "cyrillic": "алимхан",
     "page": "43",
     "sense_no": "",
@@ -21331,6 +21357,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "алсхийх",
     "_item_unicode": "ᠠᠯᠤᠰᠬᠢᠬᠦ"
+  },
+  {
+    "ref": "A2413",
+    "transcript": "aluriqai",
+    "transcript2": "alorigai",
+    "unicode": "ᠠᠯᠣᠷᠢᠬᠠᠢ",
+    "cyrillic": "алрихаи",
+    "page": "44",
+    "sense_no": "",
+    "def": "〔形〕被踩倒的（草），弯倒的（草）.",
+    "_item_transcript": "",
+    "_item_cyrillic": "алрихай",
+    "_item_unicode": "ᠠᠯᠤᠷᠢᠬᠠᠢ"
   },
   {
     "ref": "A2414",
@@ -22477,10 +22516,10 @@
     "_item_unicode": "ᠠᠯᠪᠢᠨᠴᠠᠷ"
   },
   {
-    "ref": "A2544",
-    "transcript": "albidqu",
-    "transcript2": "albidgo",
-    "unicode": "ᠠᠯᠪᠢᠳᠬᠣ",
+    "ref": "A2543",
+    "transcript": "albidaqu",
+    "transcript2": "albidago",
+    "unicode": "ᠠᠯᠪᠢᠳᠠᠬᠣ",
     "cyrillic": "албидах",
     "page": "38",
     "sense_no": "",
@@ -22501,6 +22540,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "алсуун",
     "_item_unicode": "ᠠᠯᠰᠤᠨ"
+  },
+  {
+    "ref": "A2547",
+    "transcript": "alsuri",
+    "transcript2": "alsori",
+    "unicode": "ᠠᠯᠰᠣᠷᠢ",
+    "cyrillic": "алcуур",
+    "page": "44",
+    "sense_no": "",
+    "def": "〔名〕远方，遥远的地方：алсуур тойрох 到遥远的地方游玩.",
+    "_item_transcript": "",
+    "_item_cyrillic": "алсуур",
+    "_item_unicode": "ᠠᠯᠰᠤᠷᠢ"
   },
   {
     "ref": "A2548",
@@ -23582,6 +23634,19 @@
     "_item_unicode": "ᠠᠯᠳᠠᠷᠵᠢᠬᠤ"
   },
   {
+    "ref": "A2642",
+    "transcript": "allaγ-a",
+    "transcript2": "allaga",
+    "unicode": "ᠠᠯᠯᠠᠭ᠎ᠠ",
+    "cyrillic": "аллаа",
+    "page": "43",
+    "sense_no": "",
+    "def": "〔名〕屠杀，大屠杀，白色恐怖：аллага хядлага 大屠杀.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аллага",
+    "_item_unicode": "ᠠᠯᠯᠠᠭ᠎ᠠ"
+  },
+  {
     "ref": "A2643",
     "transcript": "allaγaqu",
     "transcript2": "allagago",
@@ -24165,6 +24230,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "алжуух",
     "_item_unicode": "ᠠᠯᠵᠠᠭᠤᠬᠤ"
+  },
+  {
+    "ref": "A2691",
+    "transcript": "alǰaγuraltai",
+    "transcript2": "alcagoraldai",
+    "unicode": "ᠠᠯᠵᠠᠭᠣᠷᠠᠯᠲᠠᠢ",
+    "cyrillic": "алжууралтай",
+    "page": "42",
+    "sense_no": "",
+    "def": "〔形〕①混乱的，复杂的；②麻烦的，艰难的.",
+    "_item_transcript": "",
+    "_item_cyrillic": "алжууралтай",
+    "_item_unicode": "ᠠᠯᠵᠠᠭᠤᠷᠠᠯᠲᠠᠢ"
   },
   {
     "ref": "A2693",
@@ -32669,6 +32747,19 @@
     "_item_unicode": "ᠠᠢᠰᠤᠢ"
   },
   {
+    "ref": "A3605",
+    "transcript": "ayisuqu",
+    "transcript2": "ayisogo",
+    "unicode": "ᠠᠶᠢᠰᠣᠬᠣ",
+    "cyrillic": "айсах",
+    "page": "34",
+    "sense_no": "",
+    "def": "〔动〕〈书〉走来，走过来.",
+    "_item_transcript": "",
+    "_item_cyrillic": "айсах",
+    "_item_unicode": "ᠠᠢᠰᠤᠬᠤ"
+  },
+  {
     "ref": "A3606",
     "transcript": "ayisuyilaqu",
     "transcript2": "ayisoyilago",
@@ -33306,6 +33397,32 @@
     "_item_unicode": "ᠠᠢᠮᠠᠭ"
   },
   {
+    "ref": "A3670",
+    "transcript": "ayimaγarqaγ",
+    "transcript2": "ayimagargag",
+    "unicode": "ᠠᠶᠢᠮᠠᠭᠠᠷᠬᠠᠬ",
+    "cyrillic": "аймгархаг",
+    "page": "33",
+    "sense_no": "",
+    "def": "〔形〕好搞宗派的，善于搞小集团的.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аймгархаг",
+    "_item_unicode": "ᠠᠢᠮᠠᠭᠠᠷᠬᠠᠭ"
+  },
+  {
+    "ref": "A3671",
+    "transcript": "ayimaγarqaqu",
+    "transcript2": "ayimagargago",
+    "unicode": "ᠠᠶᠢᠮᠠᠭᠠᠷᠬᠠᠬᠣ",
+    "cyrillic": "аймгархах",
+    "page": "33",
+    "sense_no": "",
+    "def": "〔动〕好搞宗派，善于搞小集团.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аймгархах",
+    "_item_unicode": "ᠠᠢᠮᠠᠭᠠᠷᠬᠠᠬᠤ"
+  },
+  {
     "ref": "A3672",
     "transcript": "ayimaγarqaγu",
     "transcript2": "ayimagargago",
@@ -33330,6 +33447,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "аймгархуулах",
     "_item_unicode": "ᠠᠢᠮᠠᠭᠠᠷᠬᠠᠭᠤᠯᠬᠤ"
+  },
+  {
+    "ref": "A3674",
+    "transcript": "ayimaγarqaǰaγaqu",
+    "transcript2": "ayimagargacagago",
+    "unicode": "ᠠᠶᠢᠮᠠᠭᠠᠷᠬᠠᠵᠠᠭᠠᠬᠣ",
+    "cyrillic": "аймгархацгаах",
+    "page": "33",
+    "sense_no": "",
+    "def": "〔动〕аймгархах 的众动态.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аймгархацгаах",
+    "_item_unicode": "ᠠᠢᠮᠠᠭᠠᠷᠬᠠᠵᠠᠭᠠᠬᠤ"
   },
   {
     "ref": "A3675",
@@ -33449,6 +33579,32 @@
     "_item_unicode": "ᠠᠢᠮᠠᠭᠴᠢᠯᠠᠯ"
   },
   {
+    "ref": "A3687",
+    "transcript": "ayimasqu",
+    "transcript2": "ayimasgo",
+    "unicode": "ᠠᠶᠢᠮᠠᠰᠬᠣ",
+    "cyrillic": "аймсах",
+    "page": "34",
+    "sense_no": "",
+    "def": "〔动〕生气，气恼，厌恶，激怒.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аймсах",
+    "_item_unicode": "ᠠᠢᠮᠠᠰᠬᠤ"
+  },
+  {
+    "ref": "A3689",
+    "transcript": "ayimuqu",
+    "transcript2": "ayimogo",
+    "unicode": "ᠠᠶᠢᠮᠣᠬᠣ",
+    "cyrillic": "аймах",
+    "page": "33",
+    "sense_no": "",
+    "def": "〔动〕吵闹，喧闹：аймаж үймэх 混乱，骚乱，慌乱.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аймах",
+    "_item_unicode": "ᠠᠢᠮᠤᠬᠤ"
+  },
+  {
     "ref": "A3691",
     "transcript": "ayimusqu",
     "transcript2": "ayimosgo",
@@ -33475,6 +33631,19 @@
     "_item_unicode": "ᠠᠢᠮᠤᠷ"
   },
   {
+    "ref": "A3695",
+    "transcript": "ayimuruγulqu",
+    "transcript2": "ayimorogolgo",
+    "unicode": "ᠠᠶᠢᠮᠣᠷᠣᠭᠣᠯᠬᠣ",
+    "cyrillic": "аймpуулах",
+    "page": "34",
+    "sense_no": "",
+    "def": "〔动〕аймрах 的使动态.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аймруулах",
+    "_item_unicode": "ᠠᠢᠮᠤᠷᠠᠭᠤᠯᠬᠤ"
+  },
+  {
     "ref": "A3694a",
     "transcript": "ayimurγači",
     "transcript2": "ayimorgaci",
@@ -33499,6 +33668,45 @@
     "_item_transcript": "",
     "_item_cyrillic": "аймрах",
     "_item_unicode": "ᠠᠢᠮᠤᠷᠬᠤ"
+  },
+  {
+    "ref": "A3698",
+    "transcript": "ayimurlaqu",
+    "transcript2": "ayimorlago",
+    "unicode": "ᠠᠶᠢᠮᠣᠷᠯᠠᠬᠣ",
+    "cyrillic": "аймарлах",
+    "page": "33",
+    "sense_no": "",
+    "def": "〔动〕犹豫不定；心神恍惚，沉湎于酒色.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аймарлах",
+    "_item_unicode": "ᠠᠢᠮᠤᠷᠯᠠᠬᠤ"
+  },
+  {
+    "ref": "A3700",
+    "transcript": "ayimurlal",
+    "transcript2": "ayimorlal",
+    "unicode": "ᠠᠶᠢᠮᠣᠷᠯᠠᠯ",
+    "cyrillic": "аймарлал",
+    "page": "33",
+    "sense_no": "",
+    "def": "〔名〕参见 аймар.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аймарлал",
+    "_item_unicode": "ᠠᠢᠮᠤᠷᠯᠠᠯ"
+  },
+  {
+    "ref": "A3701",
+    "transcript": "ayimurči",
+    "transcript2": "ayimorci",
+    "unicode": "ᠠᠶᠢᠮᠣᠷᠴᠢ",
+    "cyrillic": "аймарч",
+    "page": "33",
+    "sense_no": "",
+    "def": "〔形〕犹豫不定的，心神恍惚的，张惶失措的；沉湎酒色的.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аймарч",
+    "_item_unicode": "ᠠᠢᠮᠤᠷᠴᠢ"
   },
   {
     "ref": "A3702",
@@ -34201,6 +34409,19 @@
     "_item_transcript": "",
     "_item_cyrillic": "аюулт",
     "_item_unicode": "ᠠᠶᠤᠯᠲᠤ"
+  },
+  {
+    "ref": "A3788",
+    "transcript": "ayumaqai",
+    "transcript2": "ayomagai",
+    "unicode": "ᠠᠶᠣᠮᠠᠬᠠᠢ",
+    "cyrillic": "аймхай",
+    "page": "34",
+    "sense_no": "",
+    "def": "〔形〕胆小的，恐惧的，害怕的.",
+    "_item_transcript": "",
+    "_item_cyrillic": "аймхай",
+    "_item_unicode": "ᠠᠶᠤᠮᠠᠬᠠᠢ"
   },
   {
     "ref": "A3790",
@@ -35023,7 +35244,7 @@
   },
   {
     "ref": "A3877",
-    "transcript": "arasuliγ",
+    "transcript": "arasuliq",
     "transcript2": "arasolig",
     "unicode": "ᠠᠷᠠᠰᠣᠯᠢᠬ",
     "cyrillic": "арьслаг",
@@ -495389,5 +495610,18 @@
     "_item_transcript": "",
     "_item_cyrillic": "аваар",
     "_item_unicode": "ᠠᠸᠠᠷ"
+  },
+  {
+    "ref": "A0231B",
+    "transcript": "anten",
+    "transcript2": "anden",
+    "unicode": "ᠠᠨ᠋ᠲ᠋ᠧᠨ",
+    "cyrillic": "антен",
+    "page": "65",
+    "sense_no": "",
+    "def": "〔名〕〈无〉天线：~ эргэх 天线转动；~ эргүүлэх мотор 天线旋转电动机；~ тэжээгүүр 天线馈电线；~ад угсрах ороомог 天线耦合线圈；~ы ашигт үйлийн илтгэлцүүр 天线功率系数；~ы бүрмэл утас 天线电缆；~ы гүймэл долгио 天线行波；~ы залгуур 天线转换器；~ы оноолго 天线调谐；~ы оноолдуур ороомог 天线调谐电容器；~ы ор 仿真天线，假天线；~ы орц 天线引入线；~ы өгөөмж 天线效率；~ы өөрийн үелзэл 天线固有频率；~ы сэтгүүрийн бүлэг 天线交换部分；~ы төхөөрөмж 天线设备；~ы удирдлага 天线操纵；~ы уртасгуур 天线延长器；~ы үйлчлэх өндөр 天线有效高度；~ы үр нөлөө 天线效应；~ы хүрд 天线旋转器；~ы хүрээ 天线电路；~ы хэц 天线细缆；~ы цойлуур 天线反射器；~ы чадал 天线功率；~ы чиг 天线向位；~ы чиглэц илтгэлдүүр 天线方向系数；диполь ~ 偶极天线.",
+    "_item_transcript": "",
+    "_item_cyrillic": "антен",
+    "_item_unicode": "ᠠᠨᠲ᠋ᠧᠨ"
   }
 ]

@@ -5,7 +5,8 @@
     <transcript>arγagüyidekü</transcript>
     <transcript2>argagöyidegö</transcript2>
     <cyrillic>аргагүйдэх</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>A4199</ref>
   </derivatives>
   <entries>
@@ -37,12 +38,17 @@
       <definition>в крайнем случае, на худой конец.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>аргагүйдэх</cyrillic>
-    <definition>gezwungen sein, keine andere Möglichkeit haben; аргагүйдэж gezwungenermaßen</definition>
-    <page>33</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>аргагүйдэх</cyrillic>
+      <definition>gezwungen sein, keine andere Möglichkeit haben; аргагүйдэж gezwungenermaßen</definition>
+      <page>33</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>аргагүйдэх</cyrillic>
+      <definition>to be compelled (to) , to have no other way than (to)</definition>
+      <page>24</page>
+    </entry_item>
   </entries>
 </entry>

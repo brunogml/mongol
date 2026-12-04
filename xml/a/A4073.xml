@@ -21,12 +21,20 @@
       <definition>арагшаа–г үз.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>арагш</cyrillic>
-    <definition>нь nach hinten</definition>
-    <page>33</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>арагш</cyrillic>
+      <definition>нь nach hinten</definition>
+      <page>33</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>арагш</cyrillic>
+      <definition>backwards, back</definition>
+      <page>23</page>
+    </entry_item>
   </entries>
-<derivatives><ref>A4074</ref></derivatives></entry>
+  <derivatives>
+    <ref>A4074</ref>
+  </derivatives>
+</entry>

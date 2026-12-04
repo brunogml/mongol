@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A1903">
   <head>
     <unicode>ᠠᠳᠠᠭ᠎ᠠ</unicode>
@@ -76,7 +76,7 @@
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
-      <cyrillic>атаа[н],</cyrillic>
+      <cyrillic>атаа[н]</cyrillic>
       <definition>auch ~ жөтөө[н] od хорсол Neid m, Mißgunst f; Eifersucht f; ~ жөтөөгүй neidlos; ~ тэмцэл Rivalität f; ~ хөдлөх neidisch od eifersüchtig werden</definition>
       <page>36</page>
     </entry_item>
@@ -93,6 +93,18 @@
       <cyrillic>атаа /2</cyrillic>
       <definition>бөөгийн шажны ёсны онголж шүтээн болгосон морь.</definition>
       <page>55</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>атаа</cyrillic>
+      <definition>(атаа жөтөө, атаа найдангуй, атаа парагдаг) envy, jealousy</definition>
+      <page>29</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>атаа таван тэнгэр</cyrillic>
+      <definition>name of a pre-lamaist god or group of gods believed to protect horses</definition>
+      <page>29</page>
     </entry_item>
   </entries>
 </entry>

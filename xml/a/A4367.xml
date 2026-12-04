@@ -5,7 +5,8 @@
     <transcript>artuqu</transcript>
     <transcript2>ardogo</transcript2>
     <cyrillic>артах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>A4368</ref>
   </derivatives>
   <entries>
@@ -44,13 +45,18 @@
       <definition>рифление.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>артах</cyrillic>
-    <definition>1. ein Relief bilden; sich kräuseln
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>артах</cyrillic>
+      <definition>1. ein Relief bilden; sich kräuseln
 2. wurmstichig werden</definition>
-    <page>35</page>
-  </entry_item>
+      <page>35</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>артах</cyrillic>
+      <definition>to be lined, to be rippled</definition>
+      <page>26</page>
+    </entry_item>
   </entries>
 </entry>
