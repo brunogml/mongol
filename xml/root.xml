@@ -69,10 +69,10 @@
 <item><ref>A0062</ref><unicode>ᠠᠨᠠᠭᠤᠷ</unicode><transcript>anaγur</transcript><transcript2>anagor</transcript2><cyrillic>ануур</cyrillic></item>
 <item><ref>A0063</ref><unicode>ᠠᠨᠠᠭᠤᠷᠴᠢᠨ</unicode><transcript>anaγurčin</transcript><transcript2>anagorcin</transcript2><cyrillic>ануурчин</cyrillic></item>
 <item><ref>A0064</ref><unicode>ᠠᠨᠠᠭᠴᠢ</unicode><transcript>anaγči</transcript><transcript2>anagci</transcript2><cyrillic>анагч</cyrillic></item>
-<item><ref>A0065</ref><unicode>ᠠᠨᠠᠪᠠᠰ</unicode><transcript>anabas</transcript><transcript2>anabas</transcript2><cyrillic>анавас</cyrillic></item>
+<item><ref>A0065</ref><unicode>ᠠᠨᠠᠪᠠᠰ</unicode><transcript>anabas</transcript><transcript2>anabas</transcript2><cyrillic>анавас</cyrillic><variants><v t="cyrillic">анавс</v></variants></item>
 <item><ref>A0066</ref><unicode>ᠠᠨᠠᠪᠠᠳ</unicode><transcript>anabad</transcript><transcript2>anabad</transcript2><cyrillic>анабад</cyrillic></item>
 <item><ref>A0067</ref><unicode>ᠠᠨᠠᠪᠷᠠᠺᠠ</unicode><transcript>anabraka</transcript><transcript2>anabraga</transcript2><cyrillic></cyrillic></item>
-<item><ref>A0068</ref><unicode>ᠠᠨᠠᠰᠢ</unicode><transcript>anasi</transcript><transcript2>anasi</transcript2><cyrillic>анааш</cyrillic></item>
+<item><ref>A0068</ref><unicode>ᠠᠨᠠᠰᠢ</unicode><transcript>anasi</transcript><transcript2>anasi</transcript2><cyrillic>анааш</cyrillic><variants><v t="cyrillic">анаш</v></variants></item>
 <item><ref>A0069</ref><unicode>ᠠᠨᠠᠲᠠᠪᠢᠨᠳᠠᠳᠢ</unicode><transcript>anatabindadi</transcript><transcript2>anadabindadi</transcript2><cyrillic></cyrillic></item>
 <item><ref>A0070</ref><unicode>ᠠᠨᠠᠲ᠋ᠤᠮᠢ</unicode><transcript>anatomi</transcript><transcript2>anadomi</transcript2><cyrillic>анатоми</cyrillic></item>
 <item><ref>A0071</ref><unicode>ᠠᠨᠠᠲ᠋ᠣᠮᠴᠢ</unicode><transcript>anatomči</transcript><transcript2>anadomci</transcript2><cyrillic>анатомч</cyrillic></item>
@@ -3205,7 +3205,7 @@
 <item><ref>A2982</ref><unicode>ᠠᠮᠢᠷᠬᠠᠬᠣ</unicode><transcript>amirqaqu</transcript><transcript2>amirgago</transcript2><cyrillic>амирхах</cyrillic></item>
 <item><ref>A2983</ref><unicode>ᠠᠮᠢᠷᠬᠠᠭᠣ</unicode><transcript>amirqaγu</transcript><transcript2>amirgago</transcript2><cyrillic>амирхуу</cyrillic></item>
 <item><ref>A2984</ref><unicode>ᠠᠮᠣ</unicode><transcript>amu</transcript><transcript2>amo</transcript2><cyrillic>амуу</cyrillic><variants><v t="cyrillic">ам</v></variants></item>
-<item><ref>A2985</ref><unicode>ᠠᠮᠣᠢ</unicode><transcript>amui</transcript><transcript2>amoi</transcript2><cyrillic>амуй</cyrillic></item>
+<item><ref>A2985</ref><unicode>ᠠᠮᠣᠢ</unicode><transcript>amui</transcript><transcript2>amoi</transcript2><cyrillic>амуй</cyrillic><variants><v t="cyrillic">амой</v></variants></item>
 <item><ref>A2986</ref><unicode>ᠠᠮᠣᠬᠠᠢ</unicode><transcript>amuqai</transcript><transcript2>amogai</transcript2><cyrillic>амуухай</cyrillic></item>
 <item><ref>A2987</ref><unicode>ᠠᠮᠣᠭᠠᠬᠣ</unicode><transcript>amuγaqu</transcript><transcript2>amogago</transcript2><cyrillic>амаах</cyrillic></item>
 <item><ref>A2988</ref><unicode>ᠠᠮᠣᠬᠣ</unicode><transcript>amuqu</transcript><transcript2>amogo</transcript2><cyrillic>амах</cyrillic></item>
@@ -3225,8 +3225,8 @@
 <item><ref>A3002</ref><unicode>ᠠᠮᠣᠪᠠ</unicode><transcript>amuba</transcript><transcript2>amoba</transcript2><cyrillic></cyrillic></item>
 <item><ref>A3002a</ref><unicode>ᠠᠮᠣᠰᠢᠬᠣ</unicode><transcript>amusiqu</transcript><transcript2>amosigo</transcript2><cyrillic>амууших</cyrillic></item>
 <item><ref>A3003</ref><unicode>ᠠᠮᠣᠰᠢᠭᠣᠯᠭᠠᠬᠣ</unicode><transcript>amusiγulγaqu</transcript><transcript2>amosigolgago</transcript2><cyrillic></cyrillic></item>
-<item><ref>A3004</ref><unicode>ᠠᠮᠣᠰᠢᠭᠣᠯᠬᠣ</unicode><transcript>amusiγulqu</transcript><transcript2>amosigolgo</transcript2><cyrillic>амуушуулах</cyrillic></item>
-<item><ref>A3005</ref><unicode>ᠠᠮᠣᠰᠣ</unicode><transcript>amusu</transcript><transcript2>amoso</transcript2><cyrillic>амс</cyrillic></item>
+<item><ref>A3004</ref><unicode>ᠠᠮᠣᠰᠢᠭᠣᠯᠬᠣ</unicode><transcript>amusiγulqu</transcript><transcript2>amosigolgo</transcript2><cyrillic>амуушуулах</cyrillic><variants><v t="cyrillic">амшуулах</v></variants></item>
+<item><ref>A3005</ref><unicode>ᠠᠮᠣᠰᠣ</unicode><transcript>amusu</transcript><transcript2>amoso</transcript2><cyrillic>амс</cyrillic><variants><v t="cyrillic">амсан</v><v t="cyrillic">амуус</v><v t="cyrillic">амуусан</v><v t="unicode">ᠠᠮᠤᠰᠤᠨ</v></variants></item>
 <item><ref>A3006</ref><unicode>ᠠᠮᠣᠰᠺᠢᠯ</unicode><transcript>amuskil</transcript><transcript2>amosgil</transcript2><cyrillic>амсхийл</cyrillic></item>
 <item><ref>A3007</ref><unicode>ᠠᠮᠣᠰᠺᠢᠯᠲᠠ</unicode><transcript>amuskilta</transcript><transcript2>amosgilda</transcript2><cyrillic>амсхийлт</cyrillic></item>
 <item><ref>A3008</ref><unicode>ᠠᠮᠣᠰᠺᠢᠯᠺᠠᠺᠥ</unicode><transcript>amuskilgekü</transcript><transcript2>amosgilgegö</transcript2><cyrillic>амсхийлгэх</cyrillic></item>
@@ -3235,7 +3235,7 @@
 <item><ref>A3011</ref><unicode>ᠠᠮᠣᠯᠠᠢ</unicode><transcript>amulai</transcript><transcript2>amolai</transcript2><cyrillic>амуулай</cyrillic></item>
 <item><ref>A3012</ref><unicode>ᠠᠮᠣᠯᠳᠠᠬᠣ</unicode><transcript>amuldaqu</transcript><transcript2>amoldago</transcript2><cyrillic></cyrillic></item>
 <item><ref>A3013</ref><unicode>ᠠᠮᠣᠯᠴᠠᠬᠣ</unicode><transcript>amulčaqu</transcript><transcript2>amolcago</transcript2><cyrillic></cyrillic></item>
-<item><ref>A3014</ref><unicode>ᠠᠮᠣᠴᠢ</unicode><transcript>amuči</transcript><transcript2>amoci</transcript2><cyrillic>амууч</cyrillic></item>
+<item><ref>A3014</ref><unicode>ᠠᠮᠣᠴᠢ</unicode><transcript>amuči</transcript><transcript2>amoci</transcript2><cyrillic>амууч</cyrillic><variants><v t="unicode">ᠠᠮᠤᠴᠢᠨ</v><v t="cyrillic">амуучин</v></variants></item>
 <item><ref>A3014a</ref><unicode>ᠠᠮᠣᠵᠢᠬᠣ</unicode><transcript>amuǰiqu</transcript><transcript2>amocigo</transcript2><cyrillic>амуужих</cyrillic></item>
 <item><ref>A3015</ref><unicode>ᠠᠮᠣᠺᠾᠠ</unicode><transcript>amogha</transcript><transcript2>amogha</transcript2><cyrillic></cyrillic></item>
 <item><ref>A3016</ref><unicode>ᠠᠮᠣᠺᠠᠫᠠᠱᠠ</unicode><transcript>amoγapaša</transcript><transcript2>amogapasa</transcript2><cyrillic></cyrillic></item>
@@ -3253,9 +3253,9 @@
 <item><ref>A3028</ref><unicode>ᠠᠮᠣᠷᠠᠯᠴᠠᠬᠣ</unicode><transcript>amuralčaqu</transcript><transcript2>amoralcago</transcript2><cyrillic></cyrillic></item>
 <item><ref>A3029</ref><unicode>ᠠᠮᠣᠷᠬᠠᠨ</unicode><transcript>amurqan</transcript><transcript2>amorgan</transcript2><cyrillic>амархан</cyrillic></item>
 <item><ref>A3030</ref><unicode>ᠠᠮᠣᠷᠰᠢᠬ</unicode><transcript>amursiγ</transcript><transcript2>amorsig</transcript2><cyrillic>амаршиг</cyrillic></item>
-<item><ref>A3031</ref><unicode>ᠠᠮᠣᠷᠯᠢᠩᠭᠣᠢ</unicode><transcript>amurlingγui</transcript><transcript2>amorlinggoi</transcript2><cyrillic>амарлингуй</cyrillic></item>
+<item><ref>A3031</ref><unicode>ᠠᠮᠣᠷᠯᠢᠩᠭᠣᠢ</unicode><transcript>amurlingγui</transcript><transcript2>amorlinggoi</transcript2><cyrillic>амарлингуй</cyrillic><variants><v t="cyrillic">амирлангуй</v></variants></item>
 <item><ref>A3032</ref><unicode>ᠠᠮᠣᠷᠯᠢᠩᠭᠣᠶᠢᠲᠠᠬᠣ</unicode><transcript>amurlingγuyitaqu</transcript><transcript2>amorlinggoyidago</transcript2><cyrillic>амарлингуйтах</cyrillic></item>
-<item><ref>A3033</ref><unicode>ᠠᠮᠣᠷᠯᠢᠩᠭᠣᠶᠢᠯᠠᠬᠣ</unicode><transcript>amurlingγuyilaqu</transcript><transcript2>amorlinggoyilago</transcript2><cyrillic>амaрлангуйлах</cyrillic></item>
+<item><ref>A3033</ref><unicode>ᠠᠮᠣᠷᠯᠢᠩᠭᠣᠶᠢᠯᠠᠬᠣ</unicode><transcript>amurlingγuyilaqu</transcript><transcript2>amorlinggoyilago</transcript2><cyrillic>амирлангуйлах</cyrillic><variants><v t="cyrillic">амирлингуйлах</v></variants></item>
 <item><ref>A3034</ref><unicode>ᠠᠮᠣᠷᠯᠢᠬ</unicode><transcript>amurliγ</transcript><transcript2>amorlig</transcript2><cyrillic>амaрлиг</cyrillic></item>
 <item><ref>A3035</ref><unicode>ᠠᠮᠣᠷᠯᠢᠬᠣ</unicode><transcript>amurliqu</transcript><transcript2>amorligo</transcript2><cyrillic>амарлих</cyrillic></item>
 <item><ref>A3036</ref><unicode>ᠠᠮᠣᠷᠯᠢᠭᠣᠯ</unicode><transcript>amurliγul</transcript><transcript2>amorligol</transcript2><cyrillic></cyrillic></item>
@@ -3289,8 +3289,8 @@
 <item><ref>A3064</ref><unicode>ᠠᠮᠪᠠᠷ</unicode><transcript>ambar</transcript><transcript2>ambar</transcript2><cyrillic>амбаар</cyrillic></item>
 <item><ref>A3065</ref><unicode>ᠠᠮᠪᠠᠷ᠎ᠠ</unicode><transcript>ambar-a</transcript><transcript2>ambar-a</transcript2><cyrillic>амбаар</cyrillic></item>
 <item><ref>A3066</ref><unicode>ᠠᠮᠪᠠᠷᠠᠢ</unicode><transcript>ambarai</transcript><transcript2>ambarai</transcript2><cyrillic>амбрай</cyrillic></item>
-<item><ref>A3066a</ref><unicode>ᠠᠮᠫᠧᠷ</unicode><transcript>amper</transcript><transcript2>amper</transcript2><cyrillic>ампер</cyrillic></item>
-<item><ref>A3066b</ref><unicode>ᠠᠮᠫᠡᠷᠮᠧᠲ᠋ᠷ</unicode><transcript>ampermetr</transcript><transcript2>ampermedr</transcript2><cyrillic>амперметр</cyrillic></item>
+<item><ref>A3066a</ref><unicode>ᠠᠮᠫᠧᠷ</unicode><transcript>amper</transcript><exact_transcript>ampêr</exact_transcript><transcript2>amper</transcript2><cyrillic>ампер</cyrillic></item>
+<item><ref>A3066b</ref><unicode>ᠠᠮᠫᠡᠷᠮᠧᠲ᠋ᠷ</unicode><transcript>ampermetr</transcript><exact_transcript>ampêrmêtr</exact_transcript><transcript2>ampermedr</transcript2><cyrillic>амперметр</cyrillic></item>
 <item><ref>A3067</ref><unicode>ᠠᠮᠪᠣᠯᠠᠲᠣᠷᠢ</unicode><transcript>ambulatori</transcript><transcript2>amboladori</transcript2><cyrillic>амбулатори</cyrillic></item>
 <item><ref>A3068</ref><unicode>ᠠᠮᠰᠠᠭ᠎ᠠ</unicode><transcript>amsaγ-a</transcript><transcript2>amsaga</transcript2><cyrillic>амсга</cyrillic></item>
 <item><ref>A3069</ref><unicode>ᠠᠮᠰᠠᠭᠠᠨᠠᠬᠣ</unicode><transcript>amsaγanaqu</transcript><transcript2>amsaganago</transcript2><cyrillic>амсганах</cyrillic></item>
@@ -71794,32 +71794,32 @@
 <item><ref>X0155</ref><unicode>ᠠᠮᠢᠨᠣᠨᠠᠹᠲ᠋ᠣᠯ</unicode><transcript>aminonaftol</transcript><transcript2>aminonafdol</transcript2><cyrillic>аминонафтол</cyrillic></item>
 <item><ref>X0156</ref><unicode>ᠠᠮᠢᠨᠣᠹᠧᠨᠣᠯ</unicode><transcript>aminofenol</transcript><exact_transcript>aminofênol</exact_transcript><transcript2>aminofenol</transcript2><cyrillic>аминофенол</cyrillic></item>
 <item><ref>X0157</ref><unicode>ᠠᠮᠢᠨᠲ᠋</unicode><transcript>amint</transcript><transcript2>amind</transcript2><cyrillic>аминт</cyrillic></item>
-<item><ref>X0158</ref><unicode>ᠠᠮᠠᠮᠠᠷᠭᠧᠨ</unicode><transcript>amamargen</transcript><transcript2>amamargen</transcript2><cyrillic>аммарген</cyrillic></item>
+<item><ref>X0158</ref><unicode>ᠠᠮᠠᠮᠠᠷᠭᠧᠨ</unicode><transcript>amamargen</transcript><exact_transcript>amamargên</exact_transcript><transcript2>amamargen</transcript2><cyrillic>аммарген</cyrillic></item>
 <item><ref>X0159</ref><unicode>ᠠᠮᠮᠢᠶᠠᠺ</unicode><transcript>ammiyak</transcript><transcript2>ammiyag</transcript2><cyrillic>аммиак</cyrillic></item>
 <item><ref>X0160</ref><unicode>ᠠᠮᠮᠣᠨᠠᠯ</unicode><transcript>ammonal</transcript><transcript2>ammonal</transcript2><cyrillic>аммонал</cyrillic></item>
 <item><ref>X0161</ref><unicode>ᠠᠮᠮᠣᠨᠢ</unicode><transcript>ammoni</transcript><transcript2>ammoni</transcript2><cyrillic>аммоний</cyrillic></item>
 <item><ref>X0162</ref><unicode>ᠠᠮᠠᠮᠣᠨᠢᠲ᠋</unicode><transcript>amamonit</transcript><transcript2>amamonid</transcript2><cyrillic>аммонит</cyrillic></item>
-<item><ref>X0163</ref><unicode>ᠠᠮᠣᠷᠲ᠋ᠢᠽᠠᠲ᠋ᠣᠷ</unicode><transcript>amortičator</transcript><transcript2>amordicador</transcript2><cyrillic>амортизатор</cyrillic></item>
+<item><ref>X0163</ref><unicode>ᠠᠮᠣᠷᠲ᠋ᠢᠽᠠᠲ᠋ᠣᠷ</unicode><transcript>amortičator</transcript><exact_transcript>amortizator</exact_transcript><transcript2>amordicador</transcript2><cyrillic>амортизатор</cyrillic></item>
 <item><ref>X0164</ref><unicode>ᠠᠮᠣᠷᠹ</unicode><transcript>amorf</transcript><transcript2>amorf</transcript2><cyrillic>аморф</cyrillic></item>
 <item><ref>X0165</ref><unicode>ᠠᠮᠹᠢᠪᠣᠯ</unicode><transcript>amfibol</transcript><transcript2>amfibol</transcript2><cyrillic>амфибол</cyrillic></item>
 <item><ref>X0166</ref><unicode>ᠠᠮᠹᠢᠪᠣᠯᠵᠢᠬᠤ</unicode><transcript>amfibolǰiqu</transcript><transcript2>amfibolcigo</transcript2><cyrillic>амфиболжих</cyrillic></item>
 <item><ref>X0167</ref><unicode>ᠠᠮᠹᠢᠪᠣᠯᠢᠲ᠋</unicode><transcript>amfibolit</transcript><transcript2>amfibolid</transcript2><cyrillic>амфиболит</cyrillic></item>
 <item><ref>X0168</ref><unicode>ᠠᠩᠭ᠍ᠯᠢ</unicode><transcript>anggli</transcript><transcript2>anggli</transcript2><cyrillic>англи</cyrillic></item>
 <item><ref>X0169</ref><unicode>ᠠᠨᠲ᠋ᠠᠨ᠋ᠲ᠋</unicode><transcript>antant</transcript><transcript2>andand</transcript2><cyrillic>антант</cyrillic></item>
-<item><ref>X0170</ref><unicode>ᠠᠨᠠᠸᠠᠺᠼᠢᠨ</unicode><transcript>anavakčin</transcript><transcript2>anavagcin</transcript2><cyrillic>анавакцин</cyrillic></item>
+<item><ref>X0170</ref><unicode>ᠠᠨᠠᠸᠠᠺᠼᠢᠨ</unicode><transcript>anavakčin</transcript><exact_transcript>anavakiçin</exact_transcript><transcript2>anavagcin</transcript2><cyrillic>анавакцин</cyrillic></item>
 <item><ref>X0171</ref><unicode>ᠠᠨᠠᠭᠠᠭᠳᠠᠬᠤ</unicode><transcript>anaγaγdaqu</transcript><transcript2>anagagdago</transcript2><cyrillic>анагагдах</cyrillic></item>
 <item><ref>X0172</ref><unicode>ᠠᠨᠠᠯᠢᠽ</unicode><transcript>analič</transcript><exact_transcript>analiz</exact_transcript><transcript2>analic</transcript2><cyrillic>анализ</cyrillic></item>
-<item><ref>X0173</ref><unicode>ᠠᠨᠠᠯᠢᠽᠠᠲ᠋ᠣᠷ</unicode><transcript>analičator</transcript><transcript2>analicador</transcript2><cyrillic>анализатор</cyrillic></item>
+<item><ref>X0173</ref><unicode>ᠠᠨᠠᠯᠢᠽᠠᠲ᠋ᠣᠷ</unicode><transcript>analičator</transcript><exact_transcript>analizator</exact_transcript><transcript2>analicador</transcript2><cyrillic>анализатор</cyrillic></item>
 <item><ref>X0174</ref><unicode>ᠠᠨᠠᠯᠢᠲ᠋ᠢᠺ</unicode><transcript>analitik</transcript><transcript2>analidig</transcript2><cyrillic>аналитик</cyrillic></item>
 <item><ref>X0175</ref><unicode>ᠠᠨᠠᠯᠣᠭ</unicode><transcript>analog</transcript><transcript2>analog</transcript2><cyrillic>аналог</cyrillic></item>
-<item><ref>X0176</ref><unicode>ᠠᠨᠠᠯᠢᠼᠢᠯᠢ</unicode><transcript>analičili</transcript><transcript2>analicili</transcript2><cyrillic>анальциль</cyrillic></item>
-<item><ref>X0177</ref><unicode>ᠠᠨᠠᠯᠢᠼᠢᠮᠵᠢᠬᠤ</unicode><transcript>analičimǰiqu</transcript><transcript2>analicimcigo</transcript2><cyrillic>анальцимжих</cyrillic></item>
+<item><ref>X0176</ref><unicode>ᠠᠨᠠᠯᠢᠼᠢᠯᠢ</unicode><transcript>analičili</transcript><exact_transcript>analiçili</exact_transcript><transcript2>analicili</transcript2><cyrillic>анальциль</cyrillic></item>
+<item><ref>X0177</ref><unicode>ᠠᠨᠠᠯᠢᠼᠢᠮᠵᠢᠬᠤ</unicode><transcript>analičimǰiqu</transcript><exact_transcript>analiçimjiqu</exact_transcript><transcript2>analicimcigo</transcript2><cyrillic>анальцимжих</cyrillic></item>
 <item><ref>X0178</ref><unicode>ᠠᠨᠠᠨᠠᠰ</unicode><transcript>ananas</transcript><transcript2>ananas</transcript2><cyrillic>ананас</cyrillic></item>
-<item><ref>X0179</ref><unicode>ᠠᠨᠠᠲ᠋ᠠᠽ</unicode><transcript>anatač</transcript><transcript2>anadac</transcript2><cyrillic>анатаз</cyrillic></item>
+<item><ref>X0179</ref><unicode>ᠠᠨᠠᠲ᠋ᠠᠽ</unicode><transcript>anatač</transcript><exact_transcript>anataz</exact_transcript><transcript2>anadac</transcript2><cyrillic>анатаз</cyrillic></item>
 <item><ref>X0180</ref><unicode>ᠠᠨᠠᠲ᠋ᠣᠺᠰᠢᠨ</unicode><transcript>anatoksin</transcript><transcript2>anadogsin</transcript2><cyrillic>анатоксин</cyrillic></item>
 <item><ref>X0181</ref><unicode>ᠠᠨᠠᠲ᠋ᠣᠮᠢᠴᠢ</unicode><transcript>anatomiči</transcript><transcript2>anadomici</transcript2><cyrillic>анатомич</cyrillic></item>
 <item><ref>X0182</ref><unicode>ᠠᠨᠠᠹᠢᠯᠠᠺᠰᠢ</unicode><transcript>anafilaksi</transcript><transcript2>anafilagsi</transcript2><cyrillic>анафилакси</cyrillic></item>
-<item><ref>X0183</ref><unicode>ᠠᠩᠧᠯᠢᠺ</unicode><transcript>angelik</transcript><transcript2>angelig</transcript2><cyrillic>ангелик</cyrillic></item>
+<item><ref>X0183</ref><unicode>ᠠᠩᠧᠯᠢᠺ</unicode><transcript>angelik</transcript><exact_transcript>angêlik</exact_transcript><transcript2>angelig</transcript2><cyrillic>ангелик</cyrillic></item>
 <item><ref>X0184</ref><unicode>ᠠᠩᠭᠢᠣᠮ᠎ᠠ</unicode><transcript>angiom-a</transcript><transcript2>angiom-a</transcript2><cyrillic>ангиома</cyrillic></item>
 <item><ref>X0185</ref><unicode>ᠠᠩᠭᠯᠢᠵᠢᠬᠤ</unicode><transcript>angqliǰiqu</transcript><transcript2>angglicigo</transcript2><cyrillic>англижих</cyrillic></item>
 <item><ref>X0186</ref><unicode>ᠠᠩᠭᠯᠢᠴᠢᠯᠠᠬᠤ</unicode><transcript>angqličilaqu</transcript><transcript2>angglicilago</transcript2><cyrillic>англичлах</cyrillic></item>
@@ -71837,7 +71837,7 @@
 <item><ref>X0198</ref><unicode>ᠠᠨᠢᠽᠣᠲ᠋ᠷᠣᠫ</unicode><transcript>aničotrop</transcript><transcript2>anicodrop</transcript2><cyrillic>анизотроп</cyrillic></item>
 <item><ref>X0199</ref><unicode>ᠠᠨᠢᠽᠣᠲ᠋ᠷᠣᠫᠰᠢᠯ</unicode><transcript>aničotropsil</transcript><transcript2>anicodropsil</transcript2><cyrillic>анизотропшил</cyrillic></item>
 <item><ref>X0200</ref><unicode>ᠠᠨᠢᠮᠢᠰᠮ</unicode><transcript>animism</transcript><transcript2>animism</transcript2><cyrillic>анимизм</cyrillic></item>
-<item><ref>X0201</ref><unicode>ᠠᠨᠺᠧᠷᠢᠲ᠋</unicode><transcript>ankerit</transcript><transcript2>angerid</transcript2><cyrillic>анкерит</cyrillic></item>
+<item><ref>X0201</ref><unicode>ᠠᠨᠺᠧᠷᠢᠲ᠋</unicode><transcript>ankerit</transcript><exact_transcript>ankêrit</exact_transcript><transcript2>angerid</transcript2><cyrillic>анкерит</cyrillic></item>
 <item><ref>X0202</ref><unicode>ᠠᠨᠺᠧᠲ᠋ᠯᠠᠭᠤᠯᠬᠤ</unicode><transcript>anketlaγulqu</transcript><transcript2>angedlagolgo</transcript2><cyrillic>анкетлуулах</cyrillic></item>
 <item><ref>X0203</ref><unicode>ᠠᠨᠺᠢᠯᠣᠽᠠᠸᠷ</unicode><transcript>ankiločavr</transcript><transcript2>angilocavr</transcript2><cyrillic>анкилозавр</cyrillic></item>
 <item><ref>X0204</ref><unicode>ᠠᠨᠺᠢᠯᠣᠰᠲ᠋ᠣᠮ</unicode><transcript>ankilostom</transcript><transcript2>angilosdom</transcript2><cyrillic>анкилостом</cyrillic></item>

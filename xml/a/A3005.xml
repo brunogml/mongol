@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A3005">
   <head>
     <unicode>ᠠᠮᠣᠰᠣ</unicode>
@@ -6,11 +6,6 @@
     <transcript2>amoso</transcript2>
     <cyrillic>амс</cyrillic>
   </head>
-  <variants>
-    <variant type="cyrillic">амас</variant>
-    <variant type="cyrillic">амуус(ан)</variant>
-    <variant type="transcription">amusun</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -24,12 +19,12 @@
         <example>
           <unicode>ᠠᠮᠤᠰᠤ ᠪᠠᠷᠢᠬᠤ</unicode>
           <transcript>-- barixu</transcript>
-          <definition> To make a food offering to spirits.</definition>
+          <definition>To make a food offering to spirits.</definition>
         </example>
         <example>
           <unicode>ᠠᠮᠤᠰᠤᠨ ᠤ ᠮᠢᠬ᠎ᠠ</unicode>
           <transcript>--n u mix-a</transcript>
-          <definition> Meat used in offerings.</definition>
+          <definition>Meat used in offerings.</definition>
         </example>
       </examples>
     </entry_item>
