@@ -440,7 +440,7 @@
 <item><ref>A0410</ref><unicode>ᠠᠩᠭᠢᠯᠭ᠎ᠠ</unicode><transcript>angčilγ-a</transcript><transcript2>angcilga</transcript2><cyrillic>анчилга</cyrillic></item>
 <item><ref>A0411</ref><unicode>ᠠᠩᠵᠢᠷᠠᠬᠣ</unicode><transcript>angǰiraqu</transcript><transcript2>angcirago</transcript2><cyrillic></cyrillic></item>
 <item><ref>A0412</ref><unicode>ᠠᠩᠭᠢ</unicode><transcript>anggi</transcript><transcript2>anggi</transcript2><cyrillic>анги</cyrillic></item>
-<item><ref>A0413</ref><unicode>ᠠᠩᠭᠢᠨᠠ</unicode><transcript>anggina</transcript><transcript2>anggina</transcript2><cyrillic>ангина</cyrillic></item>
+<item><ref>A0413</ref><unicode>ᠠᠩᠭᠢᠨ ᠠ</unicode><transcript>anggin-a</transcript><transcript2>anggina</transcript2><cyrillic>ангина</cyrillic><variants><v t="unicode">ᠠᠩᠭᠢᠨᠠ</v></variants></item>
 <item><ref>A0414</ref><unicode>ᠠᠩᠺᠢᠨᠠᠳᠠᠬᠣ</unicode><transcript>angginadaqu</transcript><transcript2>angginadago</transcript2><cyrillic>ангинадах</cyrillic></item>
 <item><ref>A0415</ref><unicode>ᠠᠩᠬᠢᠨᠠᠳᠤᠬᠤ</unicode><transcript>angginatuqu</transcript><transcript2>angginadogo</transcript2><cyrillic>ангинатах</cyrillic></item>
 <item><ref>A0415a</ref><unicode>ᠠᠩᠺᠢᠨᠳᠠᠬ</unicode><transcript>anggindaγ</transcript><transcript2>anggindag</transcript2><cyrillic></cyrillic></item>
@@ -71824,7 +71824,7 @@
 <item><ref>X0185</ref><unicode>ᠠᠩᠭᠯᠢᠵᠢᠬᠤ</unicode><transcript>angqliǰiqu</transcript><transcript2>angglicigo</transcript2><cyrillic>англижих</cyrillic></item>
 <item><ref>X0186</ref><unicode>ᠠᠩᠭᠯᠢᠴᠢᠯᠠᠬᠤ</unicode><transcript>angqličilaqu</transcript><transcript2>angglicilago</transcript2><cyrillic>англичлах</cyrillic></item>
 <item><ref>X0187</ref><unicode>ᠠᠩᠭᠯᠢᠴᠤᠳ</unicode><transcript>angqličud</transcript><transcript2>angglicod</transcript2><cyrillic>англичууд</cyrillic></item>
-<item><ref>X0188</ref><unicode>ᠠᠨᠳᠠᠯᠦ᠋ᠽᠢᠲ᠋</unicode><transcript>andalüčit</transcript><transcript2>andalöcid</transcript2><cyrillic>андалузит</cyrillic></item>
+<item><ref>X0188</ref><unicode>ᠠᠨᠳᠠᠯᠦ᠋ᠽᠢᠲ᠋</unicode><transcript>andalüčit</transcript><exact_transcript>andalüzid</exact_transcript><transcript2>andalöcid</transcript2><cyrillic>андалузит</cyrillic></item>
 <item><ref>X0189</ref><unicode>ᠠᠨᠳᠧᠽᠢᠨ</unicode><transcript>andečin</transcript><transcript2>andecin</transcript2><cyrillic>андезин</cyrillic></item>
 <item><ref>X0190</ref><unicode>ᠠᠨᠳᠧᠽᠢᠲ᠋</unicode><transcript>andečit</transcript><transcript2>andecid</transcript2><cyrillic>андезит</cyrillic></item>
 <item><ref>X0191</ref><unicode>ᠠᠨᠧᠢᠷᠢᠨ</unicode><transcript>aneyirin</transcript><transcript2>aneyirin</transcript2><cyrillic>анейрин</cyrillic></item>
