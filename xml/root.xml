@@ -3376,7 +3376,7 @@
 <item><ref>A3143</ref><unicode>ᠠᠮᠵᠢᠯᠳᠣᠬᠣ</unicode><transcript>amǰilduqu</transcript><transcript2>amcildogo</transcript2><cyrillic>амжилдах</cyrillic></item>
 <item><ref>A3144</ref><unicode>ᠠᠮᠵᠢᠴᠢᠬᠠᠬᠣ</unicode><transcript>amǰičiqaqu</transcript><transcript2>amcicigago</transcript2><cyrillic>амжчихах</cyrillic></item>
 <item><ref>A3145</ref><unicode>ᠠᠮᠵᠢᠷᠠᠭ᠎ᠠ</unicode><transcript>amǰiraγ-a</transcript><transcript2>amciraga</transcript2><cyrillic>амжирга</cyrillic></item>
-<item><ref>A3146</ref><unicode>ᠠᠮᠵᠢᠷᠠᠭᠠᠭ᠎ᠠ</unicode><transcript>amǰiraγaγ-a</transcript><transcript2>amciragaga</transcript2><cyrillic>амжиргаа</cyrillic></item>
+<item><ref>A3146</ref><unicode>ᠠᠮᠵᠢᠷᠠᠭᠠᠭ᠎ᠠ</unicode><transcript>amǰiraγaγ-a</transcript><transcript2>amciragaga</transcript2><cyrillic>амжиргаа</cyrillic><variants><v t="unicode">ᠠᠮᠵᠢᠷᠠᠭᠠᠭᠠ</v><v t="unicode">ᠠᠮᠵᠢᠷᠠᠭᠠᠭᠠᠨ</v><v t="cyrillic">амжиргаан</v></variants></item>
 <item><ref>A3146a</ref><unicode>ᠠᠮᠵᠢᠷᠠᠬᠣ</unicode><transcript>amǰiraqu</transcript><transcript2>amcirago</transcript2><cyrillic>амжрах</cyrillic></item>
 <item><ref>A3147</ref><unicode>ᠠᠮᠴᠣᠭᠣᠷ</unicode><transcript>amčuγur</transcript><transcript2>amcogor</transcript2><cyrillic>амцгар</cyrillic></item>
 <item><ref>A3148</ref><unicode>ᠠᠮᠴᠣᠭᠣᠷᠳᠠᠣ</unicode><transcript>amčuγurdau</transcript><transcript2>amcogordao</transcript2><cyrillic>амцгардуу</cyrillic></item>
@@ -71783,16 +71783,16 @@
 <item><ref>X0144</ref><unicode>ᠠᠮᠢᠳᠣ᠋</unicode><transcript>amido</transcript><transcript2>amido</transcript2><cyrillic>амидо</cyrillic></item>
 <item><ref>X0145</ref><unicode>ᠠᠮᠢᠳᠣᠯ</unicode><transcript>amidol</transcript><transcript2>amidol</transcript2><cyrillic>амидол</cyrillic></item>
 <item><ref>X0146</ref><unicode>ᠠᠮᠢᠳᠣᠫᠢᠷᠢᠨ</unicode><transcript>amidopirin</transcript><transcript2>amidopirin</transcript2><cyrillic>амидопирин</cyrillic></item>
-<item><ref>X0147</ref><unicode>ᠠᠮᠢᠯᠠᠽ</unicode><transcript>amilač</transcript><transcript2>amilac</transcript2><cyrillic>амилаз</cyrillic></item>
-<item><ref>X0148</ref><unicode>ᠠᠮᠢᠯᠠᠼᠧᠲ᠋ᠠᠲ᠋</unicode><transcript>amilačetat</transcript><transcript2>amilacedad</transcript2><cyrillic>амилацетат</cyrillic></item>
+<item><ref>X0147</ref><unicode>ᠠᠮᠢᠯᠠᠽ</unicode><transcript>amilač</transcript><exact_transcript>amilaz</exact_transcript><transcript2>amilac</transcript2><cyrillic>амилаз</cyrillic></item>
+<item><ref>X0148</ref><unicode>ᠠᠮᠢᠯᠠᠼᠧᠲ᠋ᠠᠲ᠋</unicode><transcript>amilačetat</transcript><exact_transcript>amilaçêtat</exact_transcript><transcript2>amilacedad</transcript2><cyrillic>амилацетат</cyrillic></item>
 <item><ref>X0149</ref><unicode>ᠠᠮᠢᠯᠪᠦ᠋ᠲ᠋ᠢᠷᠠᠲ᠋</unicode><transcript>alilbütirat</transcript><transcript2>alilbödirad</transcript2><cyrillic>амилбутират</cyrillic></item>
 <item><ref>X0150</ref><unicode>ᠠᠮᠢᠯᠣᠢᠳ᠋</unicode><transcript>aliloyid</transcript><transcript2>aliloyid</transcript2><cyrillic>амилоид</cyrillic></item>
 <item><ref>X0151</ref><unicode>ᠠᠮᠢᠨ</unicode><transcript>amin</transcript><transcript2>amin</transcript2><cyrillic>амин</cyrillic></item>
 <item><ref>X0152</ref><unicode>ᠠᠮᠢᠨ᠎ᠦᠭᠡᠢᠵᠢᠭᠦᠯᠬᠦ</unicode><transcript>amin ügeyiǰilekü</transcript><transcript2>amin ögeyicilegö</transcript2><cyrillic>амингүйжүүлэх</cyrillic></item>
 <item><ref>X0153</ref><unicode>ᠠᠮᠢᠨᠣ᠋</unicode><transcript>amino</transcript><transcript2>amino</transcript2><cyrillic>амино</cyrillic></item>
-<item><ref>X0154</ref><unicode>ᠠᠮᠢᠨᠣᠪᠧᠨ᠋ᠽᠣᠯ</unicode><transcript>aminobenčol</transcript><transcript2>aminobencol</transcript2><cyrillic>аминобензол</cyrillic></item>
+<item><ref>X0154</ref><unicode>ᠠᠮᠢᠨᠣᠪᠧᠨ᠋ᠽᠣᠯ</unicode><transcript>aminobenčol</transcript><exact_transcript>aminobênzol</exact_transcript><transcript2>aminobencol</transcript2><cyrillic>аминобензол</cyrillic></item>
 <item><ref>X0155</ref><unicode>ᠠᠮᠢᠨᠣᠨᠠᠹᠲ᠋ᠣᠯ</unicode><transcript>aminonaftol</transcript><transcript2>aminonafdol</transcript2><cyrillic>аминонафтол</cyrillic></item>
-<item><ref>X0156</ref><unicode>ᠠᠮᠢᠨᠣᠹᠧᠨᠣᠯ</unicode><transcript>aminofenol</transcript><transcript2>aminofenol</transcript2><cyrillic>аминофенол</cyrillic></item>
+<item><ref>X0156</ref><unicode>ᠠᠮᠢᠨᠣᠹᠧᠨᠣᠯ</unicode><transcript>aminofenol</transcript><exact_transcript>aminofênol</exact_transcript><transcript2>aminofenol</transcript2><cyrillic>аминофенол</cyrillic></item>
 <item><ref>X0157</ref><unicode>ᠠᠮᠢᠨᠲ᠋</unicode><transcript>amint</transcript><transcript2>amind</transcript2><cyrillic>аминт</cyrillic></item>
 <item><ref>X0158</ref><unicode>ᠠᠮᠠᠮᠠᠷᠭᠧᠨ</unicode><transcript>amamargen</transcript><transcript2>amamargen</transcript2><cyrillic>аммарген</cyrillic></item>
 <item><ref>X0159</ref><unicode>ᠠᠮᠮᠢᠶᠠᠺ</unicode><transcript>ammiyak</transcript><transcript2>ammiyag</transcript2><cyrillic>аммиак</cyrillic></item>
