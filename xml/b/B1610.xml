@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1610">
   <head>
     <unicode>ᠪᠠᠷᠴᠢ</unicode>
@@ -48,6 +48,12 @@
       <cyrillic>барч</cyrillic>
       <definition>барлагч, бар сийлэгч.</definition>
       <page>78</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>барчин</cyrillic>
+      <definition>xylographic printery worker</definition>
+      <page>46</page>
     </entry_item>
   </entries>
 </entry>
