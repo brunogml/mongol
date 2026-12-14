@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A2235b">
   <head>
     <unicode>ᠠᠲ᠋ᠲ᠋ᠧᠰᠲ᠋ᠠᠲ᠋</unicode>
@@ -20,6 +20,12 @@
       <cyrillic>аттестат</cyrillic>
       <definition>ерөнхий боловсролын үнэмлэх.</definition>
       <page>57</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>аттестат</cyrillic>
+      <definition>certificate (Russ.)</definition>
+      <page>30</page>
     </entry_item>
   </entries>
 </entry>

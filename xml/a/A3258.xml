@@ -5,7 +5,8 @@
     <transcript>ačiγči</transcript>
     <transcript2>acigci</transcript2>
     <cyrillic>ачигч</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>A3259</ref>
   </see_also>
   <entries>
@@ -32,12 +33,17 @@
       <definition>грузчик; укладчик; уурхайн ачигч навалоотбойщик. </definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>ачигч</cyrillic>
-    <definition>Last[en]träger m</definition>
-    <page>38</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>ачигч</cyrillic>
+      <definition>Last[en]träger m</definition>
+      <page>38</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ачигч</cyrillic>
+      <definition>loader, baggage-handler</definition>
+      <page>31</page>
+    </entry_item>
   </entries>
 </entry>

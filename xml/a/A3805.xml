@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A3805">
   <head>
     <unicode>ᠠᠶᠣᠮᠰᠢᠬ</unicode>
@@ -9,6 +9,10 @@
   <see_also>
     <ref>A3792</ref>
   </see_also>
+  <derivatives>
+    <ref>A3807</ref>
+    <ref>A3808</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -127,9 +131,11 @@
       <definition>аймшиг.</definition>
       <page>60</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>аюумшиггүй</cyrillic>
+      <definition>(see аймшиггүй)</definition>
+      <page>32</page>
+    </entry_item>
   </entries>
-  <derivatives>
-    <ref>A3807</ref>
-    <ref>A3808</ref>
-  </derivatives>
 </entry>

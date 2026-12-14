@@ -5,11 +5,12 @@
     <transcript>aqurdaqu</transcript>
     <transcript2>agordago</transcript2>
     <cyrillic>ахардах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>A1017</ref>
-  
     <ref>A1018</ref>
-  </derivatives><see_also>
+  </derivatives>
+  <see_also>
     <ref>A1016</ref>
   </see_also>
   <entries>
@@ -42,12 +43,17 @@
       <definition>être trop court, devenir court, devenir plus court</definition>
       <page>9</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>ахардах</cyrillic>
-    <definition>zu kurz sein</definition>
-    <page>37</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>ахардах</cyrillic>
+      <definition>zu kurz sein</definition>
+      <page>37</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ахардах</cyrillic>
+      <definition>to be too short</definition>
+      <page>30</page>
+    </entry_item>
   </entries>
 </entry>

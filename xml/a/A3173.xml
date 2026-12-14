@@ -5,9 +5,9 @@
     <transcript>ačatai</transcript>
     <transcript2>acadai</transcript2>
     <cyrillic>ацтай</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>A3174</ref>
-  
     <ref>A3180</ref>
   </see_also>
   <entries>
@@ -46,12 +46,17 @@
       <definition>вилочный; развилистый; раздвоенный; рожковый; лапчатый; ацтай мод рогатина; ацтай мөчир развилистый сук; ацтай царил лапчатый лом; гурван ацтай цах трезубые вилы.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>ацтай</cyrillic>
-    <definition>gegabelt</definition>
-    <page>37</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>ацтай</cyrillic>
+      <definition>gegabelt</definition>
+      <page>37</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ацтай</cyrillic>
+      <definition>(see ацат)</definition>
+      <page>31</page>
+    </entry_item>
   </entries>
 </entry>

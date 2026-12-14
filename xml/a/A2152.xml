@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A2152">
   <head>
     <unicode>ᠠᠲ᠋ᠣᠮ</unicode>
@@ -72,6 +72,17 @@
       <cyrillic>атом</cyrillic>
       <definition>тодорхой нэгэн язгуур махбодын шинж чанар бүхий бодисын хамгийн бага хэсэг; атомын цахилгаан станц; атомын бөмбөг.</definition>
       <page>57</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>атом</cyrillic>
+      <definition>atom, &#13;
+тэмдэгт атом radioactive tracer,&#13;
+атом жин	atomic weight,&#13;
+атом сургаал	atomic theory&#13;
+атомын бөмбөг	atomic bomb,&#13;
+атомын зуух	nuclear reactor (Russ. атомный котёл) ,</definition>
+      <page>29</page>
     </entry_item>
   </entries>
 </entry>

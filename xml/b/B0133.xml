@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0133">
   <head>
     <unicode>ᠪᠠᠭᠠᠰᠢ</unicode>
@@ -52,7 +52,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>бааш</cyrillic>
-      <definition>1. Verstellung f, Simulation f; битгий ~ гаргаад бай! verstell dich nicht!
+      <definition>1. Verstellung f, Simulation f; битгий ~ гаргаад бай! verstell dich nicht!
+
 2. Zauberkunststück n, Trick m</definition>
       <page>40</page>
     </entry_item>
@@ -68,6 +69,13 @@
       <cyrillic>бааш</cyrillic>
       <definition>1. илби;2. арга, бач; бааш битгий гарга!</definition>
       <page>63</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бааш</cyrillic>
+      <definition>pretence, deceit, ruse, trick,&#13;
+бааш гаргах	to dissemble, to use a trick</definition>
+      <page>34</page>
     </entry_item>
   </entries>
 </entry>

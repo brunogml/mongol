@@ -6,9 +6,6 @@
     <transcript2>acilga</transcript2>
     <cyrillic>ачилга</cyrillic>
   </head>
-  <variants>
-    <variant type="cyrillic">ачлага</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -22,7 +19,7 @@
         <example>
           <unicode>ᠠᠴᠢᠯᠭᠠᠨ ᠤ ᠮᠠᠯ</unicode>
           <transcript>--n u mal</transcript>
-          <definition> Beast of burden.</definition>
+          <definition>Beast of burden.</definition>
         </example>
       </examples>
     </entry_item>
@@ -59,6 +56,20 @@
       <cyrillic>ачлага</cyrillic>
       <definition>〔名〕载运工具，装货用的大车；役畜；◊ ~ хөсөг, ~ уналга 载运工具，运输工具.</definition>
       <page>95</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ачилга</cyrillic>
+      <definition>(see ачлага)</definition>
+      <page>31</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ачлага</cyrillic>
+      <definition>(ачлага уналга) transport,&#13;
+ачлага ачих	to load up,&#13;
+ачлагын тэмээ	baggage camel</definition>
+      <page>31</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0258">
   <head>
     <unicode>ᠪᠠᠭᠠᠷᠠᠬ</unicode>
@@ -44,15 +44,18 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>баараг</cyrillic>
-      <definition>1. nachlässig, unzuverlässig 
+      <definition>1. nachlässig, unzuverlässig 
+
 2. Störung f, Hindernis n; ~ орох versagen; агаарын ~ atmosphärische Störung</definition>
       <page>39</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>баараггүй</cyrillic>
-      <definition>1. sicher, bestimmt; тэр ~ ирнэ er wird sicher kommen 
-2. fehlerlos, reibungslos; ~ хийх reibungslos durchführen 
+      <definition>1. sicher, bestimmt; тэр ~ ирнэ er wird sicher kommen 
+
+2. fehlerlos, reibungslos; ~ хийх reibungslos durchführen 
+
 3. verläßlich, zuverlässig; ~ хүн zuverlässiger Mensch</definition>
       <page>39</page>
     </entry_item>
@@ -62,6 +65,18 @@
       <cyrillic>баараг</cyrillic>
       <definition>осол омтгой хуумгай.</definition>
       <page>62</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>баараг</cyrillic>
+      <definition>careless, sloppy</definition>
+      <page>34</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>баараггүй</cyrillic>
+      <definition>without fail, unerring, sure, certain, reliable</definition>
+      <page>34</page>
     </entry_item>
   </entries>
 </entry>

@@ -5,11 +5,10 @@
     <transcript>baγalǰurdaqu</transcript>
     <transcript2>bagalcordago</transcript2>
     <cyrillic>багалзуурдах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B0222</ref>
-  
     <ref>B0223</ref>
-  
     <ref>B0224</ref>
   </derivatives>
   <entries>
@@ -47,12 +46,17 @@
       <definition>хватать за горло, взять за жабры кого-н.; багалзуурдаж алах задушить.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>багалзуурдах</cyrillic>
-    <definition>tr würgen; an die Gurgel fahren (jmdm. -ыг); багалзуурдаж алах erwürgen</definition>
-    <page>40</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>багалзуурдах</cyrillic>
+      <definition>tr würgen; an die Gurgel fahren (jmdm. -ыг); багалзуурдаж алах erwürgen</definition>
+      <page>40</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>багалзуурдах</cyrillic>
+      <definition>to throttle</definition>
+      <page>35</page>
+    </entry_item>
   </entries>
 </entry>

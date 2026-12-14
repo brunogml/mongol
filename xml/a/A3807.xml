@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A3807">
   <head>
     <unicode>ᠠᠶᠣᠮᠰᠢᠬᠲᠠᠢ</unicode>
@@ -70,6 +70,12 @@
       <cyrillic>аюумшигтай</cyrillic>
       <definition>аймшигтай.</definition>
       <page>60</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>аюумшигтай</cyrillic>
+      <definition>(see аймшигт)</definition>
+      <page>32</page>
     </entry_item>
   </entries>
 </entry>
