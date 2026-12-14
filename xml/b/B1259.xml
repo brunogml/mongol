@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1259">
   <head>
     <unicode>ᠪᠠᠶᠢᠴᠠᠬᠣ</unicode>
@@ -31,6 +31,12 @@
       <cyrillic>байцах</cyrillic>
       <definition>байцаах хянах, шалгах.</definition>
       <page>69</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>байцах</cyrillic>
+      <definition>(see байцаах)</definition>
+      <page>40</page>
     </entry_item>
   </entries>
 </entry>

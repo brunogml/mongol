@@ -2,9 +2,9 @@
 <entry ref="ZB027">
   <head>
     <cyrillic>бажгар</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>ZB026</ref>
-  
     <ref>ZB029</ref>
   </see_also>
   <entries>
@@ -14,6 +14,12 @@
       <cyrillic>бажгар</cyrillic>
       <definition>〔形〕参见 бажгир.</definition>
       <page>112</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бажгар</cyrillic>
+      <definition>(see бажгир)</definition>
+      <page>37</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0590">
   <head>
     <unicode>ᠪᠠᠳᠠᠩ</unicode>
@@ -80,7 +80,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>бадан[г]</cyrillic>
-      <definition>1. mongolischer Tee 
+      <definition>1. mongolischer Tee 
+
 2. Schmuckband n, Schleife f; hist dekorativer Seidenvorhang vor Würdenträgern</definition>
       <page>41</page>
     </entry_item>
@@ -90,6 +91,12 @@
       <cyrillic>бадаан</cyrillic>
       <definition>бадаа, бадан.</definition>
       <page>66</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бадан</cyrillic>
+      <definition>coloured bands of material hung in front of a Buddha-image (Tib. ba-dang)</definition>
+      <page>36</page>
     </entry_item>
   </entries>
 </entry>

@@ -5,7 +5,8 @@
     <transcript>balaluγurdaqu</transcript>
     <transcript2>balalogordago</transcript2>
     <cyrillic>баллуурдах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B0770</ref>
   </derivatives>
   <entries>
@@ -23,12 +24,17 @@
       <definition>затирать резинкой, ластиком.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>баллуурдах</cyrillic>
-    <definition>radieren</definition>
-    <page>45</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>баллуурдах</cyrillic>
+      <definition>radieren</definition>
+      <page>45</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>баллуурдах</cyrillic>
+      <definition>to erase</definition>
+      <page>40</page>
+    </entry_item>
   </entries>
 </entry>

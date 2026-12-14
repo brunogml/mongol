@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1388">
   <head>
     <unicode>ᠪᠠᠷᠢᠨᠲᠠᠬ</unicode>
@@ -44,7 +44,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>баринтаг</cyrillic>
-      <definition>alt 1. ehrerb Gewand n od Kleidung f hochstehender Persönlichkeiten 
+      <definition>alt 1. ehrerb Gewand n od Kleidung f hochstehender Persönlichkeiten 
+
 2. Rel Stoffhülle f für Ikonen od Blockdruckschriften</definition>
       <page>48</page>
     </entry_item>
@@ -55,5 +56,13 @@
       <definition>&lt;хуучирсан&gt;1. дээл хувцасны хүндэтгэл;2. шажны номыг боох ваадан; номын баринтаг.</definition>
       <page>77</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>баринтаг</cyrillic>
+      <definition>1. gown &#13;
+2. cloth wrapper for a book (xyl.) , &#13;
+цамцан баринтаг small inner wrapper for a book</definition>
+      <page>45</page>
+    </entry_item>
   </entries>
-</entry>
+<derivatives><ref>B1389</ref></derivatives></entry>

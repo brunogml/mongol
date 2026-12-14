@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0432">
   <head>
     <unicode>ᠪᠠᠬᠲᠠᠬᠣ</unicode>
@@ -49,7 +49,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠪᠠᠬᠳᠠᠬᠤ</unicode>
-      <definition>1 avoir une place, être placé, contenu, entrer dedans; 
+      <definition>1 avoir une place, être placé, contenu, entrer dedans; 
+
 2 contenir, renfermer</definition>
       <page>1089</page>
       <examples>
@@ -156,6 +157,14 @@
       <cyrillic>багтах</cyrillic>
       <definition>юмны дотор орох, оролцох; хөндий дүүрэн мал багтаж ядан байв; санаанд багтах; гарт багтах; сарын дотор багтах; өршөөлд багтах; тоонд багтах; эрхэнд багтах.</definition>
       <page>65</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>багтах</cyrillic>
+      <definition>to be contained in, to find room in, to get into, &#13;
+§ маргааш буюу нөгөөдөр багтаж by tomorrow or the next day, &#13;
+тэвэрч багтахгүй бүдүүн too thick to get one's arms round</definition>
+      <page>36</page>
     </entry_item>
   </entries>
 </entry>

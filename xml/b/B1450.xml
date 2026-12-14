@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1450">
   <head>
     <unicode>ᠪᠠᠷᠢᠮᠲᠠ</unicode>
@@ -73,7 +73,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>баримт</cyrillic>
-      <definition>1. Tatsache f, Fakt m; ~ нотлогоотой nachweisbar; ~ тогтоох Tatsachen feststellen; ~ад тулшиглэх sich auf Tatsachen stützen
+      <definition>1. Tatsache f, Fakt m; ~ нотлогоотой nachweisbar; ~ тогтоох Tatsachen feststellen; ~ад тулшиглэх sich auf Tatsachen stützen
+
 2. Beweis m, Nachweis m; Dokument n, Urkunde f; Quittung f; ~ бичиг Aktenstück n, Urkunde f, Dokument n; ~ гаргах eine Quittung vorlegen; ~аар батлах beurkunden</definition>
       <page>47</page>
     </entry_item>
@@ -89,6 +90,14 @@
       <cyrillic>баримт</cyrillic>
       <definition>1. гэрч, бат болох юм, үнэмлэх тэмдэг; баримттай хэрэг; хэргийн баримт; эд мөрийн баримт; хойч өдөр баримт болгох;2. үнэмшүүлэх бичиг, хуудас,албан газар зэргээс юм хүлээж авахад гаргах хуудас; баримт бичиг хүлээж авлаа; нүүрсний баримт.</definition>
       <page>76</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>баримт</cyrillic>
+      <definition>1. fact, evidence, proof, &#13;
+2.(баримт бичиг) document, documentation&#13;
+баримт нотолгоо	(=баримт сэлт) data, facts, information, evidence</definition>
+      <page>45</page>
     </entry_item>
   </entries>
 </entry>

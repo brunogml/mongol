@@ -8,6 +8,7 @@
  *                                 the lowercase first letter of REFID
  *   ./xml/tibetan.xml           : Mahāvyutpatti cross-reference list;
  *                                 entries are merged at display time
+ *   ./xml/ac_keys.tsv + .idx    : autocomplete index, built by indices.py
  *
  * Search matches the beginning of transcript / unicode / cyrillic.
  * Transcript search applies Mongolian equivalence classes — see
@@ -193,6 +194,112 @@ function loadRoots(string $rootXml): array {
             'variants'         => $variants,
         ];
     }
+    return $out;
+}
+
+// ── Autocomplete index (built by indices.py) ─────────────────────
+// xml/ac_keys.tsv : sorted lines  key \t sortkey \t ref \t unicode \t transcript \t cyrillic
+//                   key = t:<normalizeTranscript> | f:<normalizeFuzzy>
+//                       | c:<lowercase cyrillic>  | u:<unicode>
+// xml/ac_keys.idx : uint32 LE byte offset of each line in ac_keys.tsv
+// Both are read with fseek(): a binary search, then a short forward
+// scan. Nothing is loaded into memory. Rebuild with
+//     python indices.py
+// whenever root.xml changes.
+const AC_MAX_SCAN = 20000;   // safety cap on refs collected per lookup
+
+final class AcIndex {
+    private $tsv; private $idx; public int $n; public bool $stale;
+
+    public static function open(string $xmlDir, string $rootXml): ?self {
+        $tsvPath = $xmlDir . '/ac_keys.tsv';
+        $idxPath = $xmlDir . '/ac_keys.idx';
+        if (!is_file($tsvPath) || !is_file($idxPath)) return null;
+        $o = new self();
+        $o->tsv   = fopen($tsvPath, 'rb');
+        $o->idx   = fopen($idxPath, 'rb');
+        $o->n     = intdiv((int)filesize($idxPath), 4);
+        $o->stale = @filemtime($rootXml) > @filemtime($tsvPath);
+        return ($o->tsv && $o->idx) ? $o : null;
+    }
+
+    private function offset(int $i): int {
+        fseek($this->idx, $i * 4);
+        return unpack('V', fread($this->idx, 4))[1];
+    }
+
+    private function keyAt(int $i): string {
+        fseek($this->tsv, $this->offset($i));
+        $line = (string)fgets($this->tsv);
+        return substr($line, 0, (int)strpos($line, "\t"));
+    }
+
+    // Calls $fn(fields[]) for every line whose key starts with $prefix;
+    // stops early when $fn returns false.
+    public function scanPrefix(string $prefix, callable $fn): void {
+        $lo = 0; $hi = $this->n;                       // lower bound
+        while ($lo < $hi) {
+            $mid = ($lo + $hi) >> 1;
+            if (strcmp($this->keyAt($mid), $prefix) < 0) $lo = $mid + 1; else $hi = $mid;
+        }
+        if ($lo >= $this->n) return;
+        fseek($this->tsv, $this->offset($lo));
+        $len = strlen($prefix);
+        while (($line = fgets($this->tsv)) !== false) {
+            if (strncmp($line, $prefix, $len) !== 0) break;
+            if ($fn(explode("\t", rtrim($line, "\r\n"))) === false) break;
+        }
+    }
+}
+
+/**
+ * Autocomplete: words BEGINNING WITH $query, using the same rules as
+ * searchWords() in begins mode (equivalence classes, hyphens ignored,
+ * optional trailing n; vowel-agnostic when $fuzzy).
+ * Tier 1 = direct matches, tier 2 = matches only via the dropped
+ * trailing n; each tier is in Mongolian alphabetical order.
+ */
+function autocomplete(string $query, ?AcIndex $ac, bool $fuzzy, int $limit = 15): array {
+    $q   = trim($query);
+    $out = ['q' => $q, 'total' => 0, 'capped' => false, 'items' => []];
+    if ($ac === null) { $out['error'] = 'index missing — run indices.py'; return $out; }
+    if ($ac->stale) $out['stale'] = true;       // root.xml is newer than the index
+    if (mb_strlen($q, 'UTF-8') < 2) return $out;
+
+    $tiers = [[
+        'u:' . $q,
+        'c:' . mb_strtolower($q, 'UTF-8'),
+        $fuzzy ? 'f:' . normalizeFuzzy($q) : 't:' . normalizeTranscript($q),
+    ]];
+    if (!$fuzzy && mb_strtolower(mb_substr($q, -1, 1, 'UTF-8'), 'UTF-8') === 'n') {
+        $tiers[] = ['t:' . normalizeTranscript(mb_substr($q, 0, -1, 'UTF-8'))];
+    }
+
+    $seen = []; $tierHits = [];
+    foreach ($tiers as $t => $prefixes) {
+        $tierHits[$t] = [];
+        foreach (array_unique($prefixes) as $p) {
+            $ac->scanPrefix($p, function (array $f) use (&$seen, &$tierHits, &$out, $t): bool {
+                // $f = [key, sortkey, ref, unicode, transcript, cyrillic]
+                $ref = $f[2] ?? '';
+                if ($ref === '' || isset($seen[$ref])) return true;
+                $seen[$ref] = true;
+                $tierHits[$t][$ref] = $f;
+                if (count($seen) >= AC_MAX_SCAN) { $out['capped'] = true; return false; }
+                return true;
+            });
+            if ($out['capped']) break 2;
+        }
+    }
+
+    foreach ($tierHits as $hits) {
+        uasort($hits, fn($a, $b) => strcmp($a[1], $b[1]) ?: strcmp($a[2], $b[2]));
+        foreach ($hits as $f) {
+            if (count($out['items']) >= $limit) break 2;
+            $out['items'][] = ['ref' => $f[2], 'uni' => $f[3] ?? '', 'tr' => $f[4] ?? '', 'cyr' => $f[5] ?? ''];
+        }
+    }
+    $out['total'] = count($seen);
     return $out;
 }
 
@@ -724,6 +831,17 @@ function h(?string $s): string {
 }
 
 // ── Dispatch ─────────────────────────────────────────────────────
+// Autocomplete endpoint: ?ac=1&q=…[&fuzzy=1] → JSON, before any HTML
+// (answered without touching root.xml)
+if (isset($_GET['ac'])) {
+    $data = autocomplete((string)($_GET['q'] ?? ''), AcIndex::open($XML_DIR, $ROOT_XML),
+                         isset($_GET['fuzzy']) && $_GET['fuzzy'] === '1');
+    header('Content-Type: application/json; charset=utf-8');
+    header('Cache-Control: private, max-age=300');
+    echo json_encode($data, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+    exit;
+}
+
 $query    = isset($_GET['q'])        ? trim((string)$_GET['q'])   : '';
 $ref      = isset($_GET['ref'])      ? trim((string)$_GET['ref']) : '';
 $contains = isset($_GET['contains']) && $_GET['contains'] === '1';
@@ -1972,6 +2090,38 @@ if ($ref !== '') {
       display: block;
       margin: 0 auto;
   }
+
+  /* ── Autocomplete ── */
+  .search-form { position: relative; }
+  .ac-list {
+      position: absolute; top: calc(100% + 3px); left: -1px; right: -1px;
+      z-index: 500; background: #fff;
+      border: 1px solid var(--rule); border-radius: 2px;
+      box-shadow: 0 8px 28px rgba(15,39,71,.14);
+      max-height: 65vh; overflow-y: auto;
+  }
+  .ac-list[hidden] { display: none; }
+  .ac-item {
+      display: grid; grid-template-columns: minmax(4.5rem, auto) 1fr auto;
+      gap: .9rem; align-items: baseline;
+      padding: .38rem .8rem; cursor: pointer;
+      border-bottom: 1px dotted var(--paper-2);
+  }
+  .ac-item.active, .ac-item:hover { background: var(--highlight); }
+  .ac-uni {
+      font-family: "Mongolian Baiti", "Noto Sans Mongolian", serif;
+      font-size: 1.2rem; line-height: 1.2; color: var(--ink);
+  }
+  .ac-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .ac-tr  { font-family: "EB Garamond", serif; font-size: 1.05rem; color: var(--ink); }
+  .ac-cyr { color: var(--ink-soft); font-size: .88rem; margin-left: .55rem; }
+  .ac-ref { font-family: "Courier New", monospace; font-size: .72rem; color: var(--ink-soft); }
+  .ac-more {
+      padding: .42rem .8rem; cursor: pointer;
+      font-family: "EB Garamond", serif; font-style: italic; font-size: .92rem;
+      color: var(--accent); background: var(--paper-2);
+  }
+  .ac-more.active, .ac-more:hover { background: var(--highlight); }
 </style>
 </head>
 <body>
@@ -1983,30 +2133,32 @@ if ($ref !== '') {
       <span class="brand-text">Lexicographical Resources<span class="brand-sub">for the Mongolian Language</span></span>
     </a>
     <div class="search-group">
-      <form class="search-form" method="get" action="" role="search">
-        <input type="search" name="q" value="<?= h($query) ?>"
+      <form class="search-form" id="search-form" method="get" action="" role="search">
+        <input type="search" name="q" id="q-input" value="<?= h($query) ?>"
                placeholder="transcript, ᠮᠣᠩᠭᠣᠯ, or кирилл&hellip;"
                autocomplete="off" spellcheck="false"
+               role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ac-list"
                <?= ($ref === '' && $query === '') ? 'autofocus' : '' ?>>
         <button type="submit">Search</button>
+        <div class="ac-list" id="ac-list" role="listbox" hidden></div>
       </form>
 
       <div class="search-mode" title="Match words that begin with or contain the search string"
            id="mode-contains">
-        <input type="radio" name="contains" id="sm-begins" value="0"
+        <input type="radio" name="contains" id="sm-begins" form="search-form" value="0"
                <?= !$contains ? 'checked' : '' ?>>
         <label for="sm-begins">begins</label>
-        <input type="radio" name="contains" id="sm-contains" value="1"
+        <input type="radio" name="contains" id="sm-contains" form="search-form" value="1"
                <?= $contains ? 'checked' : '' ?>>
         <label for="sm-contains">contains</label>
       </div>
 
       <div class="search-mode" title="Approximate: all vowels treated as equivalent (a/e/i/o/u/ö/ü)"
            id="mode-fuzzy">
-        <input type="radio" name="fuzzy" id="sm-exact" value="0"
+        <input type="radio" name="fuzzy" id="sm-exact" form="search-form" value="0"
                <?= !$fuzzy ? 'checked' : '' ?>>
         <label for="sm-exact">exact</label>
-        <input type="radio" name="fuzzy" id="sm-fuzzy" value="1"
+        <input type="radio" name="fuzzy" id="sm-fuzzy" form="search-form" value="1"
                <?= $fuzzy ? 'checked' : '' ?>>
         <label for="sm-fuzzy">approx</label>
       </div>
@@ -2907,6 +3059,36 @@ document.addEventListener('keydown', function (e) {
         <span class="modal-eq-note">Approximate vowel match — all vowels (a/e/i/o/u/ö/ü) are treated as equivalent, so <code>ibilkü</code> also finds <code>ibelkü</code>, <code>abulku</code>, etc.</span>
       </li>
     </ul>
+    <h3 style="margin:1.2rem 0 .4rem;font-size:1rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);">Searching Tibetan terms</h3>
+    <p class="modal-lead">
+      In the results of the <strong>Mahāvyutpatti</strong>, <strong>Lokesh Chandra</strong>
+      and <strong>Saran-u Gerel</strong>, any part of a Tibetan phrase can be looked up
+      across all three Tibetan–Mongolian sources.
+    </p>
+    <ul class="modal-eq-list">
+      <li>
+        <span class="modal-eq-rule">1. Select</span>
+        <span class="modal-eq-note">Select one or more syllables of the Tibetan text with the mouse (or by long-pressing on a touch screen).</span>
+      </li>
+      <li>
+        <span class="modal-eq-rule">2. Click 🔍 search</span>
+        <span class="modal-eq-note">A button appears above the selection, showing the term in Wylie. Clicking it opens the Tibetan search (tib.php) in a new tab.</span>
+      </li>
+      <li>
+        <span class="modal-eq-rule">Whole syllables</span>
+        <span class="modal-eq-note">A partial selection is extended to complete syllables; tsheg and shad at the edges are ignored.</span>
+      </li>
+      <li>
+        <span class="modal-eq-rule">Exact syllables</span>
+        <span class="modal-eq-note">tib.php matches whole syllables only: <code>khu</code> does not find <code>khur</code> or <code>mkhur</code>.</span>
+      </li>
+    </ul>
+    <div class="modal-example" style="margin-top:1rem;">
+      <strong>Tip:</strong> select only the core of a term and leave out genitive and case particles
+      (e.g. <code>de bzhin gshegs pa</code> rather than <code>de bzhin gshegs pa'i</code>)
+      to find more entries. Press <code>Esc</code> to hide the button.
+      The <strong>🔍 dict</strong> button next to each phrase looks up the whole phrase in Christian Steinert's Tibetan dictionary.
+    </div>
   </div>
 </div>
 
@@ -3304,6 +3486,119 @@ function closeTibDict() {
   pop.addEventListener('mousedown', function (e) { e.preventDefault(); });
   pop.addEventListener('click', function () { setTimeout(hide, 0); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hide(); });
+})();
+</script>
+<script>
+// ── Search autocomplete (server-side prefix index, ?ac=1) ─────────
+(function () {
+  var form  = document.getElementById('search-form');
+  var input = document.getElementById('q-input');
+  var list  = document.getElementById('ac-list');
+  if (!form || !input || !list) return;
+
+  var MIN = 2, DELAY = 120;
+  var timer = null, ctrl = null, rows = [], active = -1;
+  var memo = new Map();
+
+  function checked(name) {
+    var r = document.querySelector('input[name="' + name + '"]:checked');
+    return !!(r && r.value === '1');
+  }
+  function entryUrl(ref) {
+    return '?ref=' + encodeURIComponent(ref) +
+           '&q=' + encodeURIComponent(input.value.trim()) +
+           (checked('contains') ? '&contains=1' : '') +
+           (checked('fuzzy')    ? '&fuzzy=1'    : '');
+  }
+  function close() {
+    list.hidden = true; list.innerHTML = ''; rows = []; active = -1;
+    input.setAttribute('aria-expanded', 'false');
+    input.removeAttribute('aria-activedescendant');
+  }
+  function setActive(i) {
+    if (active >= 0 && rows[active]) rows[active].classList.remove('active');
+    active = i;
+    if (active >= 0 && rows[active]) {
+      rows[active].classList.add('active');
+      rows[active].scrollIntoView({ block: 'nearest' });
+      input.setAttribute('aria-activedescendant', rows[active].id);
+    } else {
+      input.removeAttribute('aria-activedescendant');
+    }
+  }
+  function span(cls, text) {
+    var s = document.createElement('span'); s.className = cls; s.textContent = text; return s;
+  }
+  function render(data) {
+    list.innerHTML = ''; rows = []; active = -1;
+    if (!data.items || !data.items.length) { close(); return; }
+    data.items.forEach(function (it, i) {
+      var row = document.createElement('div');
+      row.className = 'ac-item'; row.id = 'ac-opt-' + i;
+      row.setAttribute('role', 'option');
+      row.dataset.href = entryUrl(it.ref);
+      row.appendChild(span('ac-uni', it.uni || ''));
+      var txt = span('ac-text', '');
+      if (it.tr)  txt.appendChild(span('ac-tr',  it.tr));
+      if (it.cyr) txt.appendChild(span('ac-cyr', it.cyr));
+      row.appendChild(txt);
+      row.appendChild(span('ac-ref', it.ref));
+      list.appendChild(row); rows.push(row);
+    });
+    if (data.total > data.items.length) {
+      var more = document.createElement('div');
+      more.className = 'ac-more'; more.id = 'ac-opt-more';
+      more.setAttribute('role', 'option');
+      more.dataset.submit = '1';
+      more.textContent = 'Show all ' + data.total + (data.capped ? '+' : '') + ' results →';
+      list.appendChild(more); rows.push(more);
+    }
+    list.hidden = false;
+    input.setAttribute('aria-expanded', 'true');
+  }
+  function go(row) {
+    if (!row) return;
+    if (row.dataset.submit) { close(); form.requestSubmit ? form.requestSubmit() : form.submit(); }
+    else window.location.href = row.dataset.href;
+  }
+  function suggest() {
+    var q = input.value.trim();
+    if (q.length < MIN) { close(); return; }
+    var fz  = checked('fuzzy');
+    var key = (fz ? 'f|' : 'e|') + q;
+    if (memo.has(key)) { render(memo.get(key)); return; }
+    if (ctrl) ctrl.abort();
+    ctrl = new AbortController();
+    fetch('?ac=1&q=' + encodeURIComponent(q) + (fz ? '&fuzzy=1' : ''), { signal: ctrl.signal })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (data) {
+        if (data.error || data.stale) console.warn('Autocomplete:', data.error || 'index older than root.xml — run indices.py');
+        memo.set(key, data);
+        if (input.value.trim() === q) render(data);   // ignore stale answers
+      })
+      .catch(function () { /* aborted or offline: keep the plain search */ });
+  }
+
+  input.addEventListener('input', function () {
+    clearTimeout(timer); timer = setTimeout(suggest, DELAY);
+  });
+  input.addEventListener('focus', function () { if (input.value.trim().length >= MIN) suggest(); });
+  input.addEventListener('keydown', function (e) {
+    if (list.hidden || !rows.length) return;
+    if (e.key === 'ArrowDown')    { e.preventDefault(); setActive((active + 1) % rows.length); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); setActive(active <= 0 ? rows.length - 1 : active - 1); }
+    else if (e.key === 'Enter' && active >= 0) { e.preventDefault(); go(rows[active]); }
+    else if (e.key === 'Escape')  { close(); }
+  });
+  // mousedown keeps focus in the input; click navigates
+  list.addEventListener('mousedown', function (e) { e.preventDefault(); });
+  list.addEventListener('click', function (e) { go(e.target.closest('.ac-item, .ac-more')); });
+  input.addEventListener('blur', function () { setTimeout(close, 120); });
+  form.addEventListener('submit', close);
+  // a change of exact/approx changes the suggestions
+  document.querySelectorAll('#mode-fuzzy input').forEach(function (r) {
+    r.addEventListener('change', function () { memo.clear(); });
+  });
 })();
 </script>
 </body>

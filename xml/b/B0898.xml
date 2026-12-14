@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0898">
   <head>
     <unicode>ᠪᠠᠯᠲᠠ</unicode>
@@ -62,7 +62,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>балт</cyrillic>
-      <definition>1. Axt f; Vorschlaghammer m; ~ сух Streitaxt f 
+      <definition>1. Axt f; Vorschlaghammer m; ~ сух Streitaxt f 
+
 2. Honig-; ~ боов[он] Honiggebäck n; ~ зөгий Honigbiene f; ~ [хүзүүвчит] мөөг[өн] Bot Hallimasch m</definition>
       <page>45</page>
     </entry_item>
@@ -72,6 +73,12 @@
       <cyrillic>балт /1</cyrillic>
       <definition>1. сүхийн өөр нэр;2. лантуу.</definition>
       <page>71</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>балт</cyrillic>
+      <definition>axe</definition>
+      <page>41</page>
     </entry_item>
   </entries>
 </entry>

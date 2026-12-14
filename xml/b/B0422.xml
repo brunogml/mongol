@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0422">
   <head>
     <unicode>ᠪᠠᠬᠲᠠᠭᠠᠮᠵᠢ</unicode>
@@ -74,6 +74,13 @@
       <cyrillic>багтаамж</cyrillic>
       <definition>эзлэгдэх зай талбай.</definition>
       <page>65</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>багтаамж</cyrillic>
+      <definition>capacity, &#13;
+усан багтаамж displacement (of a ship)</definition>
+      <page>36</page>
     </entry_item>
   </entries>
 </entry>

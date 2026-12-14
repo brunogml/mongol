@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1448">
   <head>
     <unicode>ᠪᠠᠷᠢᠮᠠᠯᠴᠢ</unicode>
@@ -49,6 +49,18 @@
       <cyrillic>барималч</cyrillic>
       <definition>баримлын урлалд мэрэгжсэн хүн; уран барималч.</definition>
       <page>76</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>барималч</cyrillic>
+      <definition>sculptor</definition>
+      <page>44</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>барималчин</cyrillic>
+      <definition>(see барималч)</definition>
+      <page>44</page>
     </entry_item>
   </entries>
 </entry>

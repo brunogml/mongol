@@ -5,7 +5,8 @@
     <transcript>ban</transcript>
     <transcript2>ban</transcript2>
     <cyrillic>бан</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B1040</ref>
   </derivatives>
   <entries>
@@ -29,6 +30,12 @@
       <cyrillic>БАН</cyrillic>
       <definition>II: цээжний бангаар авах лгать, врать.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бан</cyrillic>
+      <definition>(бан мод) plank (Chin.)</definition>
+      <page>41</page>
     </entry_item>
   </entries>
 </entry>

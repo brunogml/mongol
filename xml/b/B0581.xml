@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0581">
   <head>
     <unicode>ᠪᠠᠳ</unicode>
@@ -90,6 +90,18 @@
       <cyrillic>бад</cyrillic>
       <definition>нэгэн зүйл хээ зураг; бад хээтэй торго; бадтай цөгц.</definition>
       <page>66</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бад /1</cyrillic>
+      <definition>Banyan (bot.)</definition>
+      <page>36</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бад /2</cyrillic>
+      <definition>the name of a certain pattern</definition>
+      <page>36</page>
     </entry_item>
   </entries>
 </entry>

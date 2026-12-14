@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0072">
   <head>
     <unicode>ᠪᠠᠩᠬᠣᠭᠠᠷ</unicode>
@@ -23,6 +23,12 @@
       <cyrillic>банхгар</cyrillic>
       <definition>банхар.</definition>
       <page>73</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>банхгар</cyrillic>
+      <definition>(see банхар)</definition>
+      <page>42</page>
     </entry_item>
   </entries>
 </entry>

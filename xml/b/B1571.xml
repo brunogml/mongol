@@ -5,9 +5,11 @@
     <transcript>bardamnaqu</transcript>
     <transcript2>bardamnago</transcript2>
     <cyrillic>бардамнах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>X0716</ref>
-  <ref>B1572</ref></derivatives>
+    <ref>B1572</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -52,5 +54,14 @@
       <definition>бардах-ыг үз.</definition>
       <page>0</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бардамнах</cyrillic>
+      <definition>to brag, to boast</definition>
+      <page>44</page>
+    </entry_item>
   </entries>
-<related_to><ref>B1568</ref></related_to></entry>
+  <related_to>
+    <ref>B1568</ref>
+  </related_to>
+</entry>

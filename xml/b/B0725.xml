@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0725">
   <head>
-    <unicode> ᠪᠠᠳᠮᠠᠷᠠᠺᠠ</unicode>
+    <unicode>ᠪᠠᠳᠮᠠᠷᠠᠺᠠ</unicode>
     <transcript>badmaraγ-a</transcript>
     <transcript2>badmaraga</transcript2>
     <cyrillic>бадмаараг</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B0723</ref>
   </see_also>
   <entries>
@@ -21,6 +22,12 @@
       <cyrillic>бадмаараг</cyrillic>
       <definition>〔名〕参见 бадамраа.</definition>
       <page>111</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бадмарага</cyrillic>
+      <definition>ruby, corundum (Skr.)</definition>
+      <page>36</page>
     </entry_item>
   </entries>
 </entry>

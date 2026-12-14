@@ -36,7 +36,7 @@
       <examples>
         <example>
           <unicode>ᠪᠠᠶᠢᠭᠠᠯ ᠮᠥᠷᠡᠨ</unicode>
-          <definition>Baikal, lac du gouvernement d&apos;Isrkoutsk</definition>
+          <definition>Baikal, lac du gouvernement d'Isrkoutsk</definition>
         </example>
       </examples>
     </entry_item>
@@ -61,12 +61,17 @@
       <definition>Байкал (озеро); Сэлэнгэ Байгал нуурт цутгадаг Селенга течёт в озеро Байкал.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>Байгал</cyrillic>
-    <definition>нуур Baikalsee m</definition>
-    <page>42</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>Байгал</cyrillic>
+      <definition>нуур Baikalsee m</definition>
+      <page>42</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>байгал нуур</cyrillic>
+      <definition>Lake Baikal</definition>
+      <page>37</page>
+    </entry_item>
   </entries>
 </entry>

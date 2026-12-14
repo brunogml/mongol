@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0929">
   <head>
     <unicode>ᠪᠠᠯᠴᠠᠭᠠᠷ</unicode>
@@ -27,6 +27,12 @@
       <cyrillic>балцгар</cyrillic>
       <definition>жижиг амьтны бие баацгар буюу гар хөл өргөн бөгөөд богино махлаг.</definition>
       <page>72</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>балцгар</cyrillic>
+      <definition>(see балтгар)</definition>
+      <page>41</page>
     </entry_item>
   </entries>
 </entry>

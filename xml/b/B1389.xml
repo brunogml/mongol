@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1389">
   <head>
     <unicode>ᠪᠠᠷᠢᠨᠲᠠᠬᠯᠠᠬᠣ</unicode>
@@ -39,5 +39,12 @@
       <definition>&lt;хуучирсан&gt;1. эрхэм хүний дээлээ өмсөх;2. номыг баринтагт боох;3. &lt;шилжсэн&gt;том мөрөн голын ус гүйцэд хөлдөх.</definition>
       <page>77</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>баринтаглах</cyrillic>
+      <definition>1. to wrap (a book, etc., in a wrapper) &#13;
+2. to freeze up (river)</definition>
+      <page>45</page>
+    </entry_item>
   </entries>
-</entry>
+<related_to><ref>B1388</ref></related_to></entry>

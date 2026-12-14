@@ -5,9 +5,11 @@
     <transcript>barilγaǰiqu</transcript>
     <transcript2>barilgacigo</transcript2>
     <cyrillic>барилгажих</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B1428b</ref>
-  <ref>B1428c</ref></derivatives>
+    <ref>B1428c</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Chinese</dico>
@@ -16,5 +18,14 @@
       <definition>〔动〕房屋化，成建筑物.</definition>
       <page>134</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>барилгажих</cyrillic>
+      <definition>to get built up, to get developed</definition>
+      <page>44</page>
+    </entry_item>
   </entries>
-<related_to><ref>B1426</ref></related_to></entry>
+  <related_to>
+    <ref>B1426</ref>
+  </related_to>
+</entry>

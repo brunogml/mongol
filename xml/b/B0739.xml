@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0739">
   <head>
     <unicode>ᠪᠠᠯᠠᠨᠰᠯᠠᠭᠣᠯᠬᠣ</unicode>
@@ -30,6 +30,12 @@
       <cyrillic>баланслуулах</cyrillic>
       <definition>баланслахын үйлдүүлэх хэв.</definition>
       <page>70</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>баланслуулах</cyrillic>
+      <definition>(see балансжуулах)</definition>
+      <page>40</page>
     </entry_item>
   </entries>
 </entry>
