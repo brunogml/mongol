@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3744">
   <head>
     <unicode>ᠪᠣᠵᠣᠯᠣᠬ</unicode>
@@ -40,6 +40,12 @@
       <cyrillic>бозлог</cyrillic>
       <definition>&lt;амьтан&gt;нэгэн зүйлийн мэрэгчин, хэлбэр мөндөл мэт, өнгө шаравтар, махыг иддэг.</definition>
       <page>88</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бозлог</cyrillic>
+      <definition>a kind of gopher with a short tail (see Зурам)</definition>
+      <page>54</page>
     </entry_item>
   </entries>
 </entry>

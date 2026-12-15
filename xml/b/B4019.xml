@@ -5,7 +5,8 @@
     <transcript>borbidaqu</transcript>
     <transcript2>borbidago</transcript2>
     <cyrillic>борвидох</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B4020</ref>
   </derivatives>
   <entries>
@@ -23,5 +24,14 @@
       <definition>держать, хватать за пяточные сухожилия.</definition>
       <page>0</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>борвидох</cyrillic>
+      <definition>to snap at or grab at the heel</definition>
+      <page>58</page>
+    </entry_item>
   </entries>
-<related_to><ref>B4018</ref></related_to></entry>
+  <related_to>
+    <ref>B4018</ref>
+  </related_to>
+</entry>

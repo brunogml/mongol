@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2163">
   <head>
     <unicode>ᠪᠢᠰᠢᠷᠠᠩᠺᠥᠢ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>бишрэнгүй</cyrillic>
       <definition>бишрэлтэй.</definition>
       <page>86</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бишрэнгүй</cyrillic>
+      <definition>(see бишрэмтгий)</definition>
+      <page>53</page>
     </entry_item>
   </entries>
 </entry>

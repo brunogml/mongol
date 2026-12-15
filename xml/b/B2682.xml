@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2682">
   <head>
     <unicode> ᠪᠣᠭᠣᠨᠢᠳᠬᠠᠬᠣ</unicode>
@@ -9,7 +9,7 @@
   <derivatives>
     <ref>B2683</ref>
     <ref>B2684</ref>
-  </derivatives>
+  <ref>B2685</ref></derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -79,6 +79,12 @@
       <cyrillic>богинотгох</cyrillic>
       <definition>богинотохын үйлдүүлэх хэв.</definition>
       <page>86</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>богинотгох</cyrillic>
+      <definition>to shorten</definition>
+      <page>53</page>
     </entry_item>
   </entries>
 </entry>

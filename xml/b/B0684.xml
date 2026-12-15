@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0684">
   <head>
     <unicode>ᠪᠠᠲᠣᠯᠠᠮᠵᠢ</unicode>
@@ -33,6 +33,13 @@
       <cyrillic>батламж</cyrillic>
       <definition>гэрээ хэлэлцээр зэргийг баталсан шийдвэр тогтоол.</definition>
       <page>80</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>батламж</cyrillic>
+      <definition>confirmation, ratification,&#13;
+батламж жуух бичиг	instrument of ratification</definition>
+      <page>47</page>
     </entry_item>
   </entries>
 </entry>

@@ -5,7 +5,8 @@
     <transcript>bodulta</transcript>
     <transcript2>bodolda</transcript2>
     <cyrillic>бодолт</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B3141</ref>
   </see_also>
   <entries>
@@ -23,12 +24,17 @@
       <definition>нечего и думать; энэ талаар бодолтгүй нечего думать об этом.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>бодолт</cyrillic>
-    <definition>Rechnen n; ~ын будуувч Rechenschema n; ~ын техник Rechentechnik f</definition>
-    <page>53</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>бодолт</cyrillic>
+      <definition>Rechnen n; ~ын будуувч Rechenschema n; ~ын техник Rechentechnik f</definition>
+      <page>53</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бодолт</cyrillic>
+      <definition>calculation</definition>
+      <page>54</page>
+    </entry_item>
   </entries>
 </entry>

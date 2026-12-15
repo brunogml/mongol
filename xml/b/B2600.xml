@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2600">
   <head>
     <unicode>ᠪᠣᠨᠳᠣᠭᠣᠷ</unicode>
@@ -36,6 +36,12 @@
       <cyrillic>бондгор</cyrillic>
       <definition>бомбогор, бонцгор.</definition>
       <page>91</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бондгор</cyrillic>
+      <definition>round, rounded, full, chubby</definition>
+      <page>57</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1100">
   <head>
     <unicode>ᠪᠠᠺᠢᠷᠠᠬᠣ</unicode>
@@ -36,6 +36,12 @@
       <cyrillic>бахирах</cyrillic>
       <definition>бархирах, чарлан орилох.</definition>
       <page>80</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бахирах</cyrillic>
+      <definition>(see бархирах)</definition>
+      <page>47</page>
     </entry_item>
   </entries>
 </entry>

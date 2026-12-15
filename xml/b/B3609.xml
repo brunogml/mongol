@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3609">
   <head>
     <unicode>ᠪᠣᠯᠺᠢ</unicode>
@@ -22,22 +22,22 @@
         <example>
           <unicode>ᠪᠣᠯᠺᠢ ᠳᠡᠭᠦᠦ</unicode>
           <transcript>-- degyy</transcript>
-          <definition> (Your) humble younger brother ( = I, epist.).</definition>
+          <definition>(Your) humble younger brother ( = I, epist.).</definition>
         </example>
         <example>
           <unicode>ᠪᠣᠯᠺᠢ ᠮᠣᠷᠢ</unicode>
-          <transcript>-- mori, </transcript>
+          <transcript>-- mori,</transcript>
           <definition>A slow, poor, bad horse</definition>
         </example>
         <example>
           <unicode>ᠪᠣᠯᠺᠢ ᠮᠤᠩᠬᠠᠭ</unicode>
-          <transcript>-- mungxaγ, </transcript>
+          <transcript>-- mungxaγ,</transcript>
           <definition>Stupid</definition>
         </example>
         <example>
           <unicode>ᠪᠣᠯᠺᠢ ᠲᠡᠨᠡᠭ</unicode>
           <transcript>-- teneg</transcript>
-          <definition> Stupid.</definition>
+          <definition>Stupid.</definition>
         </example>
       </examples>
     </entry_item>
@@ -88,6 +88,13 @@
       <cyrillic>болхи</cyrillic>
       <definition>1. хийцээр бүдүүн муу, нарийн биш, эв хавгүй; болхи хийцтэй эдлэл;2. бүдүүлэг, эв хавгүй, болхи хөдлөх; болхи амьтан.</definition>
       <page>91</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>болхи</cyrillic>
+      <definition>(болхи бүдүүлэг, болхи толхи) clumsy, awkward, coarse, rude, dull,&#13;
+болхи бойдоо	awkward, lumbering</definition>
+      <page>57</page>
     </entry_item>
   </entries>
 </entry>

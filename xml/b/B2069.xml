@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2069">
   <head>
     <unicode>ᠪᠢᠣᠯᠣᠺᠢ</unicode>
@@ -40,6 +40,18 @@
       <cyrillic>биологич</cyrillic>
       <definition>амин судлалч.</definition>
       <page>84</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>биологи</cyrillic>
+      <definition>biology</definition>
+      <page>51</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>биологийн</cyrillic>
+      <definition>biological</definition>
+      <page>51</page>
     </entry_item>
   </entries>
 </entry>

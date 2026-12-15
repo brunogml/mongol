@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2677">
   <head>
     <unicode>ᠪᠣᠭᠣᠨᠢᠳᠠᠬᠣ</unicode>
@@ -9,7 +9,7 @@
   <derivatives>
     <ref>B2679</ref>
     <ref>B2681</ref>
-  </derivatives>
+  <ref>B2678</ref></derivatives>
   <see_also>
     <ref>B2678</ref>
   </see_also>
@@ -40,6 +40,12 @@
       <cyrillic>богинодох</cyrillic>
       <definition>хэтэрхий богино болох; энэ дээл богиноджээ.</definition>
       <page>86</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>богинодох</cyrillic>
+      <definition>to be too short</definition>
+      <page>53</page>
     </entry_item>
   </entries>
   <related_to>

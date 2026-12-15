@@ -10,12 +10,12 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠪᠢᠴᠢᠯᠺᠡ</unicode>
-      <definition>action d&apos;écrire. écriture.</definition>
+      <definition>action d'écrire. écriture.</definition>
       <page>1148</page>
       <examples>
         <example>
           <unicode>ᠦᠰᠦᠭ ᠤᠨ ᠬᠣᠶᠠᠷ ᠵᠦᠢᠯ ᠪᠢᠴᠢᠯᠺᠡ</unicode>
-          <definition>double manière d&apos;écrire les lettres</definition>
+          <definition>double manière d'écrire les lettres</definition>
         </example>
       </examples>
     </entry_item>
@@ -33,12 +33,33 @@
       <definition>1) запись, перепись, переписка; дүрс бичлэг шинэ. видеозапись; зурагтын бичлэг шинэ. телевизионная запись; зүрхний бичлэг анаг. кардиограмма; 2) описание, писание, написание, начертание; цэвэр бичлэг чистописание, пропись.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>бичлэг</cyrillic>
-    <definition>Radio Aufzeichnung f, Aufnahme f</definition>
-    <page>52</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>бичлэг</cyrillic>
+      <definition>Radio Aufzeichnung f, Aufnahme f</definition>
+      <page>52</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бичлэг</cyrillic>
+      <definition>1.i. writing, lettering, hand, &#13;
+машин бичлэг typing, typewriting, &#13;
+түргэн бичлэг shorthand, &#13;
+ii. a piece of writing, &#13;
+түүх бичлэг historical writing &#13;
+2. recording, &#13;
+булчингийн цахилгаан бичлэг electromyography, &#13;
+дүрс бичлэг video-recording, video, &#13;
+дүрс бичлэгийн магнитофон video recorder, &#13;
+дүрс бичлэгийн хальс video tape, &#13;
+дүрс бичлэгийн хуурцаг video cassette, &#13;
+зүрхний цахилгаан бичлэг electrocardiogram, &#13;
+магнитофоны бичлэг (соронзон бичлэг) tape-recording, &#13;
+соронзон бичлэгийн аппарат tape-recorder, &#13;
+тархины цахигаан бичлэг electroencephalogram &#13;
+3. notation, &#13;
+шатрын бичлэг chess notation</definition>
+      <page>52</page>
+    </entry_item>
   </entries>
 </entry>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1716">
   <head>
-    <unicode> ᠪᠧᠲ᠋ᠣᠨᠴᠢ</unicode>
+    <unicode>ᠪᠧᠲ᠋ᠣᠨᠴᠢ</unicode>
     <transcript>betonči</transcript>
     <transcript2>bedonci</transcript2>
     <cyrillic>бетонч</cyrillic>
@@ -9,10 +9,16 @@
   <entries>
     <entry_item>
       <dico>lamrd</dico>
-      <unicode> ᠪᠧᠲ᠋ᠣᠨᠴᠢ</unicode>
+      <unicode>ᠪᠧᠲ᠋ᠣᠨᠴᠢ</unicode>
       <cyrillic>БЕТОНЧ</cyrillic>
       <definition>бетонщик.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бетончин</cyrillic>
+      <definition>concrete worker</definition>
+      <page>49</page>
     </entry_item>
   </entries>
 </entry>
