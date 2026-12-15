@@ -4076,7 +4076,7 @@
 <item><ref>A3818</ref><unicode>ᠠᠷᠠᠣᠬᠠᠨ</unicode><transcript>arauqan</transcript><transcript2>araogan</transcript2><cyrillic>аруухан</cyrillic></item>
 <item><ref>A3819</ref><unicode>ᠠᠷᠠᠣᠬᠠᠨᠲᠠᠢ</unicode><transcript>arauqantai</transcript><transcript2>araogandai</transcript2><cyrillic>аруухантай</cyrillic></item>
 <item><ref>A3820</ref><unicode>ᠠᠷᠠᠨ</unicode><transcript>aran</transcript><transcript2>aran</transcript2><cyrillic>аран</cyrillic></item>
-<item><ref>A3821</ref><unicode>ᠠᠷᠠᠨᠰᠢ</unicode><transcript>aransi</transcript><transcript2>aransi</transcript2><cyrillic>аранш</cyrillic></item>
+<item><ref>A3821</ref><unicode>ᠠᠷᠠᠨᠰᠢ</unicode><transcript>aransi</transcript><transcript2>aransi</transcript2><cyrillic>аранш</cyrillic><variants><v t="unicode">ᠠᠷᠠᠨᠰᠢᠨ</v><v t="unicode">араншин</v></variants></item>
 <item><ref>A3822</ref><unicode>ᠠᠷᠠᠨᠰᠢᠨᠲᠠᠢ</unicode><transcript>aransintai</transcript><transcript2>aransindai</transcript2><cyrillic>араншинтай</cyrillic></item>
 <item><ref>A3823</ref><unicode>ᠠᠷᠠᠨᠳᠠᠬ</unicode><transcript>arandaγ</transcript><transcript2>arandag</transcript2><cyrillic>арандаг</cyrillic></item>
 <item><ref>A3824</ref><unicode>ᠠᠷᠠᠨᠳᠠᠬᠣ</unicode><transcript>arandaqu</transcript><transcript2>arandago</transcript2><cyrillic>арандах</cyrillic></item>
@@ -4500,7 +4500,7 @@
 <item><ref>A4214</ref><unicode>ᠠᠷᠪᠠᠢ</unicode><transcript>arbai</transcript><transcript2>arbai</transcript2><cyrillic>арвай</cyrillic></item>
 <item><ref>A4215</ref><unicode>ᠠᠷᠪᠠ</unicode><transcript>arba</transcript><transcript2>arban</transcript2><cyrillic>арав</cyrillic><variants><v t="unicode">ᠠᠷᠪᠠᠨ</v><v t="cyrillic">арван</v></variants></item>
 <item><ref>A4216</ref><unicode>ᠠᠷᠪᠠᠨᠲᠠ</unicode><transcript>arbanta</transcript><transcript2>arbanda</transcript2><cyrillic>арвантаа</cyrillic></item>
-<item><ref>A4217</ref><unicode>ᠠᠷᠪᠠᠩ</unicode><transcript>arbang</transcript><transcript2>arbang</transcript2><cyrillic>арван</cyrillic></item>
+<item><ref>A4217</ref><unicode>ᠠᠷᠪᠠᠩ</unicode><transcript>arbang</transcript><transcript2>arbang</transcript2><cyrillic>арван</cyrillic><variants><v t="cyrillic">арванг</v></variants></item>
 <item><ref>A4218</ref><unicode>ᠠᠷᠪᠠᠩᠨᠠᠬᠤ</unicode><transcript>arbangnaqu</transcript><transcript2>arbangnago</transcript2><cyrillic>арвагнах</cyrillic></item>
 <item><ref>A4219</ref><unicode>ᠠᠷᠪᠠᠬ</unicode><transcript>arbaγ</transcript><transcript2>arbag</transcript2><cyrillic>арваг</cyrillic></item>
 <item><ref>A4220</ref><unicode>ᠠᠷᠪᠠᠭ᠎ᠠ</unicode><transcript>arbaγ-a</transcript><transcript2>arbaga</transcript2><cyrillic>арвага</cyrillic></item>
@@ -4529,7 +4529,7 @@
 <item><ref>A4241</ref><unicode>ᠠᠷᠪᠠᠭᠠᠷ</unicode><transcript>arbaγar</transcript><transcript2>arbagar</transcript2><cyrillic>аравгар</cyrillic></item>
 <item><ref>A4242</ref><unicode>ᠠᠷᠪᠠᠭᠠᠷᠬᠠᠨ</unicode><transcript>arbaγarqan</transcript><transcript2>arbagargan</transcript2><cyrillic>арвагархан</cyrillic></item>
 <item><ref>A4243</ref><unicode>ᠠᠷᠪᠠᠭᠠᠷᠳᠠᠭᠣ</unicode><transcript>arbaγardaγu</transcript><transcript2>arbagardago</transcript2><cyrillic>арвагардуу</cyrillic></item>
-<item><ref>A4244</ref><unicode>ᠠᠷᠪᠠᠭᠣᠯᠠ</unicode><transcript>arbaγula</transcript><transcript2>arbagola</transcript2><cyrillic>арвуул</cyrillic></item>
+<item><ref>A4244</ref><unicode>ᠠᠷᠪᠠᠭᠣᠯᠠ</unicode><transcript>arbaγula</transcript><transcript2>arbagola</transcript2><cyrillic>арвуул</cyrillic><variants><v t="cyrillic">арвуулан</v><v t="cyrillic">арвуулаа</v></variants></item>
 <item><ref>A4245</ref><unicode>ᠠᠷᠪᠠᠭᠣᠯᠬᠠᠨ</unicode><transcript>arbaγulqan</transcript><transcript2>arbagolgan</transcript2><cyrillic>арвуулхан</cyrillic></item>
 <item><ref>A4246</ref><unicode>ᠠᠷᠪᠠᠰ</unicode><transcript>arbas</transcript><transcript2>arbas</transcript2><cyrillic>арвас</cyrillic></item>
 <item><ref>A4247</ref><unicode>ᠠᠷᠪᠠᠰᠲᠠᠢ</unicode><transcript>arbastai</transcript><transcript2>arbasdai</transcript2><cyrillic>арвастай</cyrillic></item>
@@ -4571,7 +4571,7 @@
 <item><ref>A4281</ref><unicode>ᠠᠷᠪᠢᠳᠠᠭᠣᠯᠬᠣ</unicode><transcript>arbidaγulqu</transcript><transcript2>arbidagolgo</transcript2><cyrillic>арвидуулах</cyrillic></item>
 <item><ref>A4282</ref><unicode>ᠠᠷᠪᠢᠳᠠᠯ</unicode><transcript>arbidal</transcript><transcript2>arbidal</transcript2><cyrillic>арвидал</cyrillic></item>
 <item><ref>A4283</ref><unicode>ᠠᠷᠪᠢᠳᠠᠯᠭ᠎ᠠ</unicode><transcript>arbidalγ-a</transcript><transcript2>arbidalga</transcript2><cyrillic>арвидлага</cyrillic></item>
-<item><ref>A4283a</ref><unicode>ᠠᠷᠪᠢᠲᠧᠷ</unicode><transcript>arbit@er</transcript><transcript2>arbider</transcript2><cyrillic>арбитр</cyrillic></item>
+<item><ref>A4283a</ref><unicode>ᠠᠷᠪᠢᠲ᠋ᠷ</unicode><transcript>arbitr</transcript><transcript2>arbidr</transcript2><cyrillic>арбитр</cyrillic></item>
 <item><ref>A4284</ref><unicode>ᠠᠷᠪᠢᠲᠣ</unicode><transcript>arbitu</transcript><transcript2>arbido</transcript2><cyrillic>арвит</cyrillic></item>
 <item><ref>A4285</ref><unicode>ᠠᠷᠪᠢᠳᠬᠠᠬᠣ</unicode><transcript>arbitqaqu</transcript><transcript2>arbidgago</transcript2><cyrillic>арвитгах</cyrillic></item>
 <item><ref>A4286</ref><unicode>ᠠᠷᠪᠢᠳᠬᠠᠭᠣᠯᠬᠣ</unicode><transcript>arbitqaγulqu</transcript><transcript2>arbidgagolgo</transcript2><cyrillic>арвитгуулах</cyrillic></item>
