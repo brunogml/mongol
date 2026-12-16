@@ -6,6 +6,15 @@
     <transcript2>adis</transcript2>
     <cyrillic>адис</cyrillic>
   </head>
+  <see_also>
+    <ref>A2095</ref>
+  </see_also>
+  <derivatives>
+    <ref>A2092</ref>
+    <ref>A2093</ref>
+    <ref>A2105</ref>
+    <ref>A2106</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -67,7 +76,7 @@
       <page>68</page>
       <examples>
         <example>
-          <uighur>adis aǰis</uighur>
+          <unicode>ᠠᠳᠢᠰ ᠠᠵᠢᠰ</unicode>
           <definition>n. Elixir of immortality</definition>
         </example>
       </examples>
@@ -122,13 +131,4 @@
       <page>6</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>A2092</ref>
-    <ref>A2093</ref>
-    <ref>A2105</ref>
-    <ref>A2106</ref>
-  </derivatives>
-  <see_also>
-    <ref>A2095</ref>
-  </see_also>
 </entry>

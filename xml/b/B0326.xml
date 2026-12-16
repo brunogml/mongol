@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0326">
   <head>
     <unicode>ᠪᠠᠭᠣᠯᠭᠠᠬᠣ</unicode>
@@ -6,13 +6,13 @@
     <transcript2>bagolgago</transcript2>
     <cyrillic>буулгах</cyrillic>
   </head>
+  <related_to>
+    <ref>B0121</ref>
+  </related_to>
   <derivatives>
     <ref>B0328</ref>
     <ref>B0338</ref>
   </derivatives>
-  <related_to>
-    <ref>B0121</ref>
-  </related_to>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -26,84 +26,84 @@
         <example>
           <unicode>ᠪᠠᠭᠣᠯᠭᠠᠭᠰᠠᠨ ᠵᠢᠷᠤᠭ</unicode>
           <transcript>-γsan ziruγ</transcript>
-          <definition> Reproduced photograph, print, copy of a picture.</definition>
+          <definition>Reproduced photograph, print, copy of a picture.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠭᠣᠯᠭᠠᠨ ᠪᠢᠴᠢᠺᠦ</unicode>
           <transcript>--n biciky</transcript>
-          <definition> To copy (something written).</definition>
+          <definition>To copy (something written).</definition>
         </example>
         <example>
           <unicode>ᠠᠪᠤᠷᠠᠯ ᠪᠠᠭᠣᠯᠭᠠᠬᠤ</unicode>
           <transcript>abural --xu</transcript>
-          <definition> To grant an answer (of an oracle).</definition>
+          <definition>To grant an answer (of an oracle).</definition>
         </example>
         <example>
           <unicode>ᠪᠡᠷᠢ ᠪᠠᠭᠣᠯᠭᠠᠬᠤ</unicode>
           <transcript>beri --xu</transcript>
-          <definition> To take a bride into one's household.</definition>
+          <definition>To take a bride into one's household.</definition>
         </example>
         <example>
           <unicode>ᠴᠡᠷᠢᠭ ᠡᠴᠡ ᠪᠠᠭᠣᠯᠭᠠᠬᠤ</unicode>
           <transcript>cerig ece --xu</transcript>
-          <definition> To dismiss from the armed forces.</definition>
+          <definition>To dismiss from the armed forces.</definition>
         </example>
         <example>
           <unicode>ᠳᠦᠷᠰᠦ ᠪᠠᠭᠣᠯᠭᠠᠬᠤ</unicode>
           <transcript>dyrsy --xu</transcript>
-          <definition> To copy a picture or photograph.</definition>
+          <definition>To copy a picture or photograph.</definition>
         </example>
         <example>
           <unicode>ᠭᠡᠷ ᠪᠠᠭᠣᠯᠭᠠᠬᠤ</unicode>
           <transcript>ger --xu</transcript>
-          <definition> To take down a tent or a house.</definition>
+          <definition>To take down a tent or a house.</definition>
         </example>
         <example>
           <unicode>ᠭᠡᠷ ᠎ᠲᠤᠷ ᠪᠠᠭᠣᠯᠭᠠᠬᠤ</unicode>
           <transcript>ger tyr --xu</transcript>
-          <definition> To invite or accommodate somebody in a house.</definition>
+          <definition>To invite or accommodate somebody in a house.</definition>
         </example>
         <example>
           <unicode>ᠮᠠᠯᠠᠭᠠᠢ ᠪᠠᠭᠣᠯᠭᠠᠬᠤ</unicode>
           <transcript>malaγai --xu</transcript>
-          <definition> ,To lower the ear-flaps of a hat.</definition>
+          <definition>,To lower the ear-flaps of a hat.</definition>
         </example>
         <example>
           <unicode>ᠮᠣᠳᠤ ᠪᠠᠭᠣᠯᠭᠠᠬᠤ</unicode>
           <transcript>modu --xu</transcript>
-          <definition> To fell a tree.</definition>
+          <definition>To fell a tree.</definition>
         </example>
         <example>
           <unicode>ᠰᠤᠳᠤᠷ ᠪᠠᠭᠣᠯᠭᠠᠬᠤᠢ</unicode>
           <transcript>sudur --xui</transcript>
-          <definition> To copy a sacred book.</definition>
+          <definition>To copy a sacred book.</definition>
         </example>
         <example>
           <unicode>ᠲᠡᠷᠭᠡᠲᠡᠢ ᠲᠦᠯᠢᠶ᠎ᠡ ᠎ᠶᠢ ᠪᠠᠭᠣᠯᠭᠠᠬᠤ</unicode>
           <transcript>tergetei tylij-e ji --xu</transcript>
-          <definition> To unload a cart of firewood.</definition>
+          <definition>To unload a cart of firewood.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠯᠭᠡ ᠪᠠᠭᠣᠯᠭᠠᠬᠤ</unicode>
           <transcript>tølge --xu</transcript>
-          <definition> To grant a prophecy.</definition>
+          <definition>To grant a prophecy.</definition>
         </example>
         <example>
           <unicode>ᠲᠤᠰᠢᠶᠠᠢ ᠡᠴᠡ ᠪᠠᠭᠣᠯᠭᠠᠬᠤ</unicode>
           <transcript>tusijai ece --xu</transcript>
-          <definition> To dismiss from office.</definition>
+          <definition>To dismiss from office.</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠪᠠᠭᠣᠯᠭᠠᠬᠣᠢ</unicode>
-      <transcript>BAΓULΓAXUI </transcript>
+      <transcript>BAΓULΓAXUI</transcript>
       <page>1162</page>
       <examples>
         <example>
           <unicode>ᠰᠤᠳᠤᠷ ᠎ᠲᠤᠷ ᠪᠠᠭᠣᠯᠭᠠᠬᠣᠢ</unicode>
-          <transcript>sudur tur -- ; </transcript>
+          <transcript>sudur tur -- ;</transcript>
           <definition>T. gtan la hbebs pa. To commit to writing</definition>
         </example>
       </examples>
@@ -191,11 +191,11 @@
       <page>390</page>
       <examples>
         <example>
-          <uighur>baγulγan bičikü</uighur>
+          <unicode>ᠪᠠᠭᠤᠯᠭᠠᠨ ᠪᠢᠴᠢᠺᠦ</unicode>
           <definition>v.t. To copy.</definition>
         </example>
         <example>
-          <uighur>baγulγaǰu ögkü</uighur>
+          <unicode>ᠪᠠᠭᠤᠯᠭᠠᠵᠤ ᠥᠭᠺᠦ</unicode>
           <definition>v.t. To fit out one's daughter and give her in marriage</definition>
         </example>
       </examples>
@@ -224,14 +224,14 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>буулгах</cyrillic>
-      <definition>(Kaus von буух)
-1. herunterlassen, herablassen; захаа ~ seinen Kragen herunterlassen
-2. abladen (von -аас), ausladen (aus -аас)
-3. absteigen (von -аас), aussteigen lassen (aus -аас); тушаалаас ~ entlassen
-4. kopieren, abschreiben; зураг ~ ein Bild kopieren
-5. zur Kapitulation veranlassen; дайсныг буулгаж авах den Feind kapitulieren lassen
-6. niederreißen; хашааг ~ einen Zaun abreißen
-7. herabsetzen; үнэ ~ den Preis herabsetzen (von etw. -ын)
+      <definition>(Kaus von буух)&#13;
+1. herunterlassen, herablassen; захаа ~ seinen Kragen herunterlassen&#13;
+2. abladen (von -аас), ausladen (aus -аас)&#13;
+3. absteigen (von -аас), aussteigen lassen (aus -аас); тушаалаас ~ entlassen&#13;
+4. kopieren, abschreiben; зураг ~ ein Bild kopieren&#13;
+5. zur Kapitulation veranlassen; дайсныг буулгаж авах den Feind kapitulieren lassen&#13;
+6. niederreißen; хашааг ~ einen Zaun abreißen&#13;
+7. herabsetzen; үнэ ~ den Preis herabsetzen (von etw. -ын)&#13;
 8.: бэр ~ alt seinem Sohn eine Braut geben</definition>
       <page>64</page>
     </entry_item>

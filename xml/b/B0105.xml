@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0105">
   <head>
     <unicode>ᠪᠠᠬᠠᠨ</unicode>
@@ -6,12 +6,12 @@
     <transcript2>bagan</transcript2>
     <cyrillic>баахан</cyrillic>
   </head>
-  <derivatives>
-    <ref>B1041</ref>
-  </derivatives>
   <see_also>
     <ref>B0116</ref>
   </see_also>
+  <derivatives>
+    <ref>B1041</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -25,27 +25,27 @@
         <example>
           <unicode>ᠪᠠᠬᠠᠨ ᠪᠠᠭ᠎ᠠ</unicode>
           <transcript>-- baγ-a</transcript>
-          <definition> A little too small.</definition>
+          <definition>A little too small.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠬᠠᠨ ᠢᠳᠡ</unicode>
           <transcript>-- ide !</transcript>
-          <definition> Eat some more !.</definition>
+          <definition>Eat some more !.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠬᠠᠨ ᠶᠡᠺᠡ</unicode>
-          <transcript>-- jeke , </transcript>
+          <transcript>-- jeke ,</transcript>
           <definition>Somewhat large.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠬᠠᠨ ᠺᠦᠯᠢᠰᠡᠵᠦ ᠪᠠᠢ</unicode>
           <transcript>-- kylijezy bai!</transcript>
-          <definition> Wait a little !. Wait a moment!.</definition>
+          <definition>Wait a little !. Wait a moment!.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠰᠠ ᠪᠠᠬᠠᠨ ᠺᠢ</unicode>
           <transcript>basa -- ki !</transcript>
-          <definition> Pour some more (tea; etc.)!.</definition>
+          <definition>Pour some more (tea; etc.)!.</definition>
         </example>
       </examples>
     </entry_item>
@@ -70,7 +70,7 @@
       <page>385</page>
       <examples>
         <example>
-          <uighur>baqan baγ-a</uighur>
+          <unicode>ᠪᠠᠬᠠᠨ ᠪᠠᠭ ᠠ</unicode>
           <definition>Too little. A little too small.</definition>
         </example>
       </examples>

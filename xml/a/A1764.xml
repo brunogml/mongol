@@ -6,6 +6,9 @@
     <transcript2>asarago</transcript2>
     <cyrillic>асрах</cyrillic>
   </head>
+  <see_also>
+    <ref>A1765</ref>
+  </see_also>
   <derivatives>
     <ref>A1767</ref>
     <ref>A1769</ref>
@@ -24,27 +27,27 @@
         <example>
           <unicode>ᠠᠰᠠᠷᠠᠨ ᠺᠦᠮᠦᠵᠢᠭᠦᠯᠺᠦ</unicode>
           <transcript>--n kymyzigylky</transcript>
-          <definition> To take care of and educate.</definition>
+          <definition>To take care of and educate.</definition>
         </example>
         <example>
           <unicode>ᠠᠰᠠᠷᠠᠬᠤᠢ ᠰᠡᠳᠺᠢᠯ</unicode>
           <transcript>--xui sedkil</transcript>
-          <definition> Compassion, pity, commiseration</definition>
+          <definition>Compassion, pity, commiseration</definition>
         </example>
         <example>
           <unicode>ᠠᠮᠢᠨ ᠢ ᠠᠰᠠᠷᠠᠬᠤ</unicode>
           <transcript>amin i --xu</transcript>
-          <definition> To save a life.</definition>
+          <definition>To save a life.</definition>
         </example>
         <example>
           <unicode>ᠪᠡᠶ᠎ᠡ ᠎ᠪᠡᠨ ᠠᠰᠠᠷᠠᠬᠤ</unicode>
           <transcript>bej-e ben --xu</transcript>
-          <definition> To take care of one's .health,</definition>
+          <definition>To take care of one's .health,</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠶᠢᠷᠠᠯᠠᠵᠤ ᠠᠰᠠᠷᠠᠬᠤ</unicode>
           <transcript>xairalazu --xu</transcript>
-          <definition> To take loving care of.</definition>
+          <definition>To take loving care of.</definition>
         </example>
       </examples>
     </entry_item>
@@ -69,7 +72,7 @@
       <page>79</page>
       <examples>
         <example>
-          <uighur>asaraqu köbegün</uighur>
+          <unicode>ᠠᠰᠠᠷᠠᠬᠤ ᠺᠥᠪᠡᠭᠦᠨ</unicode>
           <definition>n. A foster-child.</definition>
         </example>
       </examples>
@@ -114,7 +117,4 @@
       <page>28</page>
     </entry_item>
   </entries>
-  <see_also>
-    <ref>A1765</ref>
-  </see_also>
 </entry>

@@ -9,6 +9,10 @@
   <see_also>
     <ref>A2789</ref>
   </see_also>
+  <derivatives>
+    <ref>A3099</ref>
+    <ref>A3102</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -120,21 +124,18 @@
       <page>40</page>
       <examples>
         <example>
-          <uighur>amta ügei</uighur>
+          <unicode>ᠠᠮᠲᠠ ᠦᠭᠡᠢ</unicode>
           <definition>adj. Tasteless, in bad taste, staled (e.g. staled bread).</definition>
         </example>
         <example>
-          <uighur>amta ürǰengqu čečeg</uighur>
+          <unicode>ᠠᠮᠲᠠ ᠦᠷᠵᠡᠩᠬᠤ ᠴᠡᠴᠡᠭ</unicode>
           <definition>n. Tacoma grandiflora</definition>
         </example>
+        <example>
+          <unicode>ᠠᠮᠲᠠ ᠰᠢᠮᠲᠠ</unicode>
+          <definition>n. Flavour, taste.</definition>
+        </example>
       </examples>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠠᠮᠲᠠ</unicode>
-      <uighur>amta simta</uighur>
-      <definition>n. F1avour, taste.</definition>
-      <page>41</page>
     </entry_item>
     <entry_item>
       <dico>Chinese</dico>
@@ -200,8 +201,4 @@
       <page>18</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>A3099</ref>
-    <ref>A3102</ref>
-  </derivatives>
 </entry>

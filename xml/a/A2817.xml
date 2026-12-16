@@ -6,6 +6,11 @@
     <transcript2>amarag</transcript2>
     <cyrillic>амраг</cyrillic>
   </head>
+  <derivatives>
+    <ref>A2826</ref>
+    <ref>A2829</ref>
+    <ref>A2834</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,27 +24,27 @@
         <example>
           <unicode>ᠠᠮᠠᠷᠠᠬ ᠪᠣᠯᠬᠤ</unicode>
           <transcript>-- bolxu</transcript>
-          <definition> To become affectionate, fall in love.</definition>
+          <definition>To become affectionate, fall in love.</definition>
         </example>
         <example>
           <unicode>ᠠᠮᠠᠷᠠᠬ ᠪᠣᠷᠤ</unicode>
           <transcript>-- boru</transcript>
-          <definition> "love bird" a small brown bird ressembling a titmouse</definition>
+          <definition>"love bird" a small brown bird ressembling a titmouse</definition>
         </example>
         <example>
           <unicode>ᠠᠮᠠᠷᠠᠬ ᠨᠥᠺᠦᠷ</unicode>
           <transcript>-- nøkyr</transcript>
-          <definition> Bosom friend.</definition>
+          <definition>Bosom friend.</definition>
         </example>
         <example>
           <unicode>ᠠᠮᠠᠷᠠᠬ ᠰᠡᠳᠺᠢᠯ</unicode>
           <transcript>-- sedkil</transcript>
-          <definition> Love, affection.</definition>
+          <definition>Love, affection.</definition>
         </example>
         <example>
           <unicode>ᠠᠮᠠᠷᠠᠬ ᠵᠢᠷᠦᠺᠡᠨ</unicode>
           <transcript>ziryken --</transcript>
-          <definition> Sweetheart; lover.</definition>
+          <definition>Sweetheart; lover.</definition>
         </example>
       </examples>
     </entry_item>
@@ -58,7 +63,7 @@
       <page>34</page>
       <examples>
         <example>
-          <uighur>amaraq nökür</uighur>
+          <unicode>ᠠᠮᠠᠷᠠᠬ ᠨᠥᠺᠦᠷ</unicode>
           <definition>Intimate friend.</definition>
         </example>
       </examples>
@@ -121,9 +126,4 @@
       <page>18</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>A2826</ref>
-    <ref>A2829</ref>
-    <ref>A2834</ref>
-  </derivatives>
 </entry>

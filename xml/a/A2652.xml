@@ -6,9 +6,6 @@
     <transcript2>almas</transcript2>
     <cyrillic>алмас</cyrillic>
   </head>
-  <variants>
-    <variant type="cyrillic">алмаас</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -21,7 +18,7 @@
       <examples>
         <example>
           <unicode>ᠸᠠᠴᠢᠷ ᠠᠯᠮᠠᠰ</unicode>
-          <transcript>vacir - - </transcript>
+          <transcript>vacir - -</transcript>
           <definition>Diamond</definition>
         </example>
       </examples>
@@ -38,7 +35,7 @@
         <example>
           <unicode>ᠠᠯᠮᠠᠰ ᠡᠮᠡᠭᠡᠨ</unicode>
           <transcript>-- emegen</transcript>
-          <definition> Old witch.</definition>
+          <definition>Old witch.</definition>
         </example>
       </examples>
     </entry_item>
@@ -57,7 +54,7 @@
       <page>48</page>
       <examples>
         <example>
-          <uighur>almas čilaγun</uighur>
+          <unicode>ᠠᠯᠮᠠᠰ ᠴᠢᠯᠠᠭᠤᠨ</unicode>
           <definition>n. A diamond</definition>
         </example>
       </examples>

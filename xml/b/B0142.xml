@@ -6,6 +6,12 @@
     <transcript2>bagaso</transcript2>
     <cyrillic>баас</cyrillic>
   </head>
+  <derivatives>
+    <ref>B0143</ref>
+    <ref>B0144</ref>
+    <ref>B0148</ref>
+    <ref>B0147</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -90,11 +96,11 @@
       <page>389</page>
       <examples>
         <example>
-          <uighur>baγasun aldaqu</uighur>
+          <unicode>ᠪᠠᠭᠠᠰᠤᠨ ᠠᠯᠳᠠᠬᠤ</unicode>
           <definition>v.i. To have diarrhoea.</definition>
         </example>
         <example>
-          <uighur>baγasun quriyagdaqu</uighur>
+          <unicode>ᠪᠠᠭᠠᠰᠤᠨ ᠬᠤᠷᠢᠶᠠᠭᠳᠠᠬᠤ</unicode>
           <definition>v.i. To get constipation.</definition>
         </example>
       </examples>
@@ -158,10 +164,4 @@
       <page>34</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>B0143</ref>
-    <ref>B0144</ref>
-    <ref>B0148</ref>
-    <ref>B0147</ref>
-  </derivatives>
 </entry>

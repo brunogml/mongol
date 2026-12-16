@@ -9,6 +9,9 @@
   <see_also>
     <ref>A3099</ref>
   </see_also>
+  <related_to>
+    <ref>A3086</ref>
+  </related_to>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -56,15 +59,15 @@
       <page>40</page>
       <examples>
         <example>
-          <uighur>amtatu qur-a</uighur>
+          <unicode>ᠠᠮᠲᠠᠲᠤ ᠬᠤᠷ ᠠ</unicode>
           <definition>Seasonable rains</definition>
         </example>
         <example>
-          <uighur>amtatu ǰörči</uighur>
+          <unicode>ᠠᠮᠲᠠᠲᠤ ᠵᠥᠷᠴᠢ</unicode>
           <definition>n. A sweet orange.</definition>
         </example>
         <example>
-          <uighur>amtatu següder</uighur>
+          <unicode>ᠠᠮᠲᠠᠲᠤ ᠰᠡᠭᠦᠳᠡᠷ</unicode>
           <definition>n. Sweet dew.</definition>
         </example>
       </examples>
@@ -105,7 +108,4 @@
       <page>18</page>
     </entry_item>
   </entries>
-  <related_to>
-    <ref>A3086</ref>
-  </related_to>
 </entry>

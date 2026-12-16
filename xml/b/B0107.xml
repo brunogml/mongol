@@ -9,6 +9,13 @@
   <see_also>
     <ref>B0106</ref>
   </see_also>
+  <derivatives>
+    <ref>B0109</ref>
+    <ref>B0110</ref>
+    <ref>B0113</ref>
+    <ref>B0114</ref>
+    <ref>X0519</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -109,7 +116,7 @@
       <page>387</page>
       <examples>
         <example>
-          <uighur>baγan-a ber tuluqu</uighur>
+          <unicode>ᠪᠠᠭᠠᠨ ᠠ ᠪᠡᠷ ᠲᠤᠯᠤᠬᠤ</unicode>
           <definition>To support by a pillar or a post.</definition>
         </example>
       </examples>
@@ -155,11 +162,4 @@
       <page>35</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>B0109</ref>
-    <ref>B0110</ref>
-    <ref>B0113</ref>
-    <ref>B0114</ref>
-    <ref>X0519</ref>
-  </derivatives>
 </entry>

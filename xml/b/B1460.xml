@@ -6,6 +6,9 @@
     <transcript2>barimdalal</transcript2>
     <cyrillic>баримтлал</cyrillic>
   </head>
+  <related_to>
+    <ref>B1456</ref>
+  </related_to>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -50,7 +53,7 @@
       <page>403</page>
       <examples>
         <example>
-          <uighur>barimtalal ügei</uighur>
+          <unicode>ᠪᠠᠷᠢᠮᠲᠠᠯᠠᠯ ᠦᠭᠡᠢ</unicode>
           <definition>Uncertain. Uncertainty.</definition>
         </example>
       </examples>
@@ -96,7 +99,4 @@
       <page>45</page>
     </entry_item>
   </entries>
-  <related_to>
-    <ref>B1456</ref>
-  </related_to>
 </entry>

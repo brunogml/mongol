@@ -201,55 +201,46 @@
       <page>387</page>
       <examples>
         <example>
-          <uighur>baγ-a abaγ-a</uighur>
+          <unicode>ᠪᠠᠭ ᠠ ᠠᠪᠠᠭ ᠠ</unicode>
           <definition>An uncle. Father's younger brother</definition>
         </example>
         <example>
-          <uighur>baγ-a abaγ-a berkin</uighur>
+          <unicode>ᠪᠠᠭ ᠠ ᠠᠪᠠᠭ ᠠ ᠪᠡᠷᠺᠢᠨ</unicode>
           <definition>Wife of father's younger brother.</definition>
         </example>
         <example>
-          <uighur>baγ-a arγ-a</uighur>
+          <unicode>ᠪᠠᠭ ᠠ ᠠᠷᠭ ᠠ</unicode>
           <definition>The tenth lunar month.</definition>
         </example>
         <example>
-          <uighur>baγ-a ügei</uighur>
+          <unicode>ᠪᠠᠭ ᠠ ᠦᠭᠡᠢ</unicode>
           <definition>Not small, not little.</definition>
         </example>
         <example>
-          <uighur>baγ-a qalaγun</uighur>
+          <unicode>ᠪᠠᠭ ᠠ ᠬᠠᠯᠠᠭᠤᠨ</unicode>
           <definition>The light heat - a solar period besinning about July 7th.</definition>
         </example>
         <example>
-          <uighur>baγ-a kebeli</uighur>
+          <unicode>ᠪᠠᠭ ᠠ ᠺᠡᠪᠡᠯᠢ</unicode>
           <definition>n. The lower abdomen.</definition>
         </example>
         <example>
-          <uighur>baγ-a quriyangγui</uighur>
+          <unicode>ᠪᠠᠭ ᠠ ᠬᠤᠷᠢᠶᠠᠩᠭᠤᠢ</unicode>
           <definition>Minute items or entries in an account. Temporary settlement of an account.</definition>
         </example>
+        <example>
+          <unicode>ᠪᠠᠭ ᠠ ᠺᠥᠯᠭᠡᠨ</unicode>
+          <definition>Hinayana (small vehicle or conveyance), the southern or early Buddhism</definition>
+        </example>
+        <example>
+          <unicode>ᠪᠠᠭ ᠠ ᠰᠠᠭ ᠠ</unicode>
+          <definition>A little. Fragments.</definition>
+        </example>
+        <example>
+          <unicode>ᠪᠠᠭ ᠠ ᠰᠠᠭᠠᠯᠠᠬᠤ</unicode>
+          <definition>To give oneself to small matters, to be a pedantic person.</definition>
+        </example>
       </examples>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠪᠠᠭ᠎ᠠ</unicode>
-      <uighur>baγ-a kölgen</uighur>
-      <definition>Hinayana (small vehicle or conveyance), the southern or early Buddhism</definition>
-      <page>387</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠪᠠᠭ᠎ᠠ</unicode>
-      <uighur>baγ-a saγ-a</uighur>
-      <definition>A little. Fragments.</definition>
-      <page>389</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠪᠠᠭ᠎ᠠ</unicode>
-      <uighur>baγ-a saγalaqu</uighur>
-      <definition>To give oneself to small matters, to be a pedantic person.</definition>
-      <page>389</page>
     </entry_item>
     <entry_item>
       <dico>Chinese</dico>
@@ -324,8 +315,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>бага</cyrillic>
-      <definition>1. klein; ~ авга jüngerer Bruder des Vaters; ~ анги Schule Unterstufe f; ~ балчраасаа von klein auf; ~ дэслэгч ~ Unterleutnant m; ~ сургууль Grundschule f; ~ үд später Vormittag, Zeit gegen 11 Uhr; ~ хурал Konferenz f; ~ хүүхэд Kleinkind n; ~ хүчдлийн цахилгаан гүйдэл Schwachstrom m
-
+      <definition>1. klein; ~ авга jüngerer Bruder des Vaters; ~ анги Schule Unterstufe f; ~ балчраасаа von klein auf; ~ дэслэгч ~ Unterleutnant m; ~ сургууль Grundschule f; ~ үд später Vormittag, Zeit gegen 11 Uhr; ~ хурал Konferenz f; ~ хүүхэд Kleinkind n; ~ хүчдлийн цахилгаан гүйдэл Schwachstrom m&#13;
+&#13;
 2. auch ~ сага od зэрэг wenig, ein bißchen, etwas; хоёр дахин ~ halbsoviel; ~ багаар nach und nach, in kleinen Schritten; загас ~тай гол ein Fluß mit wenig Fischen</definition>
       <page>40</page>
     </entry_item>
