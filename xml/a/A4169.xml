@@ -1,9 +1,10 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A4169">
   <head>
     <unicode>ᠠᠷᠭᠠᠮᠵᠢᠭᠣᠯᠬᠣ</unicode>
     <transcript>arγamǰiγulqu</transcript>
     <transcript2>argamcigolgo</transcript2>
+    <cyrillic>аргамжуулах</cyrillic>
   </head>
   <related_to>
     <ref>A4168</ref>
@@ -42,6 +43,13 @@
       <cyrillic>аргамжуулах</cyrillic>
       <definition>1. аргамжихын үйлдүүлэх хэв;2. аргамжигдах.</definition>
       <page>50</page>
+    </entry_item>
+    <entry_item>
+      <dico>Chinese</dico>
+      <unicode>ᠠᠷᠭᠠᠮᠵᠢᠭᠤᠯᠬᠤ</unicode>
+      <cyrillic>аргамжуулах</cyrillic>
+      <definition>〔动〕①аргамжих 的使动态；②意同 аргамжигдах.</definition>
+      <page>74</page>
     </entry_item>
   </entries>
 </entry>
