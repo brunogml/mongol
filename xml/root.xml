@@ -30172,7 +30172,7 @@
 <item><ref>B3064</ref><unicode>ᠪᠣᠲᠣᠣᠯ</unicode><transcript>butoul</transcript><transcript2>bodool</transcript2><cyrillic>бутуул</cyrillic></item>
 <item><ref>B3065</ref><unicode>ᠪᠣᠳᠣᠣᠯᠢᠳᠠᠬᠣ</unicode><transcript>bodoulidaqu</transcript><transcript2>bodoolidago</transcript2><cyrillic>бодуульдах</cyrillic></item>
 <item><ref>B3066</ref><unicode>ᠪᠣᠳᠣᠨᠴᠣᠬ</unicode><transcript>bodunčuγ</transcript><transcript2>bodoncog</transcript2><cyrillic>бодонцог</cyrillic></item>
-<item><ref>B3067</ref><unicode>ᠪᠣᠳᠣᠩ</unicode><transcript>bodung</transcript><transcript2>bodong</transcript2><cyrillic>бодон</cyrillic></item>
+<item><ref>B3067</ref><unicode>ᠪᠣᠳᠣᠩ</unicode><transcript>bodung</transcript><transcript2>bodong</transcript2><cyrillic>бодон</cyrillic><variants><v t="cyrillic">бодонг</v></variants></item>
 <item><ref>B3068</ref><unicode>ᠪᠣᠲᠣᠩ</unicode><transcript>butung</transcript><transcript2>bodong</transcript2><cyrillic>бутан</cyrillic></item>
 <item><ref>B3069</ref><unicode>ᠪᠣᠳᠣᠩ</unicode><transcript>budung</transcript><transcript2>bodong</transcript2><cyrillic>будан</cyrillic></item>
 <item><ref>B3069a</ref><unicode>ᠪᠣᠳᠣᠩᠨᠠᠬᠣ</unicode><transcript>budungnaqu</transcript><transcript2>bodongnago</transcript2><cyrillic>будагнах</cyrillic></item>
@@ -55551,7 +55551,7 @@
 <item><ref>C0098</ref><unicode>ᠴᠠᠭᠠᠭᠣᠷᠳᠠᠭᠣᠯᠬᠣ</unicode><transcript>čaγaγurdaγulqu</transcript><transcript2>cagagordagolgo</transcript2><cyrillic>цаагуурдуулах</cyrillic></item>
 <item><ref>C0099</ref><unicode>ᠴᠠᠭᠠᠭᠣᠷᠳᠠᠴᠢᠬᠠᠬᠣ</unicode><transcript>čaγaγurdačiqaqu</transcript><transcript2>cagagordacigago</transcript2><cyrillic>цаагуурдчихах</cyrillic></item>
 <item><ref>C0100</ref><unicode>ᠴᠠᠭᠠᠭᠣᠷᠺᠢ</unicode><transcript>čaγaγurki</transcript><transcript2>cagagorgi</transcript2><cyrillic>цаагуурхи</cyrillic></item>
-<item><ref>C0101</ref><unicode>ᠴᠠᠭᠠᠬᠴᠢ</unicode><transcript>čaγaγči</transcript><transcript2>cagagci</transcript2><cyrillic>цагаагч</cyrillic></item>
+<item><ref>C0101</ref><unicode>ᠴᠠᠭᠠᠬᠴᠢ</unicode><transcript>čaγaγči</transcript><transcript2>cagagci</transcript2><cyrillic>цагаагч</cyrillic><variants><v t="unicode">ᠴᠠᠭᠠᠭᠴᠢᠨ</v><v t="cyrillic">цагаагчин</v></variants></item>
 <item><ref>C0102</ref><unicode>ᠴᠠᠭᠠᠪᠠᠷ</unicode><transcript>čaγabar</transcript><transcript2>cagabar</transcript2><cyrillic></cyrillic></item>
 <item><ref>C0103</ref><unicode>ᠴᠠᠭᠠᠪᠢᠷ</unicode><transcript>čaγabir</transcript><transcript2>cagabir</transcript2><cyrillic>цагаавар</cyrillic></item>
 <item><ref>C0104</ref><unicode>ᠴᠠᠭᠠᠪᠣᠷ</unicode><transcript>čaγabur</transcript><transcript2>cagabor</transcript2><cyrillic>цагаавар</cyrillic></item>

@@ -5,7 +5,8 @@
     <transcript>ečen</transcript>
     <transcript2>ecen</transcript2>
     <cyrillic>эцэн</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>E1262</ref>
   </see_also>
   <entries>
@@ -21,7 +22,7 @@
         <example>
           <unicode>ᠡᠴᠠᠨ ᠮᠣᠷᠢ</unicode>
           <transcript>-- mori</transcript>
-          <definition> Lean, emaciated horse.</definition>
+          <definition>Lean, emaciated horse.</definition>
         </example>
       </examples>
     </entry_item>
@@ -52,7 +53,7 @@
       <page>134</page>
       <examples>
         <example>
-          <uighur>ečen mori</uighur>
+          <unicode>ᠡᠴᠡᠨ ᠮᠣᠷᠢ</unicode>
           <definition>S meagre or lean horse.</definition>
         </example>
       </examples>

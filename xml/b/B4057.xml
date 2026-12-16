@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4057">
   <head>
     <unicode>ᠪᠣᠷᠴᠠᠬ</unicode>
@@ -6,6 +6,10 @@
     <transcript2>borcag</transcript2>
     <cyrillic>буурцаг</cyrillic>
   </head>
+  <derivatives>
+    <ref>B4063</ref>
+    <ref>B4063a</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,22 +23,22 @@
         <example>
           <unicode>ᠪᠣᠷᠴᠠᠬ ᠰᠤᠮᠤ</unicode>
           <transcript>-- sumu</transcript>
-          <definition> Small shot.</definition>
+          <definition>Small shot.</definition>
         </example>
         <example>
           <unicode>ᠪᠣᠷᠴᠠᠬ ᠤᠨ ᠬᠠᠯᠢᠰᠤ</unicode>
           <transcript>-- un xalisu</transcript>
-          <definition> Pods of peas or beans,</definition>
+          <definition>Pods of peas or beans,</definition>
         </example>
         <example>
           <unicode>ᠪᠣᠷᠴᠠᠬ ᠤᠨ ᠵᠠᠮ᠎ᠠ</unicode>
           <transcript>-- un zarm-a</transcript>
-          <definition> Pea flour</definition>
+          <definition>Pea flour</definition>
         </example>
         <example>
           <unicode>ᠭᠤᠷᠪᠠᠯᠵᠢᠨ ᠪᠣᠷᠴᠠᠬ</unicode>
-          <transcript>γurbalzin -- </transcript>
-          <definition> Buckwheat.</definition>
+          <transcript>γurbalzin --</transcript>
+          <definition>Buckwheat.</definition>
         </example>
       </examples>
     </entry_item>
@@ -81,15 +85,15 @@
       <page>464</page>
       <examples>
         <example>
-          <uighur>burčaq-un bembei</uighur>
+          <unicode>ᠪᠤᠷᠴᠠᠬ ᠤᠨ ᠪᠡᠮᠪᠡᠢ</unicode>
           <definition>n. Bean-pods.</definition>
         </example>
         <example>
-          <uighur>burčaq čičigesü</uighur>
+          <unicode>ᠪᠤᠷᠴᠠᠬ ᠴᠢᠴᠢᠭᠡᠰᠦ</unicode>
           <definition>n. Bean sprouts,</definition>
         </example>
         <example>
-          <uighur>burčaq sumu</uighur>
+          <unicode>ᠪᠤᠷᠴᠠᠬ ᠰᠤᠮᠤ</unicode>
           <definition>n. A shot from a shotgun</definition>
         </example>
       </examples>
@@ -123,8 +127,4 @@
       <page>112</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>B4063</ref>
-    <ref>B4063a</ref>
-  </derivatives>
 </entry>

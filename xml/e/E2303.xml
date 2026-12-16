@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="E2303">
   <head>
     <unicode>ᠡᠷᠴᠢᠮ</unicode>
@@ -6,6 +6,13 @@
     <transcript2>ercim</transcript2>
     <cyrillic>эрчим</cyrillic>
   </head>
+  <derivatives>
+    <ref>E2304</ref>
+    <ref>E2306</ref>
+    <ref>E2307</ref>
+    <ref>E2309</ref>
+    <ref>E2311</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -67,7 +74,7 @@
       <page>127</page>
       <examples>
         <example>
-          <uighur>erčim ügei</uighur>
+          <unicode>ᠡᠷᠴᠢᠮ ᠦᠭᠡᠢ</unicode>
           <definition>Twisting of strings or ropes getting loose.</definition>
         </example>
       </examples>
@@ -96,8 +103,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>эрчим</cyrillic>
-      <definition>1. Intensität f
-
+      <definition>1. Intensität f&#13;
+&#13;
 2. Tech Torsion f, Verdrehung f, Drillung f</definition>
       <page>405</page>
     </entry_item>
@@ -128,11 +135,4 @@
       <page>888</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>E2304</ref>
-    <ref>E2306</ref>
-    <ref>E2307</ref>
-    <ref>E2309</ref>
-    <ref>E2311</ref>
-  </derivatives>
 </entry>

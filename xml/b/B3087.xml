@@ -6,16 +6,16 @@
     <transcript2>bodogo</transcript2>
     <cyrillic>бодох</cyrillic>
   </head>
-  <derivatives>
-    <ref>B3093</ref>
-    <ref>B3095</ref>
-    <ref>B3156</ref>
-  </derivatives>
   <see_also>
     <ref>B3088</ref>
     <ref>B3089</ref>
     <ref>B3090</ref>
   </see_also>
+  <derivatives>
+    <ref>B3093</ref>
+    <ref>B3095</ref>
+    <ref>B3156</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -29,37 +29,37 @@
         <example>
           <unicode>ᠪᠣᠳᠣᠬᠣ ᠮᠠᠰᠢᠨ᠎ᠠ</unicode>
           <transcript>--xu masin-a</transcript>
-          <definition> Calculating machine, adding machine.</definition>
+          <definition>Calculating machine, adding machine.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠩᠰᠠ ᠪᠣᠳᠣᠬᠣ</unicode>
           <transcript>dangsa --xu</transcript>
-          <definition> To make up or square accounts.</definition>
+          <definition>To make up or square accounts.</definition>
         </example>
         <example>
           <unicode>ᠨᠢᠬᠲᠠᠯᠠᠨ ᠪᠣᠳᠣᠬᠣ</unicode>
           <transcript>niγtalan --xu</transcript>
-          <definition> To make calculations, do bookkeeping; to audit.</definition>
+          <definition>To make calculations, do bookkeeping; to audit.</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠢ ᠳ᠋‍‍ᠤ‍ᠷ ᠪᠣᠳᠣᠬᠣ ᠥᠭᠺᠦ</unicode>
-          <transcript>øri dyr -- egky, </transcript>
+          <transcript>øri dyr -- egky,</transcript>
           <definition>To give something in payment for a debt; to pay an account.</definition>
         </example>
         <example>
           <unicode>ᠮᠢᠨᠤ ᠪᠣᠳᠣᠬᠣ ᠳ᠋‍‍ᠤ‍ᠷ</unicode>
-          <transcript>minu --xu dur </transcript>
+          <transcript>minu --xu dur</transcript>
           <definition>In my opinion, as I see it, it seems to me</definition>
         </example>
         <example>
           <unicode>ᠲᠤᠰᠠ ᠎ᠶᠢ ᠪᠣᠳᠣᠬᠣ</unicode>
           <transcript>tusa i --xu</transcript>
-          <definition> To-have the welfare (of others) at heart.</definition>
+          <definition>To-have the welfare (of others) at heart.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠯᠠᠭᠤᠨ ᠺᠦᠢᠲᠡᠨ ᠢ ᠪᠣᠳᠣᠬᠣ ᠦᠭᠡᠢ</unicode>
           <transcript>xalaγun kyiten i --xu ygei</transcript>
-          <definition> To be indifferent to heat or cold (used figuratively of any extreme condition ).</definition>
+          <definition>To be indifferent to heat or cold (used figuratively of any extreme condition ).</definition>
         </example>
       </examples>
     </entry_item>
@@ -122,11 +122,11 @@
       <page>467</page>
       <examples>
         <example>
-          <uighur>butuqu muquliq</uighur>
+          <unicode>ᠪᠤᠲᠤᠬᠤ ᠮᠤᠬᠤᠯᠢᠬ</unicode>
           <definition>n. sAn abacus or reckoning board</definition>
         </example>
         <example>
-          <uighur>butuqu surγal</uighur>
+          <unicode>ᠪᠤᠲᠤᠬᠤ ᠰᠤᠷᠭᠠᠯ</unicode>
           <definition>n. Arithmetic</definition>
         </example>
       </examples>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4786">
   <head>
     <unicode>ᠪᠥᠺᠥᠯᠢ</unicode>
@@ -6,6 +6,11 @@
     <transcript2>bögöli</transcript2>
     <cyrillic>бүхэл</cyrillic>
   </head>
+  <derivatives>
+    <ref>B4787</ref>
+    <ref>B4788</ref>
+    <ref>X0482</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,26 +24,26 @@
         <example>
           <unicode>ᠪᠥᠺᠥᠯᠢ ᠪᠡᠶ᠎ᠡ</unicode>
           <transcript>-- bej-e</transcript>
-          <definition> The whole body.</definition>
+          <definition>The whole body.</definition>
         </example>
         <example>
           <unicode>ᠪᠥᠺᠥᠯᠢ ᠪᠡᠷ</unicode>
           <transcript>-- ber</transcript>
-          <definition> Wholly, totally, entirely, wholesale.</definition>
+          <definition>Wholly, totally, entirely, wholesale.</definition>
         </example>
         <example>
           <unicode>ᠪᠥᠺᠥᠯᠢ ᠮᠢᠬ᠎ᠠ</unicode>
           <transcript>-- mix-a</transcript>
-          <definition> Meat in a whole piece.</definition>
+          <definition>Meat in a whole piece.</definition>
         </example>
         <example>
           <unicode>ᠪᠥᠺᠥᠯᠢ ᠨᠠᠰᠤᠨ ᠢᠶᠠᠷ</unicode>
           <transcript>-- nasun ijer</transcript>
-          <definition> In [one's] whole life.</definition>
+          <definition>In [one's] whole life.</definition>
         </example>
         <example>
           <unicode>ᠪᠥᠺᠥᠯᠢᠲᠣᠭ᠎ᠠ</unicode>
-          <transcript>-- toγ-a, </transcript>
+          <transcript>-- toγ-a,</transcript>
           <definition>A whole number, integer</definition>
         </example>
       </examples>
@@ -90,7 +95,7 @@
       <page>478</page>
       <examples>
         <example>
-          <uighur>bügüli tngri-yin dügüreg</uighur>
+          <unicode>ᠪᠦᠭᠦᠯᠢ ᠲᠩᠷᠢ ᠎ᠶᠢᠨ ᠳᠦᠭᠦᠷᠡᠭ</unicode>
           <definition>n. The celestial globe</definition>
         </example>
       </examples>
@@ -137,9 +142,4 @@
       <page>120</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>B4787</ref>
-    <ref>B4788</ref>
-    <ref>X0482</ref>
-  </derivatives>
 </entry>
