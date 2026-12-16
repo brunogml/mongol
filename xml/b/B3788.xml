@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3788">
   <head>
     <unicode>ᠪᠣᠺᠢᠷᠲᠣᠬᠣ</unicode>
@@ -51,6 +51,12 @@
       <cyrillic>бохиртох</cyrillic>
       <definition>улмаар бохир болох.</definition>
       <page>95</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бохиртох</cyrillic>
+      <definition>(see бохирдох)</definition>
+      <page>60</page>
     </entry_item>
   </entries>
 </entry>

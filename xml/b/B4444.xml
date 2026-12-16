@@ -5,7 +5,8 @@
     <transcript>bölü</transcript>
     <transcript2>bölö</transcript2>
     <cyrillic>бөл</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B4443</ref>
   </see_also>
   <entries>
@@ -23,12 +24,23 @@
       <definition>двоюродный; бөл дүү двоюродный брат по матери; бөл эгч двоюродная сестра по матери.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>бөл</cyrillic>
-    <definition>= бүл</definition>
-    <page>58</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>бөл</cyrillic>
+      <definition>= бүл</definition>
+      <page>58</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөл</cyrillic>
+      <definition>children of sisters</definition>
+      <page>61</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөл цөл</cyrillic>
+      <definition>bits and pieces, odds and ends</definition>
+      <page>61</page>
+    </entry_item>
   </entries>
 </entry>

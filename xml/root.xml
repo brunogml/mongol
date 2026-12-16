@@ -31162,7 +31162,7 @@
 <item><ref>B3939b</ref><unicode>ᠪᠣᠷᠣᠬᠰᠢᠭᠣ</unicode><transcript>boruγsiγu</transcript><transcript2>borogsigo</transcript2><cyrillic>борогшуу</cyrillic></item>
 <item><ref>B3940</ref><unicode>ᠪᠣᠷᠣᠬᠳᠠᠬᠣ</unicode><transcript>boruγdaqu</transcript><transcript2>borogdago</transcript2><cyrillic>борогдох</cyrillic></item>
 <item><ref>B3941</ref><unicode>ᠪᠣᠷᠣᠬᠯᠠᠬᠣ</unicode><transcript>boruγlaqu</transcript><transcript2>boroglago</transcript2><cyrillic>бороглох</cyrillic></item>
-<item><ref>B3942</ref><unicode>ᠪᠣᠷᠣᠬᠴᠢ</unicode><transcript>boruγči</transcript><transcript2>borogci</transcript2><cyrillic>борогч</cyrillic></item>
+<item><ref>B3942</ref><unicode>ᠪᠣᠷᠣᠬᠴᠢ</unicode><transcript>boruγči</transcript><transcript2>borogci</transcript2><cyrillic>борогч</cyrillic><variants><v t="unicode">ᠪᠣᠷᠣᠬᠴᠢᠨ</v><v t="cyrillic">борогчин</v></variants></item>
 <item><ref>B3942a</ref><unicode>ᠪᠣᠷᠣᠬᠵᠢᠬᠣ</unicode><transcript>boruqǰiqu</transcript><transcript2>borogcigo</transcript2><cyrillic>борогжих</cyrillic></item>
 <item><ref>B3942b</ref><unicode>ᠪᠣᠷᠣᠬᠵᠢᠭᠣᠨ</unicode><transcript>boruqǰiγun</transcript><transcript2>borogcigon</transcript2><cyrillic>борогжуун</cyrillic></item>
 <item><ref>B3943</ref><unicode>ᠪᠣᠷᠣᠪᠲᠣᠷ</unicode><transcript>borubtur</transcript><transcript2>borobdor</transcript2><cyrillic>боровтор</cyrillic></item>
@@ -31331,7 +31331,7 @@
 <item><ref>B4079</ref><unicode>ᠪᠣᠷᠴᠢᠬᠣ</unicode><transcript>burčiqu</transcript><transcript2>borcigo</transcript2><cyrillic>бурчих</cyrillic></item>
 <item><ref>B4080</ref><unicode>ᠪᠣᠷᠵᠢᠬᠣ</unicode><transcript>burǰiqu</transcript><transcript2>borcigo</transcript2><cyrillic></cyrillic></item>
 <item><ref>B4081</ref><unicode>ᠪᠣᠷᠴᠢᠯ</unicode><transcript>burčil</transcript><transcript2>borcil</transcript2><cyrillic></cyrillic></item>
-<item><ref>B4082</ref><unicode>ᠪᠣᠷᠵᠢᠺᠢᠨ</unicode><transcript>borǰigin</transcript><transcript2>borcigin</transcript2><cyrillic>боржигин</cyrillic></item>
+<item><ref>B4082</ref><unicode>ᠪᠣᠷᠵᠢᠺᠢᠨ</unicode><transcript>borǰigin</transcript><transcript2>borcigin</transcript2><cyrillic>боржигин</cyrillic><variants><v t="cyrillic">боржгин</v></variants></item>
 <item><ref>B4083</ref><unicode>ᠪᠣᠷᠴᠢᠺᠢᠨᠠᠬᠣ</unicode><transcript>burčiginaqu</transcript><transcript2>borciginago</transcript2><cyrillic>бурчигнах</cyrillic></item>
 <item><ref>B4084</ref><unicode>ᠫᠣᠷᠴᠢᠺᠢᠨᠠᠬᠣ</unicode><transcript>porčiginaqu</transcript><transcript2>porciginago</transcript2><cyrillic>порчигнох</cyrillic></item>
 <item><ref>B4085</ref><unicode>ᠫᠣᠷᠴᠢᠺᠢᠨᠠᠬᠣ</unicode><transcript>purčiginaqu</transcript><transcript2>porciginago</transcript2><cyrillic>пурчигнах</cyrillic></item>
@@ -31794,7 +31794,7 @@
 <item><ref>B4480</ref><unicode>ᠪᠥᠯᠲᠠᠯᠠᠺᠥᠯᠺᠥ</unicode><transcript>bültelegülkü</transcript><transcript2>böldelegölgö</transcript2><cyrillic>бүлтлүүлэх</cyrillic></item>
 <item><ref>B4481</ref><unicode>ᠪᠥᠯᠲᠠᠯᠵᠠᠺᠥ</unicode><transcript>bültelǰekü</transcript><transcript2>böldelcegö</transcript2><cyrillic>бүлтэлзэх</cyrillic></item>
 <item><ref>B4482</ref><unicode>ᠪᠥᠯᠲᠠᠯᠵᠠᠺᠥᠯᠺᠥ</unicode><transcript>bültelǰegülkü</transcript><transcript2>böldelcegölgö</transcript2><cyrillic>бүлтэлзүүлэх</cyrillic></item>
-<item><ref>B4483</ref><unicode>ᠪᠥᠯᠳᠠᠺᠠ</unicode><transcript>böldege</transcript><transcript2>böldege</transcript2><cyrillic>бөлдгө</cyrillic></item>
+<item><ref>B4483</ref><unicode>ᠪᠥᠯᠳᠠᠺᠠ</unicode><transcript>böldege</transcript><transcript2>böldege</transcript2><cyrillic>бөлдгө</cyrillic><variants><v t="cyrillic">бөлдөг</v></variants></item>
 <item><ref>B4483a</ref><unicode>ᠪᠥᠯᠲᠠᠺᠠ</unicode><transcript>bültege</transcript><transcript2>böldege</transcript2><cyrillic>бүлтэг</cyrillic></item>
 <item><ref>B4484</ref><unicode>ᠪᠥᠯᠲᠠᠺᠠᠨᠠᠺᠥ</unicode><transcript>bültegenekü</transcript><transcript2>böldegenegö</transcript2><cyrillic>бүлтэгнэх</cyrillic></item>
 <item><ref>B4485</ref><unicode>ᠪᠥᠯᠲᠠᠺᠠᠨᠠᠺᠥᠯᠺᠥ</unicode><transcript>bültegenegülkü</transcript><transcript2>böldegenegölgö</transcript2><cyrillic>бүлтгэнүүлэх</cyrillic></item>
@@ -32014,9 +32014,9 @@
 <item><ref>B4668</ref><unicode>ᠪᠥᠺᠠᠯᠢᠺ</unicode><transcript>bökelig</transcript><transcript2>bögelig</transcript2><cyrillic>бөхлөг</cyrillic></item>
 <item><ref>B4669</ref><unicode>ᠪᠥᠺᠠᠯᠳᠥᠷᠺᠠ</unicode><transcript>bögeldürge</transcript><transcript2>bögeldörge</transcript2><cyrillic>бөгөлдөргө</cyrillic></item>
 <item><ref>B4669a</ref><unicode>ᠪᠥᠺᠠᠯᠳᠥᠷᠺᠠᠯᠠᠺᠥ</unicode><transcript>bögeldürgelekü</transcript><transcript2>bögeldörgelegö</transcript2><cyrillic>бөгөлдрөглөх</cyrillic></item>
-<item><ref>B4670</ref><unicode>ᠪᠥᠺᠠᠯᠵᠢᠰᠥ</unicode><transcript>bögelǰisü</transcript><transcript2>bögelcisö</transcript2><cyrillic>бөөлжис(өн)</cyrillic><variants><v t="unicode">ᠪᠥᠭᠡᠯᠵᠢᠰᠦᠨ</v><v t="cyrillic">бөөлжисөн</v></variants></item>
+<item><ref>B4670</ref><unicode>ᠪᠥᠺᠠᠯᠵᠢᠰᠥ</unicode><transcript>bögelǰisü</transcript><transcript2>bögelcisö</transcript2><cyrillic>бөөлжис</cyrillic><variants><v t="unicode">ᠪᠥᠭᠡᠯᠵᠢᠰᠦᠨ</v><v t="cyrillic">бөөлжисөн</v></variants></item>
 <item><ref>B4671</ref><unicode>ᠪᠥᠺᠠᠯᠵᠢᠺᠥ</unicode><transcript>bögelǰikü</transcript><transcript2>bögelcigö</transcript2><cyrillic>бөөлжих</cyrillic></item>
-<item><ref>B4672</ref><unicode>ᠪᠥᠺᠠᠯᠵᠢᠺᠥᠯᠺᠥ</unicode><transcript>bögelǰigülkü</transcript><transcript2>bögelcigölgö</transcript2><cyrillic>бөөлжүүлөх</cyrillic></item>
+<item><ref>B4672</ref><unicode>ᠪᠥᠺᠠᠯᠵᠢᠺᠥᠯᠺᠥ</unicode><transcript>bögelǰigülkü</transcript><transcript2>bögelcigölgö</transcript2><cyrillic>бөөлжүүлэх</cyrillic><variants><v t="cyrillic">бөөлжүүлөх</v></variants></item>
 <item><ref>B4673</ref><unicode>ᠪᠥᠺᠠᠯᠵᠢᠺᠴᠢ</unicode><transcript>bögelǰigči</transcript><transcript2>bögelcigci</transcript2><cyrillic>бөөлжигч</cyrillic></item>
 <item><ref>B4674</ref><unicode>ᠪᠥᠺᠠᠯᠵᠢᠷᠺᠠᠨᠠ</unicode><transcript>bügelǰirgene</transcript><transcript2>bögelcirgene</transcript2><cyrillic>бөөлжиргөнө</cyrillic></item>
 <item><ref>B4675</ref><unicode>ᠪᠥᠺᠠᠮ</unicode><transcript>bögem</transcript><transcript2>bögem</transcript2><cyrillic>бөөм</cyrillic></item>

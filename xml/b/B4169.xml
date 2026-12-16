@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4169">
   <head>
     <unicode>ᠪᠥᠨᠳᠥᠯᠵᠠᠺᠥ</unicode>
@@ -36,6 +36,12 @@
       <cyrillic>бөндөлзөх</cyrillic>
       <definition>бөндгөр юмны бөндөс бөндөс хөдлөх байдал.</definition>
       <page>98</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөндөлзөх</cyrillic>
+      <definition>(see бөмбөлзөх)</definition>
+      <page>62</page>
     </entry_item>
   </entries>
 </entry>

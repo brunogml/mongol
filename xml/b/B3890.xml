@@ -5,9 +5,11 @@
     <transcript>boroulaqu</transcript>
     <transcript2>boroolago</transcript2>
     <cyrillic>бороолох</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B3891</ref>
-  </derivatives><see_also>
+  </derivatives>
+  <see_also>
     <ref>B3911</ref>
   </see_also>
   <entries>
@@ -24,6 +26,12 @@
       <cyrillic>БОРООЛОХУЙ</cyrillic>
       <definition>образование костного нароста, костной мозоли.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бороолох</cyrillic>
+      <definition>to knit, to ossify, to form a bony growth</definition>
+      <page>59</page>
     </entry_item>
   </entries>
 </entry>

@@ -6,9 +6,6 @@
     <transcript2>borcigin</transcript2>
     <cyrillic>боржигин</cyrillic>
   </head>
-  <variants>
-    <variant type="cyrillic">боржгин</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>lamrd</dico>
@@ -30,6 +27,14 @@
       <cyrillic>Боржигин</cyrillic>
       <definition>〔名〕孛尔只斤（蒙古族的一部族）.</definition>
       <page>177</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>боржгин</cyrillic>
+      <definition>Borjgin (describing an area of eastern Mongolia equivalent to the former Borjgin Tsetsen Wang Banner and noted for its distinctive styles of saddle, building, long-song techniques, etc.) ,&#13;
+боржгин байшин	Borjgin buildings (wood-built and noted for flared roof-edges and avoidance of nails and other metal objects in their construction) ,&#13;
+боржгин нутаг	Borjgin area</definition>
+      <page>58</page>
     </entry_item>
   </entries>
 </entry>
